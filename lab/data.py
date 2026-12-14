@@ -1,0 +1,158 @@
+"""Free-data loaders with a local cache (data/cache, not committed).
+
+Every loader records provenance (source URL, fetch time UTC, rows) to
+data/PROVENANCE.csv, which IS committed.
+"""
+from __future__ import annotations
+
+import csv
+import io
+import os
+import time
+import zipfile
+from datetime import datetime, timezone
+from pathlib import Path
+
+import pandas as pd
+import requests
+
+ROOT = Path(__file__).resolve().parents[1]
+CACHE = ROOT / "data" / "cache"
+PROV = ROOT / "data" / "PROVENANCE.csv"
+UA = {"User-Agent": "alpha-lab research client (contact: research@example.org)"}
+MAX_AGE_H = 20  # refetch cache older than this
+
+
+def _log(source: str, key: str, url: str, rows: int) -> None:
+    PROV.parent.mkdir(parents=True, exist_ok=True)
+    new = not PROV.exists()
+    with PROV.open("a", newline="") as f:
+        w = csv.writer(f)
+        if new:
+            w.writerow(["fetched_utc", "source", "key", "url", "rows"])
+        w.writerow([datetime.now(timezone.utc).isoformat(timespec="seconds"), source, key, url, rows])
+
+
+def _cached(name: str):
+    p = CACHE / f"{name}.parquet"
+    if p.exists() and (time.time() - p.stat().st_mtime) < MAX_AGE_H * 3600:
+        return pd.read_parquet(p)
+    return None
+
+
+def _save(name: str, df: pd.DataFrame) -> None:
+    CACHE.mkdir(parents=True, exist_ok=True)
+    df.to_parquet(CACHE / f"{name}.parquet")
+
+
+def _get(url: str, params=None, tries: int = 4) -> requests.Response:
+    last = None
+    for i in range(tries):
+        try:
+            r = requests.get(url, params=params, headers=UA, timeout=30)
+            if r.status_code == 200:
+                return r
+            last = RuntimeError(f"HTTP {r.status_code} for {url}")
+        except requests.RequestException as e:  # network hiccup
+            last = e
+        time.sleep(2 ** i)
+    raise last  # type: ignore[misc]
+
+
+def yahoo(ticker: str, start: str = "1990-01-01", interval: str = "1d") -> pd.DataFrame:
+    """Daily OHLCV + split/dividend adjusted close from Yahoo's chart API.
+
+    Columns: open high low close adjclose volume. Index: date (exchange-local).
+    Note: Yahoo adjclose is back-adjusted with today's information (dividends);
+    fine for total-return series, NOT a point-in-time price for level-based rules.
+    """
+    name = f"yahoo_{ticker.replace('^', 'IDX_').replace('=', '_')}_{interval}"
+    df = _cached(name)
+    if df is not None:
+        return df
+    p1 = int(pd.Timestamp(start, tz="UTC").timestamp())
+    p2 = int(time.time())
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{ticker}"
+    r = _get(url, params={"period1": p1, "period2": p2, "interval": interval,
+                          "events": "div,splits", "includeAdjustedClose": "true"})
+    res = r.json()["chart"]["result"][0]
+    q = res["indicators"]["quote"][0]
+    adj = res["indicators"].get("adjclose", [{}])[0].get("adjclose", q["close"])
+    tz = res["meta"].get("exchangeTimezoneName", "America/New_York")
+    idx = pd.to_datetime(res["timestamp"], unit="s", utc=True).tz_convert(tz).normalize().tz_localize(None)
+    df = pd.DataFrame({"open": q["open"], "high": q["high"], "low": q["low"], "close": q["close"],
+                       "adjclose": adj, "volume": q["volume"]}, index=idx)
+    df.index.name = "date"
+    df = df[~df.index.duplicated(keep="last")].dropna(subset=["close"]).astype(float)
+    _save(name, df)
+    _log("yahoo", ticker, url, len(df))
+    return df
+
+
+def yahoo_panel(tickers, field: str = "adjclose", start: str = "1990-01-01") -> pd.DataFrame:
+    out = {}
+    for t in tickers:
+        try:
+            out[t] = yahoo(t, start)[field]
+        except Exception as e:  # keep going, caller sees missing column
+            print(f"[data] yahoo {t} failed: {e}")
+    return pd.DataFrame(out).sort_index()
+
+
+def fred(series: str) -> pd.Series:
+    """FRED series via the public fredgraph CSV endpoint (no key).
+
+    WARNING: this is the latest vintage, not point-in-time. For revised macro
+    series (GDP, payrolls, CPI) use ALFRED vintages or release-date lags.
+    Market series (yields, spreads) are not revised and are fine.
+    """
+    name = f"fred_{series}"
+    df = _cached(name)
+    if df is not None:
+        return df[series]
+    url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series}"
+    r = _get(url)
+    df = pd.read_csv(io.StringIO(r.text))
+    df.columns = ["date", series]
+    df["date"] = pd.to_datetime(df["date"])
+    df[series] = pd.to_numeric(df[series], errors="coerce")
+    df = df.set_index("date")
+    _save(name, df)
+    _log("fred", series, url, len(df))
+    return df[series]
+
+
+def french(dataset: str = "F-F_Research_Data_Factors_daily") -> pd.DataFrame:
+    """Kenneth French data library CSV zip -> first table, returns in decimals."""
+    name = f"french_{dataset}"
+    df = _cached(name)
+    if df is not None:
+        return df
+    url = f"https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/{dataset}_CSV.zip"
+    r = _get(url)
+    z = zipfile.ZipFile(io.BytesIO(r.content))
+    txt = z.read(z.namelist()[0]).decode("latin-1").splitlines()
+    start = next(i for i, l in enumerate(txt) if l.strip().startswith(",") or l.lower().startswith(",mkt"))
+    rows = []
+    header = [c.strip() for c in txt[start].split(",")]
+    for l in txt[start + 1:]:
+        parts = [p.strip() for p in l.split(",")]
+        if len(parts) != len(header) or not parts[0].isdigit():
+            if rows:
+                break
+            continue
+        rows.append(parts)
+    df = pd.DataFrame(rows, columns=["date"] + header[1:])
+    fmt = "%Y%m%d" if len(rows[0][0]) == 8 else "%Y%m"
+    df["date"] = pd.to_datetime(df["date"], format=fmt)
+    df = df.set_index("date").astype(float) / 100.0
+    _save(name, df)
+    _log("french", dataset, url, len(df))
+    return df
+
+
+def sec_json(url: str) -> dict:
+    """SEC EDGAR JSON (data.sec.gov / www.sec.gov). Respect 10 req/s."""
+    time.sleep(0.15)
+    r = _get(url)
+    return r.json()
