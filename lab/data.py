@@ -156,3 +156,60 @@ def sec_json(url: str) -> dict:
     time.sleep(0.15)
     r = _get(url)
     return r.json()
+
+
+# ---------------------------------------------------------------------------
+# Paid sources Jericho already subscribes to. Keys come ONLY from environment
+# variables set in the cloud environment settings; never write keys to files,
+# logs, commits or provenance (URLs below are logged without the key).
+
+def _key(name: str) -> str:
+    k = os.environ.get(name)
+    if not k:
+        raise RuntimeError(f"{name} not set in the environment (see DATA_SOURCES.md)")
+    return k
+
+
+def eodhd_eod(symbol: str, start: str = "1990-01-01") -> pd.DataFrame:
+    """EODHD end-of-day prices incl. delisted tickers, e.g. 'AAPL.US'."""
+    name = f"eodhd_{symbol.replace('.', '_')}"
+    df = _cached(name)
+    if df is not None:
+        return df
+    url = f"https://eodhd.com/api/eod/{symbol}"
+    r = _get(url, params={"api_token": _key("EODHD_API_KEY"), "fmt": "json", "from": start})
+    df = pd.DataFrame(r.json())
+    df["date"] = pd.to_datetime(df["date"])
+    df = df.set_index("date").rename(columns={"adjusted_close": "adjclose"}).astype(float)
+    _save(name, df)
+    _log("eodhd", symbol, url, len(df))
+    return df
+
+
+def eodhd_json(path: str, **params) -> object:
+    """Generic EODHD endpoint, e.g. eodhd_json('exchange-symbol-list/US', delisted=1)."""
+    url = f"https://eodhd.com/api/{path}"
+    params.update({"api_token": _key("EODHD_API_KEY"), "fmt": "json"})
+    r = _get(url, params=params)
+    _log("eodhd", path, url, -1)
+    return r.json()
+
+
+def massive_aggs(ticker: str, start: str, end: str, mult: int = 1, span: str = "day") -> pd.DataFrame:
+    """Massive (formerly Polygon.io) aggregate bars, e.g. span='minute'."""
+    url = f"https://api.massive.com/v2/aggs/ticker/{ticker}/range/{mult}/{span}/{start}/{end}"
+    rows, nxt = [], url
+    params = {"adjusted": "true", "sort": "asc", "limit": 50000, "apiKey": _key("MASSIVE_API_KEY")}
+    while nxt:
+        r = _get(nxt, params=params)
+        j = r.json()
+        rows += j.get("results", [])
+        nxt = j.get("next_url")
+        params = {"apiKey": params["apiKey"]}
+    df = pd.DataFrame(rows)
+    if df.empty:
+        return df
+    df["ts"] = pd.to_datetime(df["t"], unit="ms", utc=True).dt.tz_convert("America/New_York")
+    df = df.set_index("ts").rename(columns={"o": "open", "h": "high", "l": "low", "c": "close", "v": "volume", "vw": "vwap"})
+    _log("massive", f"{ticker}:{mult}{span}:{start}:{end}", url, len(df))
+    return df[[c for c in ["open", "high", "low", "close", "volume", "vwap"] if c in df]]

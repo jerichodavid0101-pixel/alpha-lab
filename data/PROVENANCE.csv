@@ -1,0 +1,6 @@
+fetched_utc,source,key,url,rows
+2026-12-14T23:08:19+00:00,yahoo,SPY,https://query1.finance.yahoo.com/v8/finance/chart/SPY,8527
+2026-12-14T23:08:24+00:00,yahoo,TLT,https://query1.finance.yahoo.com/v8/finance/chart/TLT,6134
+2026-12-14T23:08:31+00:00,yahoo,VFINX,https://query1.finance.yahoo.com/v8/finance/chart/VFINX,9305
+2026-12-14T23:08:33+00:00,yahoo,VUSTX,https://query1.finance.yahoo.com/v8/finance/chart/VUSTX,9305
+2026-12-14T23:08:42+00:00,yahoo,IEF,https://query1.finance.yahoo.com/v8/finance/chart/IEF,6134

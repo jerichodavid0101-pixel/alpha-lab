@@ -8,5 +8,9 @@
 | Kenneth French library | free zip, `lab.data.french` | factor returns, portfolios | academic construction, not directly tradeable | — |
 | SEC EDGAR (www.sec.gov, data.sec.gov) | free JSON, `lab.data.sec_json` | filings, Form 4, 8-K dates, XBRL facts | 10 req/s limit; needs descriptive User-Agent | — |
 | Binance public data (data.binance.vision, api.binance.com) | free | crypto klines, funding rates, agg trades | venue-specific; US persons cannot trade Binance.com (execution caveat) | — |
+| EODHD (eodhd.com) | Jericho's paid sub; env `EODHD_API_KEY`; `lab.data.eodhd_eod/eodhd_json` | EOD incl. delisted tickers, fundamentals, earnings, splits/dividends | quota per plan; check before bulk pulls | Yahoo |
+| Massive, formerly Polygon (api.massive.com, api.polygon.io) | Jericho's paid sub; env `MASSIVE_API_KEY`; `lab.data.massive_aggs` | intraday/minute bars, trades/quotes depending on plan | plan rate limits | Yahoo 60m |
+
+If a key is missing, log it under STATE.md Blockers and use free sources. Never write keys anywhere.
 
 Not reachable (not on allowlist): federalreserve.gov, treasurydirect.gov, cboe.com, nasdaq.com, kraken.
