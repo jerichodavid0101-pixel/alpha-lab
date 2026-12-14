@@ -28,6 +28,11 @@ lab_branch: claude/project-thread-gx7ejv
 - FOMC / Treasury auction calendars: federalreserve.gov and treasurydirect.gov are not on the network
   allowlist. Use hardcoded/derived calendars or ask Jericho to allow the host.
 
+## Schedule
+- Hourly shift at :10 past each hour (scheduled task resumes the bootstrap session); daily summary to
+  Jericho at 8:47 PM America/Toronto.
+- EODHD_API_KEY and MASSIVE_API_KEY were added to the environment by Jericho on 2026-12-14.
+
 ## Decisions log
 - 2026-12-14: holdout locked from 2023-01-01. Default cost 2 bps per unit turnover for liquid ETFs,
   stress at 5 bps; 10+ bps for crypto spot incl. fees.
