@@ -1,1 +1,2 @@
 exp_id,hyp_id,run_utc,script,prereg,n_variants,primary_net_sharpe,primary_nw_t,primary_breakeven_bps,verdict,summary
+E001,H001,2026-12-14T23:50Z,experiments/E001_monthend_rebalance/run.py,experiments/E001_monthend_rebalance/prereg.md,4,-0.073,-0.368,0.2,rejected,"Primary fails t, break-even, delayed-entry; L-2..L variant positive (t1.6) spun off as H031"
