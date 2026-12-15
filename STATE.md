@@ -1,17 +1,18 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T12:11Z shift-E015
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 14 + 2 holdout looks. Cumulative variants tested: 56.
+- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 15 + 2 holdout looks. Cumulative variants tested: 60.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-15 12:10Z shift: E015 vol-managed exposure REJECTED (1 of 6 assets, portfolio alpha t 0.64).
 - 2026-12-15 11:10Z shift: E014 Russell recon REJECTED (borderline: +60 bp t 2.11, 60% years positive);
   mechanism-consistent pattern logged as watchlist H037.
 - 2026-12-15 10:10Z shift: E013 cross-sectional funding carry REJECTED (+0.5%/yr over all-coin carry, t 0.56;
@@ -43,13 +44,12 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E015 / H022 volatility-managed exposure across asset classes: scale SPY, TLT, GLD, EFA, IWM, HYG daily by
-  target-vol / trailing 21d realized vol (cap 1.5), compared with buy-and-hold scaled to the SAME average vol
-  (Cederburg et al. critique). Primary: equal-risk portfolio of the vol-managed series vs unmanaged; criteria on
-  spanning alpha t >= 2 per asset count and in 2008-2022 ex-2008/2020.
-- Then H017 ex-dividend anomalies in high-yield ETFs, H020 credit-spread lead, H028 macro release-day premium
-  (CPI/NFP dates are derivable: NFP = first Friday rule with exceptions -> use FRED release calendar via
-  fred.stlouisfed.org/releases? check), H024 BAB in sector ETFs.
+- E016 / H003 overnight vs intraday returns: SPY/QQQ/IWM/EFA open & close from Yahoo (1993+). Mechanism:
+  overnight risk-bearing / retail-vs-institutional clienteles (Lou-Polk-Skouras). Tradeable leg: hold MOC->MOO
+  (overnight) vs cash; costs 2 bp per side (opening auction). Compare overnight-only Sharpe and net CAGR to
+  buy-and-hold and T-bills; include 2013-2022 split.
+- Then H017 ex-dividend anomalies in high-yield ETFs, H020 credit-spread lead, H024 BAB in sector ETFs,
+  H010 quarter-end, H011 Treasury auction cycle (approx calendar).
 
 ## Blockers
 - Massive plan: 1-minute history from ~2017 only.

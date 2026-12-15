@@ -72,3 +72,8 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
   only 60% of 35 years (bar 65%). Recon-day pressure (+35 bp, t 3.2) and 10-day reversal (+84 bp, t 2.2) are
   consistent with forced index-fund buying at the close.
 - Lesson: real mechanical effect, too few independent events for a confident edge. Tracked as H037.
+
+## E015 / H022 Volatility-managed exposure (2026-12-15)
+- Managed vs unmanaged spanning alpha t >= 1.5 in only 1 of 6 assets (SPY 1.81); equal-risk portfolio alpha
+  t 0.64; Sharpe 0.73 vs 0.74.
+- Lesson: E003's "vol management beats buy-hold" was an equity-only, 2008/2020-driven result. Not an edge.

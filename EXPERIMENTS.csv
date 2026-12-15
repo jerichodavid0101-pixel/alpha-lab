@@ -15,3 +15,4 @@ E011,H007,2026-12-15T09:30Z,experiments/E011_intraday_momentum/run.py,experiment
 E012,H015,2026-12-15T09:45Z,experiments/E012_pead/run.py,experiments/E012_pead/prereg.md,4,,0.48,,rejected,EAR-sorted PEAD +0.30%/mo t0.48 in top-1000; negative in top-500
 E013,H032,2026-12-15T10:25Z,experiments/E013_xs_funding_carry/run.py,experiments/E013_xs_funding_carry/prereg.md,4,6.84,0.56,,rejected,Top-tercile funding carry +0.5%/yr vs all-coin (t0.56); 2022 -2.1% < T-bill
 E014,H009,2026-12-15T11:20Z,experiments/E014_russell_recon/run.py,experiments/E014_russell_recon/prereg.md,4,,2.11,,rejected,Post-recon reversal +60bp t2.11 but 60% years positive; recon-day pressure t3.2
+E015,H022,2026-12-15T12:20Z,experiments/E015_vol_managed/run.py,experiments/E015_vol_managed/prereg.md,4,0.731,0.64,,rejected,Vol-managed alpha t>=1.5 in 1/6 assets; equal-risk portfolio adds nothing
