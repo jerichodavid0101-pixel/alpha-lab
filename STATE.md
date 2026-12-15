@@ -1,17 +1,19 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T15:11Z shift-E018
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 17 + 2 holdout looks. Cumulative variants tested: 68.
+- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 18 + 2 holdout looks. Cumulative variants tested: 72.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-15 15:10Z shift: E018 ex-dividend REJECTED (pre-ex t 1.99); post-ex weakness t -3.4 -> H038 (test on
+  a fresh ETF set). Yahoo returned HTTP 429 once; loader now falls back to query2.
 - 2026-12-15 14:10Z shift: E017 credit-spread lead REJECTED (t -0.70; wrong sign 2013-22).
 - 2026-12-15 13:10Z shift: E016 overnight vs intraday REJECTED (SPY net Sharpe 0.45 < buy-hold; premium real
   gross, eaten by daily costs).
@@ -47,14 +49,12 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E018 / H017 ex-dividend day anomalies in high-yield/monthly-paying ETFs (dividend-capture clienteles,
-  tax-driven selling): around ex-dates of HYG, LQD, TLT, PFF, VYM, SPY (Yahoo 'events=div' dividends need a
-  loader: chart API returns events.dividends; extend lab.data.yahoo or call directly). Test: price drop on
-  ex-date vs dividend amount (drop ratio), and cumulative abnormal return days -5..-1 and +1..+5 vs a
-  duration/beta-matched benchmark. Strategy idea: buy at ex-date open/close after the drop. 2 bp per side.
+- E019 / H038 post-ex-dividend week underperformance on a FRESH ETF set (none of E018's 7): JNK, EMB, MUB, BND,
+  AGG, IEF, DVY, SDY, SCHD, HDV, XLP, XLRE, VNQ, BKLN (those with data 2007+). Same construction as E018 V3
+  (close 0 -> close +5, constant-mean abnormal, 4 bp round trip). Strategy = underweight/short for those 5 days.
+  Strict criteria (post-hoc origin): pooled calendar t <= -2.5, 2013-22 t <= -1.5, >= 9 of 14 ETFs negative.
+  Also verify ex-date inference against Yahoo events=div for 2 tickers.
 - Then H024 BAB in sector ETFs, H010 quarter-end, H011 auction cycle, H023 real-yield gold.
-- Campaign status: 17 experiments, 0 confirmed survivors. Plan to write the full FINAL_REPORT.md after ~25
-  resolved hypotheses or when the queue's best priors are exhausted.
 
 ## Blockers
 - FRED: ICE BofA OAS series history is truncated (~3 years) on FRED; use Moody's BAA10Y/DBAA/DAAA.

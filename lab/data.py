@@ -72,9 +72,16 @@ def yahoo(ticker: str, start: str = "1990-01-01", interval: str = "1d") -> pd.Da
         return df
     p1 = int(pd.Timestamp(start, tz="UTC").timestamp())
     p2 = int(time.time())
-    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{ticker}"
-    r = _get(url, params={"period1": p1, "period2": p2, "interval": interval,
-                          "events": "div,splits", "includeAdjustedClose": "true"})
+    params = {"period1": p1, "period2": p2, "interval": interval, "events": "div,splits", "includeAdjustedClose": "true"}
+    for host in ["query1", "query2", "query1"]:  # fall back on 429 rate limits
+        url = f"https://{host}.finance.yahoo.com/v8/finance/chart/{ticker}"
+        try:
+            r = _get(url, params=params)
+            break
+        except RuntimeError:
+            time.sleep(10)
+    else:
+        raise RuntimeError(f"yahoo {ticker} failed on all hosts")
     res = r.json()["chart"]["result"][0]
     q = res["indicators"]["quote"][0]
     adj = res["indicators"].get("adjclose", [{}])[0].get("adjclose", q["close"])

@@ -88,3 +88,8 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 - Weekly BAA10Y change -> next-week SPY: slope t -0.70 (1993-2022), wrong sign in 2013-2022; daily HYG residual
   lead also nil (t -0.47).
 - Lesson: no exploitable credit->equity diffusion lag at weekly/daily horizons with public data.
+
+## E018 / H017 Ex-dividend effects in income ETFs (2026-12-15)
+- Pre-ex run-up (close -6 -> -1): +15 bp/event net, calendar t 1.99 (bar 2.5), 2013-22 t 0.80.
+- Post-ex week underperformance (-21 bp, t -3.4) is stronger but post-hoc -> H038, to be tested on a different
+  ETF set.
