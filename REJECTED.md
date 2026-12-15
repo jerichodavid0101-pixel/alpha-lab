@@ -97,3 +97,8 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 ## E019 / H038 Post-ex-dividend week underperformance, fresh ETFs (2026-12-15)
 - 1,519 ex-dates in 14 new ETFs: -5 bp, t -0.83; 8 of 14 negative. E018's t -3.4 did not replicate.
 - Lesson: the replication step works as intended; treat single-sample t of 3 with suspicion.
+
+## E020-E021 / H024 Betting-against-beta in sector ETFs (2026-12-15)
+- Discovery candidate: +0.53%/mo, t 2.11, Sharpe 0.42. Survives 10 bp costs, crisis exclusion and Vanguard ETFs.
+- Fails duration control: alpha vs SPY+TLT t 1.44 (TLT beta 0.33, t 3.8). Long leg = staples/utilities/health.
+- Lesson: low-beta sector premia over 2002-22 are largely a rates bet; always span with a bond factor.

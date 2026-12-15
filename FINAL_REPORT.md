@@ -2,7 +2,7 @@
 
 Status: campaign in progress. See STATE.md.
 
-1. Executive summary (interim): 20 experiments + 2 holdout looks, 77 variants. No paper-trading candidates yet.
+1. Executive summary (interim): 21 experiments + 2 holdout looks, 81 variants. No paper-trading candidates yet.
    Calendar effects (month-end rebalancing, turn-of-month) and VIX timing were rejected in discovery.
    Crypto funding carry (S001) passed discovery and robustness (10%/yr 2020-22) but in the locked
    2023-26 holdout earned 3.5%/yr, below T-bills: the inefficiency has been competed away. Treasury
@@ -11,8 +11,7 @@ Status: campaign in progress. See STATE.md.
    (Massive minute data) were rejected; insider buying worked until ~2012 and then vanished. Earnings drift
    (54k announcements) and cross-sectional crypto carry were also rejected. Later tests (Russell recon,
    vol-managed exposure, overnight returns, credit-spread lead, ex-dividend) were rejected too. Sector
-   betting-against-beta (E020) is a weak discovery candidate (t 2.11, Sharpe 0.42); robustness in E021,
-   with duration exposure as the main concern.
+   betting-against-beta passed discovery (t 2.11) but was a disguised duration bet (alpha vs SPY+TLT t 1.44).
 2. Hypotheses investigated: see HYPOTHESES.csv
 3. Experiments completed: see EXPERIMENTS.csv
 4. Rejected strategies: see REJECTED.md

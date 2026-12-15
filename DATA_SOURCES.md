@@ -23,3 +23,4 @@ time, cik, ticker; 3,773 CIKs of top-1000 panel names, incl. delisted).
 If a key is missing, log it under STATE.md Blockers and use free sources. Never write keys anywhere.
 
 Not reachable (not on allowlist): federalreserve.gov, treasurydirect.gov, cboe.com, nasdaq.com, kraken.
+- Yahoo XLP and XLU adjusted history starts 2002-01-02 (not 1998-12); other SPDR sectors start 1998-12-22. Found in E021.
