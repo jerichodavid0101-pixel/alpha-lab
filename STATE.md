@@ -1,17 +1,19 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T07:11Z shift-E009
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 8 + 2 holdout looks. Cumulative variants tested: 32.
+- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 9 + 2 holdout looks. Cumulative variants tested: 36.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-15 07:10Z shift: fetched SEC insider datasets 2006-2022 (purchases parquet committed). E009 insider
+  clusters REJECTED (t 0.27); post-hoc liquid-stock pocket -> H036.
 - 2026-12-15 06:10Z shift: built survivorship-free EODHD monthly US stock panel 2000-2022 (committed,
   data/panels/). EODHD plan: EOD + bulk + delisted OK; earnings calendar and fundamentals are 403 (not in plan).
   E008 one-month reversal REJECTED (wrong sign, t -1.91).
@@ -31,14 +33,13 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E009 / H014 insider purchase clusters. Data: SEC "Insider Transactions Data Sets" (Form 3/4/5 flat files,
-  quarterly zips from 2006, https://www.sec.gov/dera/data/form-345 -> files under www.sec.gov/files/structureddata/
-  data/insider-transactions-data-sets/YYYYqN_form345.zip). They include ISSUERTRADINGSYMBOL, filing date,
-  transaction code P (open-market purchase), so delisted issuers are covered. Signal on FILING date (public
-  information), event study with EODHD daily prices (eodhd_eod incl. delisted). Register cluster = >=2 distinct
-  insiders buying within 30 days, value >= $100k, price >= $5. Download 2006q1..2022q4 only.
-- Then H015 earnings drift (needs 8-K 2.02 dates from data.sec.gov submissions; EODHD calendar not in plan),
-  H032 cross-sectional funding carry.
+- E010 / H036 insider purchases in liquid stocks, daily event study: for each purchase filing (FILING_DATE)
+  in stocks in the top 80% of the panel's month-end dollar volume (previous month-end), enter at close of the
+  trading day AFTER filing, hold 21 / 63 trading days; abnormal return vs SPY and vs IWM. Pull EODHD daily
+  prices (eodhd_eod, incl. delisted) only for the event tickers (check quota with /api/user first; ~100k/day).
+  Register strict criteria (NW/clustered t >= 2.5 because post-hoc; 2013-2022 t >= 1.5).
+- Then H015 earnings drift (8-K item 2.02 dates via data.sec.gov submissions), H032 cross-sectional funding
+  carry, H022 vol-managed equity (needs its own prereg; E003 benchmark hinted at it).
 
 ## Blockers
 - EODHD plan excludes calendar/earnings and fundamentals endpoints (HTTP 403). Bulk EOD costs 100 calls each

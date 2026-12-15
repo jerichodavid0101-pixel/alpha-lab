@@ -14,6 +14,9 @@
 Built dataset: data/panels/us_monthly.parquet (EODHD month-end bulk, US common stocks incl. delisted, 2000-2022;
 month-end-day close/adjclose/volume). EODHD plan has EOD, bulk, delisted lists; NOT earnings calendar or fundamentals.
 
+Built dataset: data/panels/insider_purchases_2006_2022.parquet (SEC DERA insider datasets, Form 4 code P rows,
+filing date, issuer CIK/ticker, owner CIK/relationship, value).
+
 If a key is missing, log it under STATE.md Blockers and use free sources. Never write keys anywhere.
 
 Not reachable (not on allowlist): federalreserve.gov, treasurydirect.gov, cboe.com, nasdaq.com, kraken.

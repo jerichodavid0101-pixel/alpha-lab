@@ -36,3 +36,9 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 - Lesson: in liquid names, monthly losers continue to lose; liquidity-provision reversal needs shorter
   horizons (days) or illiquid stocks where costs eat it. 12-1 momentum works (t 1.8) but is a known factor
   with crash risk.
+
+## E009 / H014 Insider purchase clusters (2026-12-15)
+- >=2 insiders buying (>= $100k) in a month, held 3 months vs size-decile benchmark, 2006-2022: +0.03%/month
+  net, t 0.27; 2013-2022 negative; break-even 35 bp per side.
+- Lesson: the classic insider-buying premium is not visible net of small-cap costs in 2006-2022 at monthly
+  entry. Possible pockets in liquid names (post-hoc) -> H036.
