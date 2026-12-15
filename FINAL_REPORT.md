@@ -18,5 +18,5 @@ Status: campaign in progress. See STATE.md.
 7. Reproducible code and data provenance: lab/, experiments/, data/PROVENANCE.csv
 8. Remaining uncertainties: _pending_
 9. Paper-trading candidates: none confirmed. Low-conviction watchlist: S002a (long TLT last 3 trading days of
-   each month).
+   each month); H037 (Russell recon-day small-cap pressure, then 10-day reversal).
 10. Recommended next campaign: _pending_

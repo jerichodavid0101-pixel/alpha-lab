@@ -66,3 +66,9 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
   (+0.5%/yr, t 0.56); 2022 -2.1% vs T-bills +2.0%.
 - Lesson: funding persistence is too short to pay for re-selection; the carry is a beta-to-leverage-demand,
   not a sortable signal. Close the crypto-carry line unless a new mechanism appears.
+
+## E014 / H009 Russell reconstitution, index level (2026-12-15) — borderline
+- Short Russell 2000 vs S&P 500 for 5 days after the June recon close: +60 bp/event net, t 2.11, but positive in
+  only 60% of 35 years (bar 65%). Recon-day pressure (+35 bp, t 3.2) and 10-day reversal (+84 bp, t 2.2) are
+  consistent with forced index-fund buying at the close.
+- Lesson: real mechanical effect, too few independent events for a confident edge. Tracked as H037.

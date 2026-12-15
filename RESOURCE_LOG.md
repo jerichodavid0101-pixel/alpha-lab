@@ -15,3 +15,4 @@
 | 2026-12-15T09:10Z | shift | E011 intraday momentum (rejected) | Massive minute SPY QQQ IWM 2017-22 (216 calls) | ok |
 | 2026-12-15T09:33Z | shift | E012 PEAD (rejected) | SEC submissions ~4.5k requests; EODHD daily (mostly cached) | long data fetch |
 | 2026-12-15T10:10Z | shift | E013 xs funding carry (rejected) | Binance (cached) | leverage bug fixed before evaluation |
+| 2026-12-15T11:10Z | shift | E014 Russell recon (rejected, borderline) | Yahoo ^RUT ^GSPC | ok |
