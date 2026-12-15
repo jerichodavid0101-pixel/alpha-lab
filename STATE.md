@@ -1,16 +1,19 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T04:11Z shift-E006
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 5 + 1 holdout look. Cumulative variants tested: 20.
+- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 6 + 1 holdout look. Cumulative variants tested: 24.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
-  No paper-trading candidates yet.
+  No paper-trading candidates yet. Candidate: H026 Treasury month-end (E006), E007 robustness next.
 
 ## Last session
+- 2026-12-15 04:10Z shift: E006 Treasury month-end CANDIDATE (TLT last 3 days +13 bp/day, t 4.1, no decay;
+  scales with duration). Caveat: ex-dividend dates sit in the window; price-only ex-div TLT still t 2.27.
+  E007 prereg committed (futures, other bond ETFs).
 - 2026-12-15 03:10Z shift: E005 robustness passed (12 coins, weekly rebalance, post-peak > T-bills) ->
   froze S001 -> single holdout look: +3.5%/yr 2023-26, below T-bills in 3 of 4 years. Spawned H032, H033.
 - 2026-12-15 02:10Z shift: E004 crypto funding carry CANDIDATE (BTC+ETH 2020-22: CAGR 10.1%, Sharpe 9.6,
@@ -22,13 +25,10 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E006 / H026 Treasury month-end index-extension buying (TLT/IEF/ZROZ over last 3 days of month vs SHY;
-  mechanism: Bloomberg index duration extension forces month-end buying of long bonds). Different from
-  the rejected E001 (that was relative stock/bond MTD performance).
-- Then H015 earnings drift and H014 insider clusters with EODHD (keys present; check plan quota first),
-  H032 cross-sectional funding carry (judge vs T-bills, include delisted perps).
-- Lessons: famous calendar effects decayed; regime timers too few episodes; crypto carry real but now ~cash.
-  Always judge market-neutral strategies against T-bills, not zero.
+- E007 robustness of Treasury month-end effect (prereg committed: experiments/E007_treasury_monthend_robustness/
+  prereg.md). Do not change criteria. If it passes: freeze S002 (rules: long TLT or ZN over L-2..L) and do
+  its single holdout look.
+- Then H015 earnings drift and H014 insider clusters with EODHD (check plan quota first), H032.
 
 ## Blockers
 - Stooq intermittently returns empty from this environment; Yahoo is primary.

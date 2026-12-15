@@ -65,3 +65,4 @@ fetched_utc,source,key,url,rows
 2026-12-15T03:33:11+00:00,binance,spot_1d:ETHUSDT:2020-01..2026-12,https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1d/ETHUSDT-1d-{m}.zip,2526
 2026-12-15T03:33:56+00:00,binance,perp_1d:ETHUSDT:2020-01..2026-12,https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/1d/ETHUSDT-1d-{m}.zip,2526
 2026-12-15T03:34:39+00:00,binance,funding:ETHUSDT:2020-01..2026-12,https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-{m}.zip,7578
+2026-12-15T04:11:27+00:00,yahoo,SHY,https://query1.finance.yahoo.com/v8/finance/chart/SHY,6134
