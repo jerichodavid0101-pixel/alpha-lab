@@ -42,3 +42,9 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
   net, t 0.27; 2013-2022 negative; break-even 35 bp per side.
 - Lesson: the classic insider-buying premium is not visible net of small-cap costs in 2006-2022 at monthly
   entry. Possible pockets in liquid names (post-hoc) -> H036.
+
+## E010 / H036 Insider purchases in liquid stocks, daily event study (2026-12-15)
+- 22.5k events, 21-day SPY-adjusted net abnormal +0.14%/event, calendar-time t 0.91. Strong 2006-2012
+  (t 3.1), gone 2013-2022 (t -0.43). IWM-adjusted and officer-only versions the same.
+- Lesson: confirms E009. Public Form 4 purchase information is priced quickly since ~2013 (aggregators,
+  Form 4 data feeds). Drop insider-flow ideas unless combined with a non-public-feed-like edge (not allowed).

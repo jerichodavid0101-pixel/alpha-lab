@@ -11,3 +11,4 @@
 | 2026-12-15T05:10Z | shift | E007 robustness + S002 holdout look | Yahoo ZN=F ZB=F LQD TIP GOVT AGG TLT SHY | EODHD contracts not tried |
 | 2026-12-15T06:10Z | shift | panel build + E008 reversal (rejected) | EODHD bulk 276 month-ends (~27.7k API calls), symbol lists | panel 21MB committed |
 | 2026-12-15T07:10Z | shift | E009 insider clusters (rejected) | SEC insider datasets 68 quarters (~1GB) | ok |
+| 2026-12-15T08:10Z | shift | E010 insider liquid daily events (rejected) | EODHD daily ~4.8k tickers (~4.8k calls) | ok |
