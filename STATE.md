@@ -1,17 +1,19 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T21:12Z shift-E024
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 33 (HYPOTHESES.csv). Experiments run: 23 + 2 holdout looks. Cumulative variants tested: 89.
+- Hypotheses registered: 33 (HYPOTHESES.csv). Experiments run: 24 + 2 holdout looks. Cumulative variants tested: 93.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-15 21:10Z shift: E024 real-yield gold timing REJECTED (V1 t 1.39, alpha t 1.09). H011 auction
+  cycle BLOCKED (TreasuryDirect / fiscaldata hosts not allowlisted).
 - 2026-12-15 20:10Z shift: E023 quarter-start reversal ex-Jan REJECTED: seasonal diff t 2.28 but standalone
   strategy t 1.41, 50% hit. H040 momentum-seasonality overlay queued (low priority).
 - 2026-12-15 19:10Z shift: E022 quarter-end window dressing REJECTED in sectors (V1 t -1.93, V2 t 0.15).
@@ -59,13 +61,12 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E024 / H011 Treasury auction cycle: pre-register first. Long-duration Treasury (TLT, ZN=F) returns in the
-  days before vs after 10y/30y auctions. Auction dates: TreasuryDirect is not on the allowlist; infer from
-  the regular schedule (10y/30y refunding: 2nd week of Feb/May/Aug/Nov, reopenings monthly) or log a blocker.
-- Then H023 real-yield gold, H016 copper/gold -> yields.
-- Approaching campaign wrap-up: after ~3 more experiments, write the full FINAL_REPORT.md (all 10 sections).
+- E025 / H016 copper/gold ratio -> 10y yield changes: pre-register first. Yahoo HG=F, GC=F, FRED DGS10;
+  monthly; does last month's copper/gold change predict next month's 10y yield change (trade ZN=F/IEF)?
+- Then WRITE THE FULL FINAL_REPORT.md (all 10 sections) — campaign wrap-up is due.
 
 ## Blockers
+- H011 auction cycle BLOCKED: needs treasurydirect.gov or api.fiscaldata.treasury.gov allowlisted (mention in daily summary).
 - FRED: ICE BofA OAS series history is truncated (~3 years) on FRED; use Moody's BAA10Y/DBAA/DAAA.
 - Massive plan: 1-minute history from ~2017 only.
 - EODHD plan excludes calendar/earnings and fundamentals endpoints (HTTP 403). Bulk EOD costs 100 calls each

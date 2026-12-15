@@ -25,3 +25,4 @@
 | 2026-12-15T18:10Z | shift | E021 BAB robustness (rejected: duration) | Yahoo SPDR + Vanguard sectors, SPY VTI TLT, FRED DTB3 | ok |
 | 2026-12-15T19:10Z | shift | E022 quarter-end (rejected), H039 spun off | Yahoo 9 SPDRs + SPY, EODHD monthly panel (local) | ok |
 | 2026-12-15T20:10Z | shift | E023 quarter-start reversal (rejected), H040 queued | EODHD monthly panel (local) | ok |
+| 2026-12-15T21:10Z | shift | E024 real-yield gold (rejected); H011 blocked | FRED DFII10 DTB3, Yahoo GLD GC=F | treasurydirect/fiscaldata hosts blocked |

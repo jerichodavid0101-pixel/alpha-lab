@@ -110,3 +110,7 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 ## E023 / H039 Quarter-start stock reversal ex-January (2026-12-15)
 - Loser-minus-winner earns +2.7%/mo more in Apr/Jul/Oct than in non-quarter-start months (t 2.28), but
   trading it alone nets +1.16%/traded month with t 1.41 and a 50% hit rate. Too noisy to trade.
+
+## E024 / H023 Real-yield momentum timing for gold (2026-12-15)
+- Long/short GLD on last month's 10y TIPS yield change: +0.40%/mo, t 1.39; alpha vs gold t 1.09.
+- Right sign everywhere, too weak. Contemporaneous link is not a lagged, tradable one.

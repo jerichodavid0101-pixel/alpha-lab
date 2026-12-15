@@ -9,7 +9,7 @@ H007,Leveraged-ETF end-of-day rebalancing flow,LETFs must buy on up days/sell on
 H008,Commodity ETF roll front-running,Predictable monthly roll windows of USO/UNG/GSCI create calendar-spread pressure,commodities,Yahoo USO UNG futures proxies,3,queued,2026-12-14,
 H009,Russell reconstitution June effect,Index funds forced to trade at recon close; pre-recon pressure and post-recon reversal,small-cap equity,Yahoo IWM SPY,3,rejected,2026-12-14,E014 borderline: V1 t2.11 but 60% years positive
 H010,Quarter-end window dressing / balance-sheet constraints,Bank/fund quarter-end constraints create reversals across quarter boundaries,equity/rates,"Yahoo, FRED SOFR/T-bill",2,rejected,2026-12-14,
-H011,Treasury auction concession cycle,Dealers absorb supply; yields rise into auctions and fall after (Lou-Yan-Zhang),rates,Auction calendar (approx) + IEF TLT,3,queued,2026-12-14,
+H011,Treasury auction concession cycle,Dealers absorb supply; yields rise into auctions and fall after (Lou-Yan-Zhang),rates,Auction calendar (approx) + IEF TLT,3,blocked,2026-12-14,Auction dates need treasurydirect.gov / api.fiscaldata.treasury.gov (not allowlisted)
 H012,Crypto perp funding-rate carry,Retail leverage demand makes funding persistently positive; delta-neutral carry; extremes predict reversals,crypto,Binance public data (data.binance.vision),4,holdout_failed_hurdle,2026-12-14,S001: holdout CAGR 3.5% < T-bills; edge competed away since 2023
 H013,Crypto intraday/weekday seasonality,"Session-driven flows (US open, funding times) create hour-of-day patterns",crypto,Binance hourly klines,3,queued,2026-12-14,
 H014,Insider purchase clusters,Opportunistic insider buying (multiple insiders) conveys information slowly incorporated,US equities,SEC EDGAR Form 4,3,rejected,2026-12-14,"E009: t=0.27, 2013-22 negative"
@@ -21,7 +21,7 @@ H019,Option-expiration week effect,Dealer gamma hedging and pinning around month
 H020,Credit spread momentum leads equities,Credit markets price default risk first,credit/equity,"FRED BAA10Y (daily 1986+; ICE HY OAS history on FRED is truncated), Yahoo SPY HYG",2,rejected,2026-12-14,E017: slope t-0.70; wrong sign 2013-22
 H021,Pre-holiday effect,Short-seller covering/optimism before holidays,equity index,Yahoo SPY,1,queued,2026-12-14,deprioritised after E002 (calendar decay)
 H022,Volatility-managed equity exposure,Vol rises more than expected return in stress (Moreira-Muir),equity index,Yahoo SPY,3,rejected,2026-12-14,E015: 1/6 assets t>=1.5; portfolio t0.64
-H023,Real-yield driven gold timing,Gold priced off real rates; deviations mean-revert,commodities,"FRED DFII10, Yahoo GLD",2,queued,2026-12-14,
+H023,Real-yield driven gold timing,Gold priced off real rates; deviations mean-revert,commodities,"FRED DFII10, Yahoo GLD",2,rejected,2026-12-14,
 H024,Betting-against-beta in sector ETFs,Leverage-constrained investors overpay for high beta,sector ETFs,Yahoo,2,rejected,2026-12-14,
 H025,Bond ETF discount mean reversion in stress,Authorized participants limited in stress; ETF price vs proxy dislocations revert,credit ETFs,Yahoo HYG LQD vs underlying proxies,2,queued,2026-12-14,
 H026,Treasury month-end index extension buying,Duration extension of Bloomberg index at month end forces long-duration buying,rates,Yahoo TLT IEF,4,holdout_failed,2026-12-14,"S002: discovery t4.1 + futures t4.3; holdout TLT t0.8, ZN t0.1"
