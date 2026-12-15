@@ -5392,3 +5392,4 @@ fetched_utc,source,key,url,rows
 2026-12-15T18:11:01+00:00,yahoo,VHT,https://query1.finance.yahoo.com/v8/finance/chart/VHT,5756
 2026-12-15T18:11:02+00:00,yahoo,VCR,https://query1.finance.yahoo.com/v8/finance/chart/VCR,5756
 2026-12-15T18:11:02+00:00,yahoo,VTI,https://query1.finance.yahoo.com/v8/finance/chart/VTI,5775
+2026-12-15T19:11:21+00:00,yahoo,SPY,https://query1.finance.yahoo.com/v8/finance/chart/SPY,7053

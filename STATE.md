@@ -1,17 +1,19 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T19:12Z shift-E022
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 21 + 2 holdout looks. Cumulative variants tested: 81.
+- Hypotheses registered: 32 (HYPOTHESES.csv). Experiments run: 22 + 2 holdout looks. Cumulative variants tested: 85.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-15 19:10Z shift: E022 quarter-end window dressing REJECTED in sectors (V1 t -1.93, V2 t 0.15).
+  Stock quarter-start reversal (V3, diff t 2.95) likely January effect -> H039 (ex-January) queued.
 - 2026-12-15 18:10Z shift: E021 sector BAB REJECTED at robustness: alpha vs SPY+TLT t 1.44 (TLT beta 0.33,
   t 3.8). Costs, crisis exclusion, Vanguard replication all passed. Yahoo XLP/XLU start 2002.
 - 2026-12-15 17:10Z shift: E020 sector BAB = CANDIDATE (V1 +0.53%/mo, t 2.11, Sharpe 0.42, alpha t 2.01; all
@@ -55,8 +57,9 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E022 / H010 quarter-end effect: pre-register first (experiments/E022_*/prereg.md). Lesson from E021: span any
-  equity-sector or low-vol result with TLT as well as SPY.
+- E023 / H039 quarter-start stock reversal EXCLUDING January: pre-register first. Apr/Jul/Oct vs non-quarter
+  months, past-3m loser-minus-winner decile, top 1000 stocks, 10 bp costs; also report January alone. Need
+  diff t >= 2.0 ex-January and 2013-22 diff > 0. Reuse experiments/E022_quarter_end/run.py V3 code.
 - Then H011 auction cycle, H023 real-yield gold, H016 copper/gold -> yields.
 - Approaching campaign wrap-up: after ~3 more experiments, write the full FINAL_REPORT.md (all 10 sections).
 

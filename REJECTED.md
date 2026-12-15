@@ -102,3 +102,7 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 - Discovery candidate: +0.53%/mo, t 2.11, Sharpe 0.42. Survives 10 bp costs, crisis exclusion and Vanguard ETFs.
 - Fails duration control: alpha vs SPY+TLT t 1.44 (TLT beta 0.33, t 3.8). Long leg = staples/utilities/health.
 - Lesson: low-beta sector premia over 2002-22 are largely a rates bet; always span with a bond factor.
+
+## E022 / H010 Quarter-end window dressing in sector ETFs (2026-12-15)
+- Buying QTD-winner sectors into quarter end: -26 bp/event, t -1.93; reversal in first 5 days: +3 bp, t 0.15.
+- Neither differs from non-quarter month ends. Stock-level quarter-start reversal (t 2.95) spun off as H039.
