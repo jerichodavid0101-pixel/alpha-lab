@@ -23,3 +23,4 @@ E019,H038,2026-12-15T16:25Z,experiments/E019_post_exdiv/run.py,experiments/E019_
 E020,H024,2026-12-15T17:12Z,experiments/E020_bab_sectors/run.py,experiments/E020_bab_sectors/prereg.md,4,0.424,2.11,,candidate,"Sector BAB V1 +0.53%/mo t2.11, Sharpe 0.42, alpha t2.01; duration concern -> E021"
 E021,H024,2026-12-15T18:15Z,experiments/E021_bab_robust/run.py,experiments/E021_bab_robust/prereg.md,4,,1.44,,rejected,"Sector BAB alpha vs SPY+TLT t1.44 (<1.5); TLT loading 0.33 t3.8; R2-R4 pass"
 E022,H010,2026-12-15T19:15Z,experiments/E022_quarter_end/run.py,experiments/E022_quarter_end/prereg.md,4,,-1.93,,rejected,"Sector QE window dressing V1 -26bp t-1.93, V2 +3bp t0.15; stock V3 qs diff t2.95 -> H039"
+E023,H039,2026-12-15T20:13Z,experiments/E023_qstart_rev/run.py,experiments/E023_qstart_rev/prereg.md,4,,1.41,,rejected,"QS3 LMW diff +2.7%/mo t2.28 but standalone strategy t1.41, hit 50%"

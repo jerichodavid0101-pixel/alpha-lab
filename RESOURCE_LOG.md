@@ -24,3 +24,4 @@
 | 2026-12-15T17:10Z | shift | E020 sector BAB (candidate), E021 prereg | Yahoo 9 SPDRs + SPY, FRED DTB3 | ok |
 | 2026-12-15T18:10Z | shift | E021 BAB robustness (rejected: duration) | Yahoo SPDR + Vanguard sectors, SPY VTI TLT, FRED DTB3 | ok |
 | 2026-12-15T19:10Z | shift | E022 quarter-end (rejected), H039 spun off | Yahoo 9 SPDRs + SPY, EODHD monthly panel (local) | ok |
+| 2026-12-15T20:10Z | shift | E023 quarter-start reversal (rejected), H040 queued | EODHD monthly panel (local) | ok |

@@ -106,3 +106,7 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 ## E022 / H010 Quarter-end window dressing in sector ETFs (2026-12-15)
 - Buying QTD-winner sectors into quarter end: -26 bp/event, t -1.93; reversal in first 5 days: +3 bp, t 0.15.
 - Neither differs from non-quarter month ends. Stock-level quarter-start reversal (t 2.95) spun off as H039.
+
+## E023 / H039 Quarter-start stock reversal ex-January (2026-12-15)
+- Loser-minus-winner earns +2.7%/mo more in Apr/Jul/Oct than in non-quarter-start months (t 2.28), but
+  trading it alone nets +1.16%/traded month with t 1.41 and a 50% hit rate. Too noisy to trade.
