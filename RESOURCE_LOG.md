@@ -17,3 +17,4 @@
 | 2026-12-15T10:10Z | shift | E013 xs funding carry (rejected) | Binance (cached) | leverage bug fixed before evaluation |
 | 2026-12-15T11:10Z | shift | E014 Russell recon (rejected, borderline) | Yahoo ^RUT ^GSPC | ok |
 | 2026-12-15T12:10Z | shift | E015 vol-managed (rejected) | Yahoo 6 ETFs | ok |
+| 2026-12-15T13:10Z | shift | E016 overnight (rejected) | Yahoo SPY QQQ IWM EFA | ok |

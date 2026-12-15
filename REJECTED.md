@@ -77,3 +77,9 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 - Managed vs unmanaged spanning alpha t >= 1.5 in only 1 of 6 assets (SPY 1.81); equal-risk portfolio alpha
   t 0.64; Sharpe 0.73 vs 0.74.
 - Lesson: E003's "vol management beats buy-hold" was an equity-only, 2008/2020-driven result. Not an edge.
+
+## E016 / H003 Overnight vs intraday returns (2026-12-15)
+- SPY 1993-2022: overnight gross +3.9 bp/night vs intraday ~0; overnight-only net Sharpe 0.45 vs buy-hold 0.58
+  at 1 bp per side; 2013-2022 t 1.07. QQQ/IWM overnight beat buy-hold (0.58, 0.62 vs ~0.42).
+- Lesson: a real decomposition fact, but daily round trips make it a cost problem; useful only as an execution
+  tilt (do buys near the close, sells near the open), not a standalone strategy.

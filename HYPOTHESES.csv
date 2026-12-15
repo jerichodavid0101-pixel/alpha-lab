@@ -1,7 +1,7 @@
 hyp_id,title,mechanism,asset_class,data_needed,priority_1to5,status,registered_utc,notes
 H001,Month-end balanced-fund/pension rebalancing reversal,Mandated stock/bond rebalancing at month end forces selling of the MTD winner asset class; winner underperforms over last days of month,equity/rates ETFs,Yahoo SPY TLT IEF; VFINX VUSTX for extended sample,5,rejected,2026-12-14,E001: primary t=-0.37; see REJECTED.md
 H002,Turn-of-month equity drift,Payroll/401k contributions and month-start fund inflows create predictable buying days -1..+3,equity index,Yahoo SPY ^GSPC,4,rejected,2026-12-14,"E002: SPY t=1.35, decayed post-1993"
-H003,Overnight vs intraday return split,Overnight risk-bearing premium vs intraday; executable via MOC/MOO,equity index,Yahoo SPY QQQ IWM open/close,3,queued,2026-12-14,
+H003,Overnight vs intraday return split,Overnight risk-bearing premium vs intraday; executable via MOC/MOO,equity index,Yahoo SPY QQQ IWM open/close,3,rejected,2026-12-14,E016: SPY overnight net Sharpe 0.45 < BH; QQQ/IWM better (execution tilt only)
 H004,VIX term-structure regime timing,Contango (VIX<VIX3M) = calm regime with positive equity premium; backwardation = stress,equity/vol,Yahoo ^VIX ^VIX3M SPY,4,rejected,2026-12-14,"E003: alpha t=1.14, spanned by vol-managed"
 H005,Pre-FOMC announcement drift,Equities drift up in 24h before scheduled FOMC statements (Lucca-Moench),equity index,FOMC dates (hardcode from Fed calendars) + SPY,3,queued,2026-12-14,
 H006,Cross-asset time-series momentum with vol targeting,Slow-moving capital and under-reaction across asset classes,multi-asset ETFs,Yahoo asset-class ETFs,3,queued,2026-12-14,
@@ -18,7 +18,7 @@ H016,"Cross-asset lead-lag (copper/gold, bonds->equities)",Information diffuses 
 H017,Ex-dividend day anomalies in high-yield ETFs,Tax/dividend-capture clienteles misprice ex-day drop,equity ETFs,Yahoo dividends,2,queued,2026-12-14,
 H018,Sector ETF short-term reversal,Liquidity provision: weekly losers rebound,sector ETFs,Yahoo XL* ETFs,1,queued,2026-12-14,stock-level version rejected in E008 (H035); ETF-sector version still queued but low prior
 H019,Option-expiration week effect,Dealer gamma hedging and pinning around monthly OPEX,equity index,Yahoo SPY + OPEX calendar,1,queued,2026-12-14,deprioritised after E002 (calendar decay)
-H020,Credit spread momentum leads equities,Credit markets price default risk first,credit/equity,"FRED BAA10Y BAMLH0A0HYM2, Yahoo HYG",2,queued,2026-12-14,
+H020,Credit spread momentum leads equities,Credit markets price default risk first,credit/equity,"FRED BAA10Y (daily 1986+; ICE HY OAS history on FRED is truncated), Yahoo SPY HYG",2,queued,2026-12-14,next up
 H021,Pre-holiday effect,Short-seller covering/optimism before holidays,equity index,Yahoo SPY,1,queued,2026-12-14,deprioritised after E002 (calendar decay)
 H022,Volatility-managed equity exposure,Vol rises more than expected return in stress (Moreira-Muir),equity index,Yahoo SPY,3,rejected,2026-12-14,E015: 1/6 assets t>=1.5; portfolio t0.64
 H023,Real-yield driven gold timing,Gold priced off real rates; deviations mean-revert,commodities,"FRED DFII10, Yahoo GLD",2,queued,2026-12-14,

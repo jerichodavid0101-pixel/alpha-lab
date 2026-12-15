@@ -1,17 +1,19 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T13:11Z shift-E016
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 15 + 2 holdout looks. Cumulative variants tested: 60.
+- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 16 + 2 holdout looks. Cumulative variants tested: 64.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-15 13:10Z shift: E016 overnight vs intraday REJECTED (SPY net Sharpe 0.45 < buy-hold; premium real
+  gross, eaten by daily costs).
 - 2026-12-15 12:10Z shift: E015 vol-managed exposure REJECTED (1 of 6 assets, portfolio alpha t 0.64).
 - 2026-12-15 11:10Z shift: E014 Russell recon REJECTED (borderline: +60 bp t 2.11, 60% years positive);
   mechanism-consistent pattern logged as watchlist H037.
@@ -44,14 +46,15 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E016 / H003 overnight vs intraday returns: SPY/QQQ/IWM/EFA open & close from Yahoo (1993+). Mechanism:
-  overnight risk-bearing / retail-vs-institutional clienteles (Lou-Polk-Skouras). Tradeable leg: hold MOC->MOO
-  (overnight) vs cash; costs 2 bp per side (opening auction). Compare overnight-only Sharpe and net CAGR to
-  buy-and-hold and T-bills; include 2013-2022 split.
-- Then H017 ex-dividend anomalies in high-yield ETFs, H020 credit-spread lead, H024 BAB in sector ETFs,
-  H010 quarter-end, H011 Treasury auction cycle (approx calendar).
+- E017 / H020 credit-spread lead of equities: weekly change in FRED BAA10Y (and DBAA-DAAA quality spread)
+  predicting next-week SPY excess return; also HYG vs SPY daily lead-lag (HYG 2007+). Mechanism: credit desks
+  price default risk first; equity investors under-react. Rules: weekly (Fri close data -> trade Mon close to avoid
+  FRED publication lag; FRED daily yields are published next business day). Register OLS predictive t >= 2 and a
+  sign strategy beating buy-hold Sharpe by 0.15 with 2013-2022 holding up.
+- Then H017 ex-dividend high-yield ETFs, H024 BAB sector ETFs, H010 quarter-end, H011 auction cycle.
 
 ## Blockers
+- FRED: ICE BofA OAS series history is truncated (~3 years) on FRED; use Moody's BAA10Y/DBAA/DAAA.
 - Massive plan: 1-minute history from ~2017 only.
 - EODHD plan excludes calendar/earnings and fundamentals endpoints (HTTP 403). Bulk EOD costs 100 calls each
   (100k/day limit; the 2000-2022 monthly panel used ~27.7k).
