@@ -213,3 +213,52 @@ def massive_aggs(ticker: str, start: str, end: str, mult: int = 1, span: str = "
     df = df.set_index("ts").rename(columns={"o": "open", "h": "high", "l": "low", "c": "close", "v": "volume", "vw": "vwap"})
     _log("massive", f"{ticker}:{mult}{span}:{start}:{end}", url, len(df))
     return df[[c for c in ["open", "high", "low", "close", "volume", "vwap"] if c in df]]
+
+
+def binance_monthly(kind: str, symbol: str, start: str, end_excl: str = "2023-01") -> pd.DataFrame:
+    """Binance public-data monthly zips (data.binance.vision).
+
+    kind: 'spot_1d' | 'perp_1d' | 'funding'. Only months < end_excl are downloaded by default, so
+    holdout data is never fetched unless explicitly requested.
+    """
+    name = f"binance_{kind}_{symbol}_{start}_{end_excl}"
+    df = _cached(name)
+    if df is not None:
+        return df
+    base = "https://data.binance.vision/data/"
+    path = {"spot_1d": f"spot/monthly/klines/{symbol}/1d/{symbol}-1d-{{m}}.zip",
+            "perp_1d": f"futures/um/monthly/klines/{symbol}/1d/{symbol}-1d-{{m}}.zip",
+            "funding": f"futures/um/monthly/fundingRate/{symbol}/{symbol}-fundingRate-{{m}}.zip"}[kind]
+    frames = []
+    for m in pd.period_range(start, pd.Period(end_excl, "M") - 1, freq="M"):
+        url = base + path.format(m=str(m))
+        try:
+            r = _get(url, tries=2)
+        except Exception:
+            continue
+        z = zipfile.ZipFile(io.BytesIO(r.content))
+        raw = z.read(z.namelist()[0]).decode()
+        first = raw.splitlines()[0]
+        hdr = 0 if not first[0].isdigit() else None
+        frames.append(pd.read_csv(io.StringIO(raw), header=hdr))
+    if not frames:
+        raise RuntimeError(f"no binance data for {kind} {symbol}")
+    if kind == "funding":
+        df = pd.concat(frames)
+        df.columns = ["calc_time", "funding_interval_hours", "last_funding_rate"][: df.shape[1]]
+        df["ts"] = pd.to_datetime(df["calc_time"], unit="ms", utc=True)
+        df = df.set_index("ts")[["last_funding_rate"]].astype(float)
+    else:
+        cols = ["open_time", "open", "high", "low", "close", "volume", "close_time", "qv", "n", "tbv", "tbqv", "ig"]
+        fr = []
+        for f_ in frames:
+            f_ = f_.iloc[:, :12]; f_.columns = cols; fr.append(f_)
+        df = pd.concat(fr)
+        ot = pd.to_numeric(df["open_time"])
+        ot = ot.where(ot < 1e14, ot // 1000)  # some spot files use microseconds
+        df.index = pd.to_datetime(ot, unit="ms", utc=True).dt.tz_localize(None).dt.normalize()
+        df = df[["open", "high", "low", "close", "volume", "qv"]].astype(float)
+    df = df[~df.index.duplicated(keep="last")].sort_index()
+    _save(name, df)
+    _log("binance", f"{kind}:{symbol}:{start}..{end_excl}", base + path, len(df))
+    return df
