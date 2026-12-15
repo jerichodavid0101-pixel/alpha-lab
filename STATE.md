@@ -1,25 +1,30 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T01:11Z shift-E003
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 2 (E001, E002 rejected). Cumulative variants tested: 8.
+- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 3 (E001-E003 all rejected). Cumulative variants tested: 12.
 - Survivors: none yet.
 
 ## Last session
+- 2026-12-15 01:10Z shift: E003 VIX term structure REJECTED (alpha t 1.14, no info beyond vol
+  management, only 2008/2020 help).
 - 2026-12-15 00:10Z shift: E002 turn-of-month REJECTED (SPY TOM-minus-other t 1.35, 2008-22 t 0.34,
   TOM-only Sharpe 0.41 < buy-hold 0.58; strong pre-1993 then decayed). Deprioritised H019/H021.
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E003 / H004 VIX term-structure regime timing (^VIX/^VIX3M from 2006; ^VIX/^VXV). Risk-premium
-  mechanism, not calendar; register: long SPY when VIX/VIX3M < 1 at close else cash; variants threshold
-  0.9/1.0/1.1 and a continuous scaling; compare vs buy-hold and vs vol-managed (H022) benchmark.
-- Then H026 Treasury month-end index extension (TLT last days), H012 crypto funding carry (Binance),
-  H014/H015 single stocks with EODHD (keys present).
+- E004 / H012 crypto perpetual funding-rate carry (Binance public data: data.binance.vision monthly
+  fundingRate files for BTCUSDT/ETHUSDT + spot klines). New asset class, many independent 8h
+  observations, a clear structural mechanism (retail leverage demand). Register: delta-neutral long spot
+  / short perp when trailing funding > 0; also test whether extreme funding predicts spot returns.
+  Costs: 10 bps per leg per rebalance (taker fees) + note US-person execution caveat.
+- Then H026 Treasury month-end index extension (TLT/IEF last days), H014 insider clusters and H015
+  earnings drift with EODHD (keys present).
+- Lesson so far: avoid single-index regime timers (too few independent episodes).
 
 ## Blockers
 - Stooq intermittently returns empty from this environment; Yahoo is primary.

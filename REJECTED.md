@@ -16,3 +16,11 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 - Fired criteria 1, 2, 3, 5. Pre-1993 ^GSPC t 6.4: classic post-publication decay.
 - Lesson: famous calendar effects in index ETFs are largely arbitraged; deprioritise pure-calendar
   hypotheses (H021 pre-holiday, H019 OPEX) unless a forced-flow mechanism is still growing.
+
+## E003 / H004 VIX term-structure regime timing (2026-12-15)
+- Long SPY only when VIX/VIX3M < 1 (2006-2022): net Sharpe 0.57 vs 0.53 buy-hold, alpha t 1.14,
+  spanning alpha vs vol-managed SPY t -0.16, 2015-2022 t 0.54, delayed execution alpha t 0.60.
+- Fired criteria 1, 2, 3. Gains come from 2008 and 2020 only.
+- Lesson: term structure adds nothing beyond realized-vol scaling; regime timers on one index have
+  ~2 independent episodes in 16 years, so they cannot reach significance. Prefer cross-sectional or
+  high-frequency event designs with many independent observations.
