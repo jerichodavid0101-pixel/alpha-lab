@@ -1,17 +1,20 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T06:11Z shift-E008
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 7 + 2 holdout looks. Cumulative variants tested: 28.
+- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 8 + 2 holdout looks. Cumulative variants tested: 32.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-15 06:10Z shift: built survivorship-free EODHD monthly US stock panel 2000-2022 (committed,
+  data/panels/). EODHD plan: EOD + bulk + delisted OK; earnings calendar and fundamentals are 403 (not in plan).
+  E008 one-month reversal REJECTED (wrong sign, t -1.91).
 - 2026-12-15 05:10Z shift: E007 robustness passed (ZN/ZB futures t ~4, TIP/GOVT/AGG t >3) -> froze S002 ->
   holdout look failed to confirm (TLT +5.4 bp t 0.8; ZN ~0).
 - 2026-12-15 04:10Z shift: E006 Treasury month-end CANDIDATE (TLT last 3 days +13 bp/day, t 4.1, no decay;
@@ -28,16 +31,18 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E008 / H015 post-earnings drift on a survivorship-free universe using EODHD (earnings calendar +
-  delisted EOD). First check the EODHD plan: call eodhd_json('calendar/earnings', from_='2010-01-01', to=...) and
-  exchange-symbol-list/US?delisted=1 with small requests; if the plan does not include them, log a blocker and
-  use SEC 8-K item 2.02 filing dates (data.sec.gov submissions) + Yahoo prices on current S&P 500 names, clearly
-  flagged as survivorship-biased.
-- Then H014 insider clusters (SEC Form 4), H032 cross-sectional funding carry.
-- Lessons: two strong discovery results (S001, S002) both weakened in 2023-26. Raise the bar: prefer effects
-  with many independent observations per month (cross-sectional) so holdout power is high.
+- E009 / H014 insider purchase clusters. Data: SEC "Insider Transactions Data Sets" (Form 3/4/5 flat files,
+  quarterly zips from 2006, https://www.sec.gov/dera/data/form-345 -> files under www.sec.gov/files/structureddata/
+  data/insider-transactions-data-sets/YYYYqN_form345.zip). They include ISSUERTRADINGSYMBOL, filing date,
+  transaction code P (open-market purchase), so delisted issuers are covered. Signal on FILING date (public
+  information), event study with EODHD daily prices (eodhd_eod incl. delisted). Register cluster = >=2 distinct
+  insiders buying within 30 days, value >= $100k, price >= $5. Download 2006q1..2022q4 only.
+- Then H015 earnings drift (needs 8-K 2.02 dates from data.sec.gov submissions; EODHD calendar not in plan),
+  H032 cross-sectional funding carry.
 
 ## Blockers
+- EODHD plan excludes calendar/earnings and fundamentals endpoints (HTTP 403). Bulk EOD costs 100 calls each
+  (100k/day limit; the 2000-2022 monthly panel used ~27.7k).
 - Stooq intermittently returns empty from this environment; Yahoo is primary.
 - FOMC / Treasury auction calendars: federalreserve.gov and treasurydirect.gov are not on the network
   allowlist. Use hardcoded/derived calendars or ask Jericho to allow the host.

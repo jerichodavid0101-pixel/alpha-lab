@@ -11,6 +11,9 @@
 | EODHD (eodhd.com) | Jericho's paid sub; env `EODHD_API_KEY`; `lab.data.eodhd_eod/eodhd_json` | EOD incl. delisted tickers, fundamentals, earnings, splits/dividends | quota per plan; check before bulk pulls | Yahoo |
 | Massive, formerly Polygon (api.massive.com, api.polygon.io) | Jericho's paid sub; env `MASSIVE_API_KEY`; `lab.data.massive_aggs` | intraday/minute bars, trades/quotes depending on plan | plan rate limits | Yahoo 60m |
 
+Built dataset: data/panels/us_monthly.parquet (EODHD month-end bulk, US common stocks incl. delisted, 2000-2022;
+month-end-day close/adjclose/volume). EODHD plan has EOD, bulk, delisted lists; NOT earnings calendar or fundamentals.
+
 If a key is missing, log it under STATE.md Blockers and use free sources. Never write keys anywhere.
 
 Not reachable (not on allowlist): federalreserve.gov, treasurydirect.gov, cboe.com, nasdaq.com, kraken.

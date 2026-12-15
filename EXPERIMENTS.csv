@@ -8,3 +8,4 @@ E005H,H012,2026-12-15T03:55Z,experiments/E005_funding_carry_robustness/holdout_S
 E006,H026,2026-12-15T04:30Z,experiments/E006_treasury_monthend/run.py,experiments/E006_treasury_monthend/prereg.md,4,0.848,4.1,19.9,candidate,"TLT last-3-days +13bp/day t4.1, IEF t4.6, VUSTX t9.4; ex-dividend timing caveat (price-only TLT t2.27)"
 E007,H026,2026-12-15T05:25Z,experiments/E007_treasury_monthend_robustness/run.py,experiments/E007_treasury_monthend_robustness/prereg.md,4,0.551,4.27,8.2,passed_robustness,ZN t4.3 ZB t3.9 ex-roll; TIP GOVT AGG t>3; LQD fails; froze S002
 E007H,H026,2026-12-15T05:35Z,experiments/E007_treasury_monthend_robustness/holdout_S002.py,SURVIVORS.md S002,0,0.25,0.8,n/a,holdout_failed,TLT +5.4bp t0.8; ZN +0.3bp t0.1 (2023-26)
+E008,H035,2026-12-15T07:00Z,experiments/E008_stock_reversal/run.py,experiments/E008_stock_reversal/prereg.md,4,-0.329,-1.91,-6.4,rejected,1-month reversal wrong sign in top-1000 US stocks; 12-1 momentum benchmark t1.8

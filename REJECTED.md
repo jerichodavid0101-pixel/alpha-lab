@@ -29,3 +29,10 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 - Short spot BTC/ETH for a day when 3-day funding exceeded its expanding 80th percentile: Sharpe -1.06,
   NW t -1.57, max DD -71%. Wrong sign: high funding coincided with continued rallies (momentum).
 - Lesson: funding is a carry/payment, not a contrarian timing signal, at a daily horizon.
+
+## E008 / H035 One-month reversal in liquid US stocks (2026-12-15)
+- Top-1000 by dollar volume, long losers / short winners deciles, 2001-2022: -0.58%/month net, NW t -1.91,
+  wrong sign in both halves. Top 500 and quintile versions also negative.
+- Lesson: in liquid names, monthly losers continue to lose; liquidity-provision reversal needs shorter
+  horizons (days) or illiquid stocks where costs eat it. 12-1 momentum works (t 1.8) but is a known factor
+  with crash risk.
