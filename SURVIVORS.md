@@ -26,4 +26,5 @@ Frozen 2026-12-15T05:30Z.
   ZN +7.3 bp/day (t 4.3) ex-roll, break-even 8 bp. TIP, GOVT, AGG show the same effect (t 3.1-3.6); LQD does not.
 - Mechanism note (E007 R4): per unit of duration the short end (SHY) moves as much or more, so this looks like
   broad month-end Treasury demand (index rebalancing plus cash reinvestment), not only long-end extension.
-- Holdout look: see results/E007_holdout.md.
+- Holdout look done 2026-12-15 (results/E007_holdout.md): TLT +5.4 bp/day t 0.8, ZN +0.3 bp t 0.1.
+  **Status: not confirmed out of sample. Low-conviction paper-trading watchlist only.**

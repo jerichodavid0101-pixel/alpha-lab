@@ -8,3 +8,4 @@
 | 2026-12-15T02:10Z | shift | E004 funding carry (candidate), E005 prereg | Binance spot/perp/funding BTC ETH 2020-22 | api.binance.com geo-blocked; data.binance.vision fine |
 | 2026-12-15T03:10Z | shift | E005 robustness + S001 holdout look | Binance 15 coins 2020-22; BTC/ETH 2023-26 (holdout); Yahoo BTC=F; FRED DTB3 | download of 15 coins took ~15 min |
 | 2026-12-15T04:10Z | shift | E006 Treasury month-end (candidate), E007 prereg | Yahoo TLT IEF SHY VUSTX | ok |
+| 2026-12-15T05:10Z | shift | E007 robustness + S002 holdout look | Yahoo ZN=F ZB=F LQD TIP GOVT AGG TLT SHY | EODHD contracts not tried |

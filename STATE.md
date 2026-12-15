@@ -1,16 +1,19 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T05:11Z shift-E007
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 6 + 1 holdout look. Cumulative variants tested: 24.
+- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 7 + 2 holdout looks. Cumulative variants tested: 28.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
-  No paper-trading candidates yet. Candidate: H026 Treasury month-end (E006), E007 robustness next.
+- S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
+  No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-15 05:10Z shift: E007 robustness passed (ZN/ZB futures t ~4, TIP/GOVT/AGG t >3) -> froze S002 ->
+  holdout look failed to confirm (TLT +5.4 bp t 0.8; ZN ~0).
 - 2026-12-15 04:10Z shift: E006 Treasury month-end CANDIDATE (TLT last 3 days +13 bp/day, t 4.1, no decay;
   scales with duration). Caveat: ex-dividend dates sit in the window; price-only ex-div TLT still t 2.27.
   E007 prereg committed (futures, other bond ETFs).
@@ -25,10 +28,14 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E007 robustness of Treasury month-end effect (prereg committed: experiments/E007_treasury_monthend_robustness/
-  prereg.md). Do not change criteria. If it passes: freeze S002 (rules: long TLT or ZN over L-2..L) and do
-  its single holdout look.
-- Then H015 earnings drift and H014 insider clusters with EODHD (check plan quota first), H032.
+- E008 / H015 post-earnings drift on a survivorship-free universe using EODHD (earnings calendar +
+  delisted EOD). First check the EODHD plan: call eodhd_json('calendar/earnings', from_='2010-01-01', to=...) and
+  exchange-symbol-list/US?delisted=1 with small requests; if the plan does not include them, log a blocker and
+  use SEC 8-K item 2.02 filing dates (data.sec.gov submissions) + Yahoo prices on current S&P 500 names, clearly
+  flagged as survivorship-biased.
+- Then H014 insider clusters (SEC Form 4), H032 cross-sectional funding carry.
+- Lessons: two strong discovery results (S001, S002) both weakened in 2023-26. Raise the bar: prefer effects
+  with many independent observations per month (cross-sectional) so holdout power is high.
 
 ## Blockers
 - Stooq intermittently returns empty from this environment; Yahoo is primary.
