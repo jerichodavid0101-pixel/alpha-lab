@@ -1,15 +1,17 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T02:11Z shift-E004
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 3 (E001-E003 all rejected). Cumulative variants tested: 12.
-- Survivors: none yet.
+- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 4 (E001-E003 rejected; E004 carry = candidate). Cumulative variants tested: 16.
+- Survivors: none yet. Candidates: H012 funding carry (E004), awaiting E005 robustness.
 
 ## Last session
+- 2026-12-15 02:10Z shift: E004 crypto funding carry CANDIDATE (BTC+ETH 2020-22: CAGR 10.1%, Sharpe 9.6,
+  DD -0.8%, but 2022 only +1.2%). Contrarian funding signal (V4) rejected. E005 prereg committed.
 - 2026-12-15 01:10Z shift: E003 VIX term structure REJECTED (alpha t 1.14, no info beyond vol
   management, only 2008/2020 help).
 - 2026-12-15 00:10Z shift: E002 turn-of-month REJECTED (SPY TOM-minus-other t 1.35, 2008-22 t 0.34,
@@ -17,14 +19,12 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E004 / H012 crypto perpetual funding-rate carry (Binance public data: data.binance.vision monthly
-  fundingRate files for BTCUSDT/ETHUSDT + spot klines). New asset class, many independent 8h
-  observations, a clear structural mechanism (retail leverage demand). Register: delta-neutral long spot
-  / short perp when trailing funding > 0; also test whether extreme funding predicts spot returns.
-  Costs: 10 bps per leg per rebalance (taker fees) + note US-person execution caveat.
+- E005 robustness of funding carry (prereg already committed: experiments/E005_funding_carry_robustness/
+  prereg.md). Do not change its criteria. If it passes, freeze as [S001] in SURVIVORS.md and do the one
+  holdout look (needs downloading 2023+ months: call binance_monthly(..., end_excl='2025-01') only inside
+  the holdout run).
 - Then H026 Treasury month-end index extension (TLT/IEF last days), H014 insider clusters and H015
   earnings drift with EODHD (keys present).
-- Lesson so far: avoid single-index regime timers (too few independent episodes).
 
 ## Blockers
 - Stooq intermittently returns empty from this environment; Yahoo is primary.

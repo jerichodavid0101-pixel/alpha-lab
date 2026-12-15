@@ -11,3 +11,9 @@ fetched_utc,source,key,url,rows
 2026-12-15T00:11:38+00:00,yahoo,^GSPC,https://query1.finance.yahoo.com/v8/finance/chart/^GSPC,19360
 2026-12-15T01:11:00+00:00,yahoo,^VIX,https://query1.finance.yahoo.com/v8/finance/chart/^VIX,9309
 2026-12-15T01:11:00+00:00,yahoo,^VIX3M,https://query1.finance.yahoo.com/v8/finance/chart/^VIX3M,5136
+2026-12-15T02:11:51+00:00,binance,spot_1d:BTCUSDT:2020-01..2023-01,https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1d/BTCUSDT-1d-{m}.zip,1096
+2026-12-15T02:12:09+00:00,binance,perp_1d:BTCUSDT:2020-01..2023-01,https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1d/BTCUSDT-1d-{m}.zip,1096
+2026-12-15T02:12:29+00:00,binance,funding:BTCUSDT:2020-01..2023-01,https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-{m}.zip,3288
+2026-12-15T02:12:49+00:00,binance,spot_1d:ETHUSDT:2020-01..2023-01,https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1d/ETHUSDT-1d-{m}.zip,1096
+2026-12-15T02:13:08+00:00,binance,perp_1d:ETHUSDT:2020-01..2023-01,https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/1d/ETHUSDT-1d-{m}.zip,1096
+2026-12-15T02:13:26+00:00,binance,funding:ETHUSDT:2020-01..2023-01,https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-{m}.zip,3288

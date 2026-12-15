@@ -24,3 +24,8 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 - Lesson: term structure adds nothing beyond realized-vol scaling; regime timers on one index have
   ~2 independent episodes in 16 years, so they cannot reach significance. Prefer cross-sectional or
   high-frequency event designs with many independent observations.
+
+## E004-V4 / H012 secondary: extreme funding predicts negative spot returns (2026-12-15)
+- Short spot BTC/ETH for a day when 3-day funding exceeded its expanding 80th percentile: Sharpe -1.06,
+  NW t -1.57, max DD -71%. Wrong sign: high funding coincided with continued rallies (momentum).
+- Lesson: funding is a carry/payment, not a contrarian timing signal, at a daily horizon.
