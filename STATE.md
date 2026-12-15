@@ -12,6 +12,7 @@ lab_branch: claude/project-thread-gx7ejv
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-15 23:10Z shift: wrote the full 10-section FINAL_REPORT.md (campaign 1 complete). No experiment.
 - 2026-12-15 22:10Z shift: E025 copper/gold -> yields REJECTED (V1 t 0.59, ZN negative, slope t 1.11).
 - 2026-12-15 21:10Z shift: E024 real-yield gold timing REJECTED (V1 t 1.39, alpha t 1.09). H011 auction
   cycle BLOCKED (TreasuryDirect / fiscaldata hosts not allowlisted).
@@ -62,12 +63,11 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- NEXT SHIFT: write the full FINAL_REPORT.md (all 10 sections from MISSION.md): exec summary, hypotheses,
-  experiments table (E001-E025), rejected list, survivors ranked (S002a, S001, H037 watchlist), realistic
-  returns/risks, reproducibility, uncertainties (multiple testing: 97 variants), paper-trading candidates
-  (none confirmed), next-campaign recommendations. No new experiment that shift.
-- After that, remaining queue: H040 momentum seasonality, H005 pre-FOMC (blocked calendar), H008 commodity roll,
-  H006 time-series momentum, H013, H027, H028, H029, H031, H034, H030 composite.
+- FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
+- E026 / H006 cross-asset time-series momentum with vol targeting (pre-register first; Yahoo ETFs SPY EFA EEM
+  TLT IEF GLD DBC UUP, 12-1m sign, monthly, 10% vol target; benchmark equal-weight; span vs SPY+TLT).
+- Remaining queue: H040 momentum seasonality, H005 pre-FOMC (blocked calendar), H008 commodity roll,
+  H013, H027, H028, H029, H031, H034, H030 composite.
 
 ## Blockers
 - H011 auction cycle BLOCKED: needs treasurydirect.gov or api.fiscaldata.treasury.gov allowlisted (mention in daily summary).

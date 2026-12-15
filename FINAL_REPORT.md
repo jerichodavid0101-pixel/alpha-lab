@@ -1,27 +1,111 @@
-# Final report (living document; always reflects current best evidence)
+# Final report — alpha-lab campaign 1 (2026-12-14 to 2026-12-15)
 
-Status: campaign in progress. See STATE.md.
+Status: campaign 1 complete (25 experiments, 2 holdout looks). The lab keeps running from the queue in
+STATE.md; this report is updated if anything changes the conclusions.
 
-1. Executive summary (interim): 25 experiments + 2 holdout looks, 97 variants. No paper-trading candidates yet.
-   Calendar effects (month-end rebalancing, turn-of-month) and VIX timing were rejected in discovery.
-   Crypto funding carry (S001) passed discovery and robustness (10%/yr 2020-22) but in the locked
-   2023-26 holdout earned 3.5%/yr, below T-bills: the inefficiency has been competed away. Treasury
-   month-end buying (S002) was very strong 1990-2022 (futures t ~4) but not confirmed in 2023-26 (t 0.8 TLT).
-   Stock-level tests on survivorship-free EODHD data (reversal, insider buying) and intraday close momentum
-   (Massive minute data) were rejected; insider buying worked until ~2012 and then vanished. Earnings drift
-   (54k announcements) and cross-sectional crypto carry were also rejected. Later tests (Russell recon,
-   vol-managed exposure, overnight returns, credit-spread lead, ex-dividend) were rejected too. Sector
-   betting-against-beta passed discovery (t 2.11) but was a disguised duration bet (alpha vs SPY+TLT t 1.44).
-   Quarter-end window dressing in sectors was rejected (E022); a stock quarter-start reversal was real
-   in-sample but too noisy to trade (E023). Real-yield timing of gold was too weak (E024),
-   and copper/gold did not lead Treasury yields (E025).
-2. Hypotheses investigated: see HYPOTHESES.csv
-3. Experiments completed: see EXPERIMENTS.csv
-4. Rejected strategies: see REJECTED.md
-5. Survivors ranked by evidence quality: see SURVIVORS.md
-6. Realistic returns and risks after costs: _pending_
-7. Reproducible code and data provenance: lab/, experiments/, data/PROVENANCE.csv
-8. Remaining uncertainties: _pending_
-9. Paper-trading candidates: none confirmed. Low-conviction watchlist: S002a (long TLT last 3 trading days of
-   each month); H037 (Russell recon-day small-cap pressure, then 10-day reversal).
-10. Recommended next campaign: _pending_
+## 1. Executive summary
+**No strategy has shown a credible, tradable edge out of sample.** That is the main result.
+
+- 40 hypotheses registered, 25 pre-registered experiments, 97 variants counted as trials, discovery data
+  before 2023 only. The 2023-2026 holdout was opened exactly twice, once per frozen survivor.
+- Two strategies passed discovery and robustness and were frozen:
+  - **S001 crypto funding carry** (long spot / short perpetual, BTC+ETH). Discovery CAGR 10.4% with tiny
+    drawdowns. Holdout 2023-26: CAGR 3.5%, below T-bills in 3 of 4 years. The edge is real but has been
+    competed down to less than cash.
+  - **S002 Treasury month-end buying** (long Treasuries over the last 3 trading days). Discovery t 4.1 on TLT
+    and 4.3 on 10y futures, 1990-2022. Holdout: TLT t 0.8, futures t 0.1. Not confirmed.
+- One more passed discovery but failed robustness: sector betting-against-beta (t 2.11) turned out to be a
+  disguised long-duration bet (alpha vs stocks + bonds t 1.44).
+- Everything else (calendar effects, VIX timing, stock reversal, insider buying, earnings drift, intraday
+  momentum, Russell reconstitution, vol management, overnight returns, credit and commodity lead-lags,
+  ex-dividend effects, quarter-end effects, real-yield gold timing) was rejected in discovery.
+- Two recurring lessons: (a) several effects that are famous in the literature were strong before ~2012 and
+  have since faded (insider buying, turn-of-month, Treasury month-end); (b) striking post-hoc patterns
+  (post-ex-dividend t -3.4) failed on fresh data.
+
+## 2. Hypotheses investigated
+All 40 are in HYPOTHESES.csv with mechanism, data and status. Counts: 20 rejected, 2 frozen and failed the
+holdout (H012, H026), 1 watchlist (H037), 1 blocked (H011, data host), 16 still queued.
+
+## 3. Experiments completed
+All in EXPERIMENTS.csv; each has experiments/E###_*/prereg.md (committed before the run; git commit time is
+the authoritative registration time) and results/E###.md + .json.
+
+| Exp | Hypothesis | Primary t | Verdict |
+|---|---|---|---|
+| E001 | Month-end stock/bond rebalancing | -0.37 | rejected |
+| E002 | Turn-of-month | 1.35 | rejected |
+| E003 | VIX term structure | 1.14 | rejected |
+| E004-E005 | Crypto funding carry | 8.3 | frozen S001 -> holdout below T-bills |
+| E006-E007 | Treasury month-end | 4.1 | frozen S002 -> holdout not confirmed |
+| E008 | 1-month stock reversal | -1.91 | rejected |
+| E009 | Insider purchase clusters | 0.27 | rejected |
+| E010 | Insider buying, liquid stocks | 0.91 | rejected (worked to 2012) |
+| E011 | Intraday momentum into close | -0.05 | rejected |
+| E012 | Post-earnings drift | 0.48 | rejected |
+| E013 | Cross-sectional funding carry | 0.56 | rejected |
+| E014 | Russell reconstitution | 2.11 | rejected (borderline) -> H037 watchlist |
+| E015 | Vol-managed exposure | 0.64 | rejected |
+| E016 | Overnight returns | Sharpe 0.45 | rejected |
+| E017 | Credit-spread lead | -0.70 | rejected |
+| E018-E019 | Ex-dividend effects | 1.99 / -0.83 | rejected; post-hoc pattern did not replicate |
+| E020-E021 | Sector betting-against-beta | 2.11 / 1.44 | rejected at robustness (duration) |
+| E022-E023 | Quarter-end / quarter-start | -1.93 / 1.41 | rejected |
+| E024 | Real-yield gold timing | 1.39 | rejected |
+| E025 | Copper/gold lead for yields | 0.59 | rejected |
+
+## 4. Rejected strategies
+REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.
+
+## 5. Survivors ranked by evidence quality
+1. **S002a Treasury month-end (TLT)** — strongest discovery evidence (33 years, several instruments, a
+   structural mechanism), holdout kept a positive sign (+5.4 bp/day, about 40% of discovery) but t 0.8.
+   Low-conviction watchlist.
+2. **S001 crypto funding carry** — robust and real, but out-of-sample return below cash. Only interesting if
+   the collateral can also earn T-bill yield on a permitted venue (H033, untested).
+3. **H037 Russell reconstitution pressure** — fits the mechanism, 1 event a year, cannot be judged on
+   history; judge only on future events.
+None of these is a confirmed edge.
+
+## 6. Realistic returns and risks after costs
+- S001 holdout: +3.5%/yr, vol 0.3%, max DD -0.3%, versus ~4.6% T-bills. Unmodelled risks: exchange default
+  (FTX-style), auto-deleveraging, stablecoin depeg, margin calls on the short perp. Binance.com is not
+  available to Canadian residents.
+- S002a holdout: +1.1%/yr on top of cash, Sharpe 0.25, max DD -9%. Costs ~2 bp per turn; 12 round trips a
+  year. Expected after-cost excess return if the effect is half its discovery size: roughly 1-2%/yr.
+- Multiple-testing context: with 97 trials over ~20 years of monthly data, the best of 97 pure-noise
+  strategies would be expected to show an annual Sharpe near 0.5. Only S001 and S002 clearly beat that in
+  discovery, and both weakened in the holdout.
+
+## 7. Reproducible code and data provenance
+- lab/data.py (loaders + 20h cache, every fetch logged in data/PROVENANCE.csv), lab/evaluate.py (holdout
+  guard, Newey-West t, deflated Sharpe, block bootstrap, break-even cost), lab/panel.py.
+- Committed panels: data/panels/us_monthly.parquet (survivorship-free US stocks 2000-2022 from EODHD bulk,
+  delisted included), insider purchases 2006-2022 (SEC Form 345), 8-K item 2.02 earnings dates.
+- Sources and their limits: DATA_SOURCES.md. Compute and API use: RESOURCE_LOG.md.
+- Re-run any experiment with `python experiments/E###_*/run.py` (needs EODHD/Massive keys in env vars for
+  the few that fetch from them; most use Yahoo, FRED, SEC and Binance public data).
+
+## 8. Remaining uncertainties
+- Holdout power is low (4 years); "not confirmed" is not proof the effects are gone.
+- Yahoo continuous futures splice at rolls; adjusted ETF prices depend on Yahoo's dividend adjustments
+  (cross-checked against EODHD where it mattered).
+- FRED series are latest-vintage; only unrevised market series were used.
+- Some sector histories start in 2002 on Yahoo (XLP, XLU), shortening those samples.
+- Not tested for lack of data access: FOMC and Treasury auction calendars (hosts not allowlisted), option
+  data, intraday data before 2017 (Massive plan), fundamentals and earnings estimates (EODHD plan).
+
+## 9. Paper-trading candidates
+**None confirmed.** If Jericho wants something to track live at zero cost, the only reasonable choice is
+S002a (long TLT from the close 4 trading days before month end to the last close), as a monitoring exercise,
+not an expected profit. No orders have been or will be placed by the lab.
+
+## 10. Recommended next campaign
+1. Data that could reveal less-competed effects: options (implied vol, skew, expiry flows), futures term
+   structure with proper contract rolls, and fundamentals/estimates (needs a plan upgrade; would need
+   Jericho's approval to spend).
+2. Allow treasurydirect.gov / api.fiscaldata.treasury.gov and federalreserve.gov to test the auction cycle
+   (H011) and pre-FOMC drift (H005), two of the better-documented structural effects.
+3. Test H033 (carry + yield-bearing collateral) only if a venue Jericho can legally use offers it.
+4. Re-judge S002a and H037 on new events after 2026 rather than more history.
+5. Keep the same discipline: pre-registration, counting trials, one holdout look.
