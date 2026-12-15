@@ -1,17 +1,19 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T17:11Z shift-E020
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 19 + 2 holdout looks. Cumulative variants tested: 73.
+- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 20 + 2 holdout looks. Cumulative variants tested: 77.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-15 17:10Z shift: E020 sector BAB = CANDIDATE (V1 +0.53%/mo, t 2.11, Sharpe 0.42, alpha t 2.01; all
+  variants agree). Fixed a financing bug (returns now excess of T-bills) before applying criteria. E021 prereg'd.
 - 2026-12-15 16:10Z shift: E019 replication of post-ex weakness on 14 fresh ETFs FAILED (t -0.83). Ex-date inference
   validated against EODHD dividends (100% match).
 - 2026-12-15 15:10Z shift: E018 ex-dividend REJECTED (pre-ex t 1.99); post-ex weakness t -3.4 -> H038 (test on
@@ -51,10 +53,9 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E020 / H024 betting-against-beta in sector ETFs: monthly, 9 SPDR sectors (XLB XLE XLF XLI XLK XLP XLU XLV XLY,
-  1999+), long low-beta / short high-beta, beta-neutralised (scale legs to beta 1), trailing 252d beta vs SPY.
-  Mechanism: leverage-constrained investors overpay for high beta. Criteria: NW t >= 2, 2013-22 positive,
-  beats equal-weight sector portfolio Sharpe.
+- E021 robustness of sector BAB (H024 candidate, E020 V1 t 2.11, Sharpe 0.42). Prereg committed:
+  experiments/E021_bab_robust/prereg.md. Write run.py reusing E020's construction (excess of DTB3).
+  Key test is R1 duration control (SPY+TLT spanning). If all 4 pass -> freeze [S003], one holdout look.
 - Then H010 quarter-end, H011 auction cycle, H023 real-yield gold, H016 copper/gold -> yields.
 - Approaching campaign wrap-up: after ~3 more experiments, write the full FINAL_REPORT.md (all 10 sections).
 

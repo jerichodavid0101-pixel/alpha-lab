@@ -22,7 +22,7 @@ H020,Credit spread momentum leads equities,Credit markets price default risk fir
 H021,Pre-holiday effect,Short-seller covering/optimism before holidays,equity index,Yahoo SPY,1,queued,2026-12-14,deprioritised after E002 (calendar decay)
 H022,Volatility-managed equity exposure,Vol rises more than expected return in stress (Moreira-Muir),equity index,Yahoo SPY,3,rejected,2026-12-14,E015: 1/6 assets t>=1.5; portfolio t0.64
 H023,Real-yield driven gold timing,Gold priced off real rates; deviations mean-revert,commodities,"FRED DFII10, Yahoo GLD",2,queued,2026-12-14,
-H024,Betting-against-beta in sector ETFs,Leverage-constrained investors overpay for high beta,sector ETFs,Yahoo,2,queued,2026-12-14,
+H024,Betting-against-beta in sector ETFs,Leverage-constrained investors overpay for high beta,sector ETFs,Yahoo,2,candidate,2026-12-14,
 H025,Bond ETF discount mean reversion in stress,Authorized participants limited in stress; ETF price vs proxy dislocations revert,credit ETFs,Yahoo HYG LQD vs underlying proxies,2,queued,2026-12-14,
 H026,Treasury month-end index extension buying,Duration extension of Bloomberg index at month end forces long-duration buying,rates,Yahoo TLT IEF,4,holdout_failed,2026-12-14,"S002: discovery t4.1 + futures t4.3; holdout TLT t0.8, ZN t0.1"
 H027,Weekend crypto effect / Monday reversal,Thin weekend liquidity creates overreaction reversed when TradFi opens,crypto,Binance daily klines,2,queued,2026-12-14,

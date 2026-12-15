@@ -5375,3 +5375,10 @@ fetched_utc,source,key,url,rows
 2026-12-15T16:12:00+00:00,yahoo,XLRE,https://query1.finance.yahoo.com/v8/finance/chart/XLRE,2813
 2026-12-15T16:12:00+00:00,yahoo,VNQ,https://query1.finance.yahoo.com/v8/finance/chart/VNQ,5271
 2026-12-15T16:12:01+00:00,yahoo,BKLN,https://query1.finance.yahoo.com/v8/finance/chart/BKLN,3971
+2026-12-15T17:11:02+00:00,yahoo,XLB,https://query1.finance.yahoo.com/v8/finance/chart/XLB,7038
+2026-12-15T17:11:06+00:00,yahoo,XLE,https://query1.finance.yahoo.com/v8/finance/chart/XLE,7038
+2026-12-15T17:11:08+00:00,yahoo,XLF,https://query1.finance.yahoo.com/v8/finance/chart/XLF,7038
+2026-12-15T17:11:10+00:00,yahoo,XLI,https://query1.finance.yahoo.com/v8/finance/chart/XLI,7038
+2026-12-15T17:11:12+00:00,yahoo,XLK,https://query1.finance.yahoo.com/v8/finance/chart/XLK,7038
+2026-12-15T17:11:14+00:00,yahoo,XLV,https://query1.finance.yahoo.com/v8/finance/chart/XLV,7038
+2026-12-15T17:11:16+00:00,yahoo,XLY,https://query1.finance.yahoo.com/v8/finance/chart/XLY,7038

@@ -20,3 +20,4 @@ E016,H003,2026-12-15T13:20Z,experiments/E016_overnight/run.py,experiments/E016_o
 E017,H020,2026-12-15T14:20Z,experiments/E017_credit_lead/run.py,experiments/E017_credit_lead/prereg.md,4,0.695,-0.7,,rejected,Credit spread changes don't predict SPY weekly; HYG daily lead nil
 E018,H017,2026-12-15T15:25Z,experiments/E018_exdividend/run.py,experiments/E018_exdividend/prereg.md,4,,1.99,,rejected,Pre-ex +15bp t1.99; post-ex -21bp t-3.4 (post-hoc -> H038)
 E019,H038,2026-12-15T16:25Z,experiments/E019_post_exdiv/run.py,experiments/E019_post_exdiv/prereg.md,1,,-0.83,,rejected,"Post-ex weakness did not replicate on 14 fresh ETFs (-5bp, t-0.83)"
+E020,H024,2026-12-15T17:12Z,experiments/E020_bab_sectors/run.py,experiments/E020_bab_sectors/prereg.md,4,0.424,2.11,,candidate,"Sector BAB V1 +0.53%/mo t2.11, Sharpe 0.42, alpha t2.01; duration concern -> E021"
