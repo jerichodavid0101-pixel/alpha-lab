@@ -2,7 +2,7 @@
 
 Status: campaign in progress. See STATE.md.
 
-1. Executive summary (interim): 24 experiments + 2 holdout looks, 93 variants. No paper-trading candidates yet.
+1. Executive summary (interim): 25 experiments + 2 holdout looks, 97 variants. No paper-trading candidates yet.
    Calendar effects (month-end rebalancing, turn-of-month) and VIX timing were rejected in discovery.
    Crypto funding carry (S001) passed discovery and robustness (10%/yr 2020-22) but in the locked
    2023-26 holdout earned 3.5%/yr, below T-bills: the inefficiency has been competed away. Treasury
@@ -13,7 +13,8 @@ Status: campaign in progress. See STATE.md.
    vol-managed exposure, overnight returns, credit-spread lead, ex-dividend) were rejected too. Sector
    betting-against-beta passed discovery (t 2.11) but was a disguised duration bet (alpha vs SPY+TLT t 1.44).
    Quarter-end window dressing in sectors was rejected (E022); a stock quarter-start reversal was real
-   in-sample but too noisy to trade (E023). Real-yield timing of gold was too weak (E024).
+   in-sample but too noisy to trade (E023). Real-yield timing of gold was too weak (E024),
+   and copper/gold did not lead Treasury yields (E025).
 2. Hypotheses investigated: see HYPOTHESES.csv
 3. Experiments completed: see EXPERIMENTS.csv
 4. Rejected strategies: see REJECTED.md

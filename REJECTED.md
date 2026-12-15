@@ -114,3 +114,7 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 ## E024 / H023 Real-yield momentum timing for gold (2026-12-15)
 - Long/short GLD on last month's 10y TIPS yield change: +0.40%/mo, t 1.39; alpha vs gold t 1.09.
 - Right sign everywhere, too weak. Contemporaneous link is not a lagged, tradable one.
+
+## E025 / H016 Copper/gold ratio lead for Treasury yields (2026-12-15)
+- Trading IEF on last month's copper/gold change: +0.07%/mo, t 0.59; ZN futures negative; yield slope t 1.11.
+- Lesson: popular macro "leading indicators" are mostly coincident once lagged honestly.

@@ -1,17 +1,18 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T22:11Z shift-E025
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 33 (HYPOTHESES.csv). Experiments run: 24 + 2 holdout looks. Cumulative variants tested: 93.
+- Hypotheses registered: 33 (HYPOTHESES.csv). Experiments run: 25 + 2 holdout looks. Cumulative variants tested: 97.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-15 22:10Z shift: E025 copper/gold -> yields REJECTED (V1 t 0.59, ZN negative, slope t 1.11).
 - 2026-12-15 21:10Z shift: E024 real-yield gold timing REJECTED (V1 t 1.39, alpha t 1.09). H011 auction
   cycle BLOCKED (TreasuryDirect / fiscaldata hosts not allowlisted).
 - 2026-12-15 20:10Z shift: E023 quarter-start reversal ex-Jan REJECTED: seasonal diff t 2.28 but standalone
@@ -61,9 +62,12 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E025 / H016 copper/gold ratio -> 10y yield changes: pre-register first. Yahoo HG=F, GC=F, FRED DGS10;
-  monthly; does last month's copper/gold change predict next month's 10y yield change (trade ZN=F/IEF)?
-- Then WRITE THE FULL FINAL_REPORT.md (all 10 sections) — campaign wrap-up is due.
+- NEXT SHIFT: write the full FINAL_REPORT.md (all 10 sections from MISSION.md): exec summary, hypotheses,
+  experiments table (E001-E025), rejected list, survivors ranked (S002a, S001, H037 watchlist), realistic
+  returns/risks, reproducibility, uncertainties (multiple testing: 97 variants), paper-trading candidates
+  (none confirmed), next-campaign recommendations. No new experiment that shift.
+- After that, remaining queue: H040 momentum seasonality, H005 pre-FOMC (blocked calendar), H008 commodity roll,
+  H006 time-series momentum, H013, H027, H028, H029, H031, H034, H030 composite.
 
 ## Blockers
 - H011 auction cycle BLOCKED: needs treasurydirect.gov or api.fiscaldata.treasury.gov allowlisted (mention in daily summary).

@@ -26,3 +26,4 @@
 | 2026-12-15T19:10Z | shift | E022 quarter-end (rejected), H039 spun off | Yahoo 9 SPDRs + SPY, EODHD monthly panel (local) | ok |
 | 2026-12-15T20:10Z | shift | E023 quarter-start reversal (rejected), H040 queued | EODHD monthly panel (local) | ok |
 | 2026-12-15T21:10Z | shift | E024 real-yield gold (rejected); H011 blocked | FRED DFII10 DTB3, Yahoo GLD GC=F | treasurydirect/fiscaldata hosts blocked |
+| 2026-12-15T22:10Z | shift | E025 copper/gold -> yields (rejected) | Yahoo HG=F GC=F IEF ZN=F, FRED DGS10 DTB3 | ok |

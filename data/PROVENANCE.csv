@@ -5395,3 +5395,6 @@ fetched_utc,source,key,url,rows
 2026-12-15T19:11:21+00:00,yahoo,SPY,https://query1.finance.yahoo.com/v8/finance/chart/SPY,7053
 2026-12-15T21:11:18+00:00,fred,DFII10,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,6247
 2026-12-15T21:11:19+00:00,yahoo,GC=F,https://query1.finance.yahoo.com/v8/finance/chart/GC=F,6268
+2026-12-15T22:10:55+00:00,yahoo,HG=F,https://query1.finance.yahoo.com/v8/finance/chart/HG=F,6603
+2026-12-15T22:10:55+00:00,fred,DGS10,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10,16945
+2026-12-15T22:10:57+00:00,yahoo,IEF,https://query1.finance.yahoo.com/v8/finance/chart/IEF,6135
