@@ -12,4 +12,4 @@ E008,H035,2026-12-15T07:00Z,experiments/E008_stock_reversal/run.py,experiments/E
 E009,H014,2026-12-15T07:40Z,experiments/E009_insider_clusters/run.py,experiments/E009_insider_clusters/prereg.md,4,0.061,0.27,35.2,rejected,Cluster buys +0.03%/mo t0.27; liquid-decile pocket (post-hoc) spun off H036
 E010,H036,2026-12-15T08:40Z,experiments/E010_insider_liquid_events/run.py,experiments/E010_insider_liquid_events/prereg.md,4,,0.91,,rejected,"22.5k events; +0.14%/event; 2006-12 t3.1, 2013-22 t-0.43 (decayed)"
 E011,H007,2026-12-15T09:30Z,experiments/E011_intraday_momentum/run.py,experiments/E011_intraday_momentum/prereg.md,4,-0.019,-0.05,1.0,rejected,"Last-30-min momentum ~1bp gross, nil net; first-half-hour signal negative"
-E012,H015,2026-12-15T10:35Z,experiments/E012_pead/run.py,experiments/E012_pead/prereg.md,4,,0.48,,rejected,EAR-sorted PEAD +0.30%/mo t0.48 in top-1000; negative in top-500
+E012,H015,2026-12-15T09:45Z,experiments/E012_pead/run.py,experiments/E012_pead/prereg.md,4,,0.48,,rejected,EAR-sorted PEAD +0.30%/mo t0.48 in top-1000; negative in top-500

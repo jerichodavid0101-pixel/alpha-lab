@@ -12,7 +12,7 @@ lab_branch: claude/project-thread-gx7ejv
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
-- 2026-12-15 09:33Z-10:35Z shift (long: SEC date fetch ~30 min): E012 PEAD REJECTED (t 0.48). Earnings
+- 2026-12-15 09:33Z shift (SEC date fetch ~30 min): E012 PEAD REJECTED (t 0.48). Earnings
   dates dataset committed (data/panels/earnings_8k202.parquet).
 - 2026-12-15 09:10Z shift: E011 intraday momentum into the close REJECTED (SPY t -0.05; ~1 bp gross).
   Massive plan: minute history from ~2017 only (2016 and earlier 403).
