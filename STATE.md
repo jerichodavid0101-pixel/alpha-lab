@@ -1,27 +1,25 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T00:11Z shift-E002
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 1 (E001 rejected). Cumulative variants tested: 4.
+- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 2 (E001, E002 rejected). Cumulative variants tested: 8.
 - Survivors: none yet.
 
 ## Last session
-- 2026-12-14: bootstrap session. Built lab/ toolkit (data loaders with provenance, evaluator with
-  holdout guard, Newey-West t, block bootstrap CI, deflated Sharpe, break-even cost). Registered 30
-  hypotheses. Ran E001: H001 month-end rebalancing REJECTED (primary NW t -0.37,
-  break-even 0.2 bp). Day 1 of the month reverses the late-month move; spun off H031.
+- 2026-12-15 00:10Z shift: E002 turn-of-month REJECTED (SPY TOM-minus-other t 1.35, 2008-22 t 0.34,
+  TOM-only Sharpe 0.41 < buy-hold 0.58; strong pre-1993 then decayed). Deprioritised H019/H021.
+- 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E002 / H002 turn-of-month equity drift: E001 showed a large day-1 effect, so testing it directly has
-  the highest information gain. Pre-register windows (-1..+3 etc.), test SPY 1993-2022 and ^GSPC 1950-1992
-  as out-of-time robustness, plus IWM/EFA.
-- Then H004 VIX term structure, H026 Treasury month-end extension, H012 crypto funding carry.
-- If EODHD_API_KEY / MASSIVE_API_KEY are present in the environment, prefer survivorship-free stock
-  universes (H014, H015) when their turn comes.
+- E003 / H004 VIX term-structure regime timing (^VIX/^VIX3M from 2006; ^VIX/^VXV). Risk-premium
+  mechanism, not calendar; register: long SPY when VIX/VIX3M < 1 at close else cash; variants threshold
+  0.9/1.0/1.1 and a continuous scaling; compare vs buy-hold and vs vol-managed (H022) benchmark.
+- Then H026 Treasury month-end index extension (TLT last days), H012 crypto funding carry (Binance),
+  H014/H015 single stocks with EODHD (keys present).
 
 ## Blockers
 - Stooq intermittently returns empty from this environment; Yahoo is primary.

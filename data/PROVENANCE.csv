@@ -4,3 +4,8 @@ fetched_utc,source,key,url,rows
 2026-12-14T23:08:31+00:00,yahoo,VFINX,https://query1.finance.yahoo.com/v8/finance/chart/VFINX,9305
 2026-12-14T23:08:33+00:00,yahoo,VUSTX,https://query1.finance.yahoo.com/v8/finance/chart/VUSTX,9305
 2026-12-14T23:08:42+00:00,yahoo,IEF,https://query1.finance.yahoo.com/v8/finance/chart/IEF,6134
+2026-12-15T00:11:22+00:00,yahoo,IWM,https://query1.finance.yahoo.com/v8/finance/chart/IWM,6677
+2026-12-15T00:11:26+00:00,yahoo,EFA,https://query1.finance.yahoo.com/v8/finance/chart/EFA,6362
+2026-12-15T00:11:30+00:00,yahoo,EWJ,https://query1.finance.yahoo.com/v8/finance/chart/EWJ,7736
+2026-12-15T00:11:34+00:00,yahoo,QQQ,https://query1.finance.yahoo.com/v8/finance/chart/QQQ,6985
+2026-12-15T00:11:38+00:00,yahoo,^GSPC,https://query1.finance.yahoo.com/v8/finance/chart/^GSPC,19360
