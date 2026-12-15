@@ -11,4 +11,6 @@ Frozen 2026-12-15T03:50Z.
 - Discovery 2020-01..2022-12: CAGR 10.4%, Sharpe 9.9, max DD -0.5%, 2022 +1.0%.
 - Known risks not in backtest: venue default (FTX), auto-deleveraging, USDT depeg, margin on short perp.
   Binance.com not available to Canadian residents; implementation needs a permitted venue.
-- Holdout look: see HOLDOUT_LOG.md and results/E005_holdout.md.
+- Holdout look done 2026-12-15 (results/E005_holdout.md): CAGR 3.5% 2023-26, Sharpe high but below
+  T-bills (~4.6%) in 3 of 4 years. **Status: survived discovery, fails economic hurdle out of sample.
+  Not a paper-trading candidate on its own.**

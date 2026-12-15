@@ -7,11 +7,14 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "experiments" / "E004_crypto_funding_carry"))
+sys.path.insert(0, str(ROOT))
 from lab import data, evaluate as ev  # noqa: E402
 import lab.evaluate as _e  # noqa: E402
 _e.TRADING_DAYS = 365
-from run import load  # E004 loader (same alignment)  # noqa: E402
+import importlib.util  # noqa: E402
+_spec = importlib.util.spec_from_file_location("e004run", ROOT / "experiments" / "E004_crypto_funding_carry" / "run.py")
+_m4 = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_m4)
+load = _m4.load  # E004 loader (same alignment)
 
 UNIV = "BTC ETH BNB XRP ADA LTC LINK BCH EOS TRX XLM ETC DOT DOGE SOL".split()
 

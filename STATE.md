@@ -1,15 +1,18 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T03:11Z shift-E005
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 4 (E001-E003 rejected; E004 carry = candidate). Cumulative variants tested: 16.
-- Survivors: none yet. Candidates: H012 funding carry (E004), awaiting E005 robustness.
+- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 5 + 1 holdout look. Cumulative variants tested: 20.
+- Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
+  No paper-trading candidates yet.
 
 ## Last session
+- 2026-12-15 03:10Z shift: E005 robustness passed (12 coins, weekly rebalance, post-peak > T-bills) ->
+  froze S001 -> single holdout look: +3.5%/yr 2023-26, below T-bills in 3 of 4 years. Spawned H032, H033.
 - 2026-12-15 02:10Z shift: E004 crypto funding carry CANDIDATE (BTC+ETH 2020-22: CAGR 10.1%, Sharpe 9.6,
   DD -0.8%, but 2022 only +1.2%). Contrarian funding signal (V4) rejected. E005 prereg committed.
 - 2026-12-15 01:10Z shift: E003 VIX term structure REJECTED (alpha t 1.14, no info beyond vol
@@ -19,12 +22,13 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E005 robustness of funding carry (prereg already committed: experiments/E005_funding_carry_robustness/
-  prereg.md). Do not change its criteria. If it passes, freeze as [S001] in SURVIVORS.md and do the one
-  holdout look (needs downloading 2023+ months: call binance_monthly(..., end_excl='2025-01') only inside
-  the holdout run).
-- Then H026 Treasury month-end index extension (TLT/IEF last days), H014 insider clusters and H015
-  earnings drift with EODHD (keys present).
+- E006 / H026 Treasury month-end index-extension buying (TLT/IEF/ZROZ over last 3 days of month vs SHY;
+  mechanism: Bloomberg index duration extension forces month-end buying of long bonds). Different from
+  the rejected E001 (that was relative stock/bond MTD performance).
+- Then H015 earnings drift and H014 insider clusters with EODHD (keys present; check plan quota first),
+  H032 cross-sectional funding carry (judge vs T-bills, include delisted perps).
+- Lessons: famous calendar effects decayed; regime timers too few episodes; crypto carry real but now ~cash.
+  Always judge market-neutral strategies against T-bills, not zero.
 
 ## Blockers
 - Stooq intermittently returns empty from this environment; Yahoo is primary.
