@@ -17,3 +17,4 @@ E013,H032,2026-12-15T10:25Z,experiments/E013_xs_funding_carry/run.py,experiments
 E014,H009,2026-12-15T11:20Z,experiments/E014_russell_recon/run.py,experiments/E014_russell_recon/prereg.md,4,,2.11,,rejected,Post-recon reversal +60bp t2.11 but 60% years positive; recon-day pressure t3.2
 E015,H022,2026-12-15T12:20Z,experiments/E015_vol_managed/run.py,experiments/E015_vol_managed/prereg.md,4,0.731,0.64,,rejected,Vol-managed alpha t>=1.5 in 1/6 assets; equal-risk portfolio adds nothing
 E016,H003,2026-12-15T13:20Z,experiments/E016_overnight/run.py,experiments/E016_overnight/prereg.md,4,0.452,,2.0,rejected,Overnight premium real gross (3.9bp/night SPY) but daily costs; SPY net Sharpe 0.45 < BH 0.58
+E017,H020,2026-12-15T14:20Z,experiments/E017_credit_lead/run.py,experiments/E017_credit_lead/prereg.md,4,0.695,-0.7,,rejected,Credit spread changes don't predict SPY weekly; HYG daily lead nil

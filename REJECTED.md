@@ -83,3 +83,8 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
   at 1 bp per side; 2013-2022 t 1.07. QQQ/IWM overnight beat buy-hold (0.58, 0.62 vs ~0.42).
 - Lesson: a real decomposition fact, but daily round trips make it a cost problem; useful only as an execution
   tilt (do buys near the close, sells near the open), not a standalone strategy.
+
+## E017 / H020 Credit spreads lead equities (2026-12-15)
+- Weekly BAA10Y change -> next-week SPY: slope t -0.70 (1993-2022), wrong sign in 2013-2022; daily HYG residual
+  lead also nil (t -0.47).
+- Lesson: no exploitable credit->equity diffusion lag at weekly/daily horizons with public data.

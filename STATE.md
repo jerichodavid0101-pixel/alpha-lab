@@ -1,17 +1,18 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T14:11Z shift-E017
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 16 + 2 holdout looks. Cumulative variants tested: 64.
+- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 17 + 2 holdout looks. Cumulative variants tested: 68.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-15 14:10Z shift: E017 credit-spread lead REJECTED (t -0.70; wrong sign 2013-22).
 - 2026-12-15 13:10Z shift: E016 overnight vs intraday REJECTED (SPY net Sharpe 0.45 < buy-hold; premium real
   gross, eaten by daily costs).
 - 2026-12-15 12:10Z shift: E015 vol-managed exposure REJECTED (1 of 6 assets, portfolio alpha t 0.64).
@@ -46,12 +47,14 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E017 / H020 credit-spread lead of equities: weekly change in FRED BAA10Y (and DBAA-DAAA quality spread)
-  predicting next-week SPY excess return; also HYG vs SPY daily lead-lag (HYG 2007+). Mechanism: credit desks
-  price default risk first; equity investors under-react. Rules: weekly (Fri close data -> trade Mon close to avoid
-  FRED publication lag; FRED daily yields are published next business day). Register OLS predictive t >= 2 and a
-  sign strategy beating buy-hold Sharpe by 0.15 with 2013-2022 holding up.
-- Then H017 ex-dividend high-yield ETFs, H024 BAB sector ETFs, H010 quarter-end, H011 auction cycle.
+- E018 / H017 ex-dividend day anomalies in high-yield/monthly-paying ETFs (dividend-capture clienteles,
+  tax-driven selling): around ex-dates of HYG, LQD, TLT, PFF, VYM, SPY (Yahoo 'events=div' dividends need a
+  loader: chart API returns events.dividends; extend lab.data.yahoo or call directly). Test: price drop on
+  ex-date vs dividend amount (drop ratio), and cumulative abnormal return days -5..-1 and +1..+5 vs a
+  duration/beta-matched benchmark. Strategy idea: buy at ex-date open/close after the drop. 2 bp per side.
+- Then H024 BAB in sector ETFs, H010 quarter-end, H011 auction cycle, H023 real-yield gold.
+- Campaign status: 17 experiments, 0 confirmed survivors. Plan to write the full FINAL_REPORT.md after ~25
+  resolved hypotheses or when the queue's best priors are exhausted.
 
 ## Blockers
 - FRED: ICE BofA OAS series history is truncated (~3 years) on FRED; use Moody's BAA10Y/DBAA/DAAA.

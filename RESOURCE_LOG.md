@@ -18,3 +18,4 @@
 | 2026-12-15T11:10Z | shift | E014 Russell recon (rejected, borderline) | Yahoo ^RUT ^GSPC | ok |
 | 2026-12-15T12:10Z | shift | E015 vol-managed (rejected) | Yahoo 6 ETFs | ok |
 | 2026-12-15T13:10Z | shift | E016 overnight (rejected) | Yahoo SPY QQQ IWM EFA | ok |
+| 2026-12-15T14:10Z | shift | E017 credit lead (rejected) | FRED BAA10Y DBAA DAAA, Yahoo SPY HYG | ok |
