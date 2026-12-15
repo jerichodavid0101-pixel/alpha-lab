@@ -14,3 +14,16 @@ Frozen 2026-12-15T03:50Z.
 - Holdout look done 2026-12-15 (results/E005_holdout.md): CAGR 3.5% 2023-26, Sharpe high but below
   T-bills (~4.6%) in 3 of 4 years. **Status: survived discovery, fails economic hurdle out of sample.
   Not a paper-trading candidate on its own.**
+
+## [S002] Treasury month-end buying: long Treasuries over the last 3 trading days of each month  (H026; E006 W1, E007)
+Frozen 2026-12-15T05:30Z.
+- Signal: calendar only. Enter at the close of the 4th-to-last trading day of the month (L-3), exit at the
+  close of the last trading day (L). Flat (in cash/T-bills) otherwise.
+- S002a: TLT, total return, 2 bps per unit turnover.
+- S002b: 10y Treasury futures ZN (1x notional), excluding Feb/May/Aug/Nov windows because of the contract roll
+  (live implementation would hold the next contract instead), 2 bps per unit turnover.
+- Discovery: TLT +13 bp/day in window vs other days (t 4.1), CAGR 4.3% on top of cash, vol 5.1%, max DD -12.5%;
+  ZN +7.3 bp/day (t 4.3) ex-roll, break-even 8 bp. TIP, GOVT, AGG show the same effect (t 3.1-3.6); LQD does not.
+- Mechanism note (E007 R4): per unit of duration the short end (SHY) moves as much or more, so this looks like
+  broad month-end Treasury demand (index rebalancing plus cash reinvestment), not only long-end extension.
+- Holdout look: see results/E007_holdout.md.

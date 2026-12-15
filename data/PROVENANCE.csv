@@ -66,3 +66,9 @@ fetched_utc,source,key,url,rows
 2026-12-15T03:33:56+00:00,binance,perp_1d:ETHUSDT:2020-01..2026-12,https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/1d/ETHUSDT-1d-{m}.zip,2526
 2026-12-15T03:34:39+00:00,binance,funding:ETHUSDT:2020-01..2026-12,https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-{m}.zip,7578
 2026-12-15T04:11:27+00:00,yahoo,SHY,https://query1.finance.yahoo.com/v8/finance/chart/SHY,6134
+2026-12-15T05:11:07+00:00,yahoo,ZN=F,https://query1.finance.yahoo.com/v8/finance/chart/ZN=F,6588
+2026-12-15T05:11:09+00:00,yahoo,ZB=F,https://query1.finance.yahoo.com/v8/finance/chart/ZB=F,6594
+2026-12-15T05:11:10+00:00,yahoo,LQD,https://query1.finance.yahoo.com/v8/finance/chart/LQD,6134
+2026-12-15T05:11:10+00:00,yahoo,TIP,https://query1.finance.yahoo.com/v8/finance/chart/TIP,5792
+2026-12-15T05:11:12+00:00,yahoo,GOVT,https://query1.finance.yahoo.com/v8/finance/chart/GOVT,3723
+2026-12-15T05:11:13+00:00,yahoo,AGG,https://query1.finance.yahoo.com/v8/finance/chart/AGG,5840
