@@ -54,3 +54,9 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
   -0.04 bp/day net (t -0.05); ex-2020 negative. QQQ/IWM same. First-half-hour version significantly negative net.
 - Lesson: LETF/gamma close flows are real but small and fully priced in ETF last-30-minute returns at
   retail-accessible costs; only sub-bp execution (market makers) could harvest it.
+
+## E012 / H015 Post-earnings-announcement drift (2026-12-15)
+- 54k announcements (8-K 2.02 dates) in top-1000 US stocks 2006-2022; top-vs-bottom decile of 2-day
+  announcement return, held 60 days: +0.30%/month net, t 0.48; top-500 version negative.
+- Lesson: like insider buying and reversal, a classic information-diffusion anomaly is gone in liquid names.
+  Remaining equity anomalies (if any) live in small/illiquid stocks where costs and capacity kill them.

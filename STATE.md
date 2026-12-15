@@ -1,17 +1,19 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T09:33Z shift-E012
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 11 + 2 holdout looks. Cumulative variants tested: 44.
+- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 12 + 2 holdout looks. Cumulative variants tested: 48.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-15 09:33Z-10:35Z shift (long: SEC date fetch ~30 min): E012 PEAD REJECTED (t 0.48). Earnings
+  dates dataset committed (data/panels/earnings_8k202.parquet).
 - 2026-12-15 09:10Z shift: E011 intraday momentum into the close REJECTED (SPY t -0.05; ~1 bp gross).
   Massive plan: minute history from ~2017 only (2016 and earlier 403).
 - 2026-12-15 08:10Z shift: E010 insider buys in liquid stocks (daily, 22.5k events) REJECTED: worked
@@ -37,14 +39,15 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E012 / H015 post-earnings-announcement drift, survivorship-free. Earnings dates: 8-K filings with item 2.02 from
-  data.sec.gov/submissions/CIK##########.json ('filings.recent' has form, filingDate, acceptanceDateTime,
-  items; older filings in the 'files' list). CIK<->ticker map: from the insider dataset (ISSUERCIK,
-  ISSUERTRADINGSYMBOL), which covers delisted firms. Limit to top-1000 dollar-volume names (panel) to keep
-  ~1,500 CIKs; respect 10 req/s. Surprise proxy: 3-day announcement return [0,+2] vs SPY (entry after
-  acceptance time; use day+1 close if accepted after 16:00). Long top-decile / short bottom-decile EAR,
-  hold 60 trading days from day +3. Prices: EODHD daily (cached in data/cache if same container).
-- Then H032 cross-sectional funding carry (judge vs T-bills), H022 vol-managed (own prereg).
+- E013 / H032 cross-sectional funding carry (crypto): each day rank Binance USD-M perps by trailing 7-day funding;
+  carry (long spot / short perp) only in the top tercile; judge vs T-bills (DTB3) not zero; universe must include
+  later-delisted perps if files exist. Data: lab.data.binance_monthly (spot_1d, perp_1d, funding) 2020-01..2022-12.
+  Downloading ~15 coins took ~15 min in E005; budget for it.
+- Then H022 vol-managed exposure across asset classes (own prereg; benchmark vs buy-hold at equal vol),
+  H009 Russell reconstitution (IWM vs SPY around the last Friday of June; ~20 events, low power -> also use
+  2023+ only as holdout).
+- Running lesson: 6 equity information/flow anomalies dead in liquid names after ~2012; 2 structural carry/
+  flow effects passed discovery but faded in 2023-26.
 
 ## Blockers
 - Massive plan: 1-minute history from ~2017 only.

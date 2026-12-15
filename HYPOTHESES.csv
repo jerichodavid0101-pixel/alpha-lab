@@ -13,7 +13,7 @@ H011,Treasury auction concession cycle,Dealers absorb supply; yields rise into a
 H012,Crypto perp funding-rate carry,Retail leverage demand makes funding persistently positive; delta-neutral carry; extremes predict reversals,crypto,Binance public data (data.binance.vision),4,holdout_failed_hurdle,2026-12-14,S001: holdout CAGR 3.5% < T-bills; edge competed away since 2023
 H013,Crypto intraday/weekday seasonality,"Session-driven flows (US open, funding times) create hour-of-day patterns",crypto,Binance hourly klines,3,queued,2026-12-14,
 H014,Insider purchase clusters,Opportunistic insider buying (multiple insiders) conveys information slowly incorporated,US equities,SEC EDGAR Form 4,3,rejected,2026-12-14,"E009: t=0.27, 2013-22 negative"
-H015,Post-earnings drift via announcement return,Investors under-react to earnings news; use announcement-window return as surprise,US equities,SEC 8-K 2.02 dates + Yahoo prices,3,queued,2026-12-14,
+H015,Post-earnings drift via announcement return,Investors under-react to earnings news; use announcement-window return as surprise,US equities,SEC 8-K 2.02 dates + Yahoo prices,3,rejected,2026-12-14,"E012: t=0.48, top-500 negative"
 H016,"Cross-asset lead-lag (copper/gold, bonds->equities)",Information diffuses slowly across asset-class desks,multi-asset,"Yahoo HG=F GC=F, FRED yields",2,queued,2026-12-14,
 H017,Ex-dividend day anomalies in high-yield ETFs,Tax/dividend-capture clienteles misprice ex-day drop,equity ETFs,Yahoo dividends,2,queued,2026-12-14,
 H018,Sector ETF short-term reversal,Liquidity provision: weekly losers rebound,sector ETFs,Yahoo XL* ETFs,1,queued,2026-12-14,stock-level version rejected in E008 (H035); ETF-sector version still queued but low prior

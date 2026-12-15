@@ -17,6 +17,9 @@ month-end-day close/adjclose/volume). EODHD plan has EOD, bulk, delisted lists; 
 Built dataset: data/panels/insider_purchases_2006_2022.parquet (SEC DERA insider datasets, Form 4 code P rows,
 filing date, issuer CIK/ticker, owner CIK/relationship, value).
 
+Built dataset: data/panels/earnings_8k202.parquet (SEC 8-K filings with item 2.02: form, filing date, acceptance
+time, cik, ticker; 3,773 CIKs of top-1000 panel names, incl. delisted).
+
 If a key is missing, log it under STATE.md Blockers and use free sources. Never write keys anywhere.
 
 Not reachable (not on allowlist): federalreserve.gov, treasurydirect.gov, cboe.com, nasdaq.com, kraken.
