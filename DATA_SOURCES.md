@@ -9,7 +9,7 @@
 | SEC EDGAR (www.sec.gov, data.sec.gov) | free JSON, `lab.data.sec_json` | filings, Form 4, 8-K dates, XBRL facts | 10 req/s limit; needs descriptive User-Agent | — |
 | Binance public data (data.binance.vision, api.binance.com) | free | crypto klines, funding rates, agg trades | venue-specific; US persons cannot trade Binance.com (execution caveat) | — |
 | EODHD (eodhd.com) | Jericho's paid sub; env `EODHD_API_KEY`; `lab.data.eodhd_eod/eodhd_json` | EOD incl. delisted tickers, fundamentals, earnings, splits/dividends | quota per plan; check before bulk pulls | Yahoo |
-| Massive, formerly Polygon (api.massive.com, api.polygon.io) | Jericho's paid sub; env `MASSIVE_API_KEY`; `lab.data.massive_aggs` | intraday/minute bars, trades/quotes depending on plan | plan rate limits | Yahoo 60m |
+| Massive, formerly Polygon (api.massive.com, api.polygon.io) | Jericho's paid sub; env `MASSIVE_API_KEY`; `lab.data.massive_aggs` | intraday/minute bars, trades/quotes depending on plan | plan: minute history from ~2017 (earlier dates 403) | Yahoo 60m |
 
 Built dataset: data/panels/us_monthly.parquet (EODHD month-end bulk, US common stocks incl. delisted, 2000-2022;
 month-end-day close/adjclose/volume). EODHD plan has EOD, bulk, delisted lists; NOT earnings calendar or fundamentals.

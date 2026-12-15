@@ -48,3 +48,9 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
   (t 3.1), gone 2013-2022 (t -0.43). IWM-adjusted and officer-only versions the same.
 - Lesson: confirms E009. Public Form 4 purchase information is priced quickly since ~2013 (aggregators,
   Form 4 data feeds). Drop insider-flow ideas unless combined with a non-public-feed-like edge (not allowed).
+
+## E011 / H007 Intraday momentum into the close (2026-12-15)
+- SPY 2017-2022 minute data: trading 15:30->close in the day's direction earns ~1 bp gross per side,
+  -0.04 bp/day net (t -0.05); ex-2020 negative. QQQ/IWM same. First-half-hour version significantly negative net.
+- Lesson: LETF/gamma close flows are real but small and fully priced in ETF last-30-minute returns at
+  retail-accessible costs; only sub-bp execution (market makers) could harvest it.

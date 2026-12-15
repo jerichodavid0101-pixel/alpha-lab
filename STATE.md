@@ -1,17 +1,19 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T09:11Z shift-E011
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 10 + 2 holdout looks. Cumulative variants tested: 40.
+- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 11 + 2 holdout looks. Cumulative variants tested: 44.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-15 09:10Z shift: E011 intraday momentum into the close REJECTED (SPY t -0.05; ~1 bp gross).
+  Massive plan: minute history from ~2017 only (2016 and earlier 403).
 - 2026-12-15 08:10Z shift: E010 insider buys in liquid stocks (daily, 22.5k events) REJECTED: worked
   2006-12 (t 3.1), gone 2013-22.
 - 2026-12-15 07:10Z shift: fetched SEC insider datasets 2006-2022 (purchases parquet committed). E009 insider
@@ -35,17 +37,17 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E011 / H007 intraday momentum into the close (mechanism: leveraged-ETF rebalancing and dealer gamma
-  hedging trade in the direction of the day's move in the last 30 minutes). Data: Massive (ex-Polygon)
-  minute aggregates via lab.data.massive_aggs for SPY (also QQQ, IWM). FIRST check how far back the plan's
-  minute history goes (request one day in 2005, 2010, 2016); if it is under ~5 years before 2023, the test is
-  underpowered: log it and switch to H015. Register: sign of return from prior close to 15:30 ET predicts the
-  15:30-16:00 return; trade 15:30 -> close; costs 1 bp per side.
-- Then H015 earnings drift (8-K 2.02 dates), H032 cross-sectional funding carry.
-- Running lesson: 4 published equity/flow anomalies decayed after ~2012; mechanical flow effects with a growing
-  driver (LETF AUM, options volume) are the best remaining prior.
+- E012 / H015 post-earnings-announcement drift, survivorship-free. Earnings dates: 8-K filings with item 2.02 from
+  data.sec.gov/submissions/CIK##########.json ('filings.recent' has form, filingDate, acceptanceDateTime,
+  items; older filings in the 'files' list). CIK<->ticker map: from the insider dataset (ISSUERCIK,
+  ISSUERTRADINGSYMBOL), which covers delisted firms. Limit to top-1000 dollar-volume names (panel) to keep
+  ~1,500 CIKs; respect 10 req/s. Surprise proxy: 3-day announcement return [0,+2] vs SPY (entry after
+  acceptance time; use day+1 close if accepted after 16:00). Long top-decile / short bottom-decile EAR,
+  hold 60 trading days from day +3. Prices: EODHD daily (cached in data/cache if same container).
+- Then H032 cross-sectional funding carry (judge vs T-bills), H022 vol-managed (own prereg).
 
 ## Blockers
+- Massive plan: 1-minute history from ~2017 only.
 - EODHD plan excludes calendar/earnings and fundamentals endpoints (HTTP 403). Bulk EOD costs 100 calls each
   (100k/day limit; the 2000-2022 monthly panel used ~27.7k).
 - Stooq intermittently returns empty from this environment; Yahoo is primary.
