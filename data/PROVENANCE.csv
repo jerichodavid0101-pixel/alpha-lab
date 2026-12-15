@@ -5361,3 +5361,17 @@ fetched_utc,source,key,url,rows
 2026-12-15T15:11:31+00:00,yahoo,PFF,https://query1.finance.yahoo.com/v8/finance/chart/PFF,4960
 2026-12-15T15:11:37+00:00,yahoo,VYM,https://query1.finance.yahoo.com/v8/finance/chart/VYM,5050
 2026-12-15T15:11:37+00:00,yahoo,XLU,https://query1.finance.yahoo.com/v8/finance/chart/XLU,6279
+2026-12-15T16:11:34+00:00,eodhd,div/AGG.US,https://eodhd.com/api/div/AGG.US,-1
+2026-12-15T16:11:35+00:00,eodhd,div/XLP.US,https://eodhd.com/api/div/XLP.US,-1
+2026-12-15T16:11:37+00:00,yahoo,XLP,https://query1.finance.yahoo.com/v8/finance/chart/XLP,6279
+2026-12-15T16:11:38+00:00,yahoo,JNK,https://query1.finance.yahoo.com/v8/finance/chart/JNK,4788
+2026-12-15T16:11:41+00:00,yahoo,EMB,https://query1.finance.yahoo.com/v8/finance/chart/EMB,4777
+2026-12-15T16:11:50+00:00,yahoo,MUB,https://query1.finance.yahoo.com/v8/finance/chart/MUB,4848
+2026-12-15T16:11:51+00:00,yahoo,BND,https://query1.finance.yahoo.com/v8/finance/chart/BND,4954
+2026-12-15T16:11:52+00:00,yahoo,DVY,https://query1.finance.yahoo.com/v8/finance/chart/DVY,5271
+2026-12-15T16:11:53+00:00,yahoo,SDY,https://query1.finance.yahoo.com/v8/finance/chart/SDY,5271
+2026-12-15T16:11:55+00:00,yahoo,SCHD,https://query1.finance.yahoo.com/v8/finance/chart/SCHD,3810
+2026-12-15T16:11:55+00:00,yahoo,HDV,https://query1.finance.yahoo.com/v8/finance/chart/HDV,3951
+2026-12-15T16:12:00+00:00,yahoo,XLRE,https://query1.finance.yahoo.com/v8/finance/chart/XLRE,2813
+2026-12-15T16:12:00+00:00,yahoo,VNQ,https://query1.finance.yahoo.com/v8/finance/chart/VNQ,5271
+2026-12-15T16:12:01+00:00,yahoo,BKLN,https://query1.finance.yahoo.com/v8/finance/chart/BKLN,3971

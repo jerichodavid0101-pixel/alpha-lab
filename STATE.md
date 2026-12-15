@@ -1,17 +1,19 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T16:11Z shift-E019
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 18 + 2 holdout looks. Cumulative variants tested: 72.
+- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 19 + 2 holdout looks. Cumulative variants tested: 73.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-15 16:10Z shift: E019 replication of post-ex weakness on 14 fresh ETFs FAILED (t -0.83). Ex-date inference
+  validated against EODHD dividends (100% match).
 - 2026-12-15 15:10Z shift: E018 ex-dividend REJECTED (pre-ex t 1.99); post-ex weakness t -3.4 -> H038 (test on
   a fresh ETF set). Yahoo returned HTTP 429 once; loader now falls back to query2.
 - 2026-12-15 14:10Z shift: E017 credit-spread lead REJECTED (t -0.70; wrong sign 2013-22).
@@ -49,12 +51,12 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E019 / H038 post-ex-dividend week underperformance on a FRESH ETF set (none of E018's 7): JNK, EMB, MUB, BND,
-  AGG, IEF, DVY, SDY, SCHD, HDV, XLP, XLRE, VNQ, BKLN (those with data 2007+). Same construction as E018 V3
-  (close 0 -> close +5, constant-mean abnormal, 4 bp round trip). Strategy = underweight/short for those 5 days.
-  Strict criteria (post-hoc origin): pooled calendar t <= -2.5, 2013-22 t <= -1.5, >= 9 of 14 ETFs negative.
-  Also verify ex-date inference against Yahoo events=div for 2 tickers.
-- Then H024 BAB in sector ETFs, H010 quarter-end, H011 auction cycle, H023 real-yield gold.
+- E020 / H024 betting-against-beta in sector ETFs: monthly, 9 SPDR sectors (XLB XLE XLF XLI XLK XLP XLU XLV XLY,
+  1999+), long low-beta / short high-beta, beta-neutralised (scale legs to beta 1), trailing 252d beta vs SPY.
+  Mechanism: leverage-constrained investors overpay for high beta. Criteria: NW t >= 2, 2013-22 positive,
+  beats equal-weight sector portfolio Sharpe.
+- Then H010 quarter-end, H011 auction cycle, H023 real-yield gold, H016 copper/gold -> yields.
+- Approaching campaign wrap-up: after ~3 more experiments, write the full FINAL_REPORT.md (all 10 sections).
 
 ## Blockers
 - FRED: ICE BofA OAS series history is truncated (~3 years) on FRED; use Moody's BAA10Y/DBAA/DAAA.

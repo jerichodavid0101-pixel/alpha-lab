@@ -20,3 +20,4 @@
 | 2026-12-15T13:10Z | shift | E016 overnight (rejected) | Yahoo SPY QQQ IWM EFA | ok |
 | 2026-12-15T14:10Z | shift | E017 credit lead (rejected) | FRED BAA10Y DBAA DAAA, Yahoo SPY HYG | ok |
 | 2026-12-15T15:10Z | shift | E018 ex-dividend (rejected), H038 spun off | Yahoo 7 ETFs | one HTTP 429; added query2 fallback |
+| 2026-12-15T16:10Z | shift | E019 post-ex replication (rejected) | Yahoo 14 ETFs, EODHD div for 2 | Yahoo events endpoint 429 -> used EODHD |

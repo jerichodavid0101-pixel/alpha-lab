@@ -93,3 +93,7 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 - Pre-ex run-up (close -6 -> -1): +15 bp/event net, calendar t 1.99 (bar 2.5), 2013-22 t 0.80.
 - Post-ex week underperformance (-21 bp, t -3.4) is stronger but post-hoc -> H038, to be tested on a different
   ETF set.
+
+## E019 / H038 Post-ex-dividend week underperformance, fresh ETFs (2026-12-15)
+- 1,519 ex-dates in 14 new ETFs: -5 bp, t -0.83; 8 of 14 negative. E018's t -3.4 did not replicate.
+- Lesson: the replication step works as intended; treat single-sample t of 3 with suspicion.
