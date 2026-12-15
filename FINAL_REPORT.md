@@ -8,7 +8,8 @@ Status: campaign in progress. See STATE.md.
    2023-26 holdout earned 3.5%/yr, below T-bills: the inefficiency has been competed away. Treasury
    month-end buying (S002) was very strong 1990-2022 (futures t ~4) but not confirmed in 2023-26 (t 0.8 TLT).
    Stock-level tests on survivorship-free EODHD data (reversal, insider buying) and intraday close momentum
-   (Massive minute data) were rejected; insider buying worked until ~2012 and then vanished.
+   (Massive minute data) were rejected; insider buying worked until ~2012 and then vanished. Earnings drift
+   (54k announcements) and cross-sectional crypto carry were also rejected.
 2. Hypotheses investigated: see HYPOTHESES.csv
 3. Experiments completed: see EXPERIMENTS.csv
 4. Rejected strategies: see REJECTED.md

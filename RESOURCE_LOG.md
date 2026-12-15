@@ -14,3 +14,4 @@
 | 2026-12-15T08:10Z | shift | E010 insider liquid daily events (rejected) | EODHD daily ~4.8k tickers (~4.8k calls) | ok |
 | 2026-12-15T09:10Z | shift | E011 intraday momentum (rejected) | Massive minute SPY QQQ IWM 2017-22 (216 calls) | ok |
 | 2026-12-15T09:33Z | shift | E012 PEAD (rejected) | SEC submissions ~4.5k requests; EODHD daily (mostly cached) | long data fetch |
+| 2026-12-15T10:10Z | shift | E013 xs funding carry (rejected) | Binance (cached) | leverage bug fixed before evaluation |

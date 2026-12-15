@@ -1,17 +1,19 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-15T10:11Z shift-E013
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 12 + 2 holdout looks. Cumulative variants tested: 48.
+- Hypotheses registered: 31 (HYPOTHESES.csv). Experiments run: 13 + 2 holdout looks. Cumulative variants tested: 52.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-15 10:10Z shift: E013 cross-sectional funding carry REJECTED (+0.5%/yr over all-coin carry, t 0.56;
+  2022 below T-bills). Crypto-carry line closed.
 - 2026-12-15 09:33Z shift (SEC date fetch ~30 min): E012 PEAD REJECTED (t 0.48). Earnings
   dates dataset committed (data/panels/earnings_8k202.parquet).
 - 2026-12-15 09:10Z shift: E011 intraday momentum into the close REJECTED (SPY t -0.05; ~1 bp gross).
@@ -39,15 +41,12 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-14 bootstrap: toolkit, 30 hypotheses, E001 month-end rebalancing REJECTED.
 
 ## Next up
-- E013 / H032 cross-sectional funding carry (crypto): each day rank Binance USD-M perps by trailing 7-day funding;
-  carry (long spot / short perp) only in the top tercile; judge vs T-bills (DTB3) not zero; universe must include
-  later-delisted perps if files exist. Data: lab.data.binance_monthly (spot_1d, perp_1d, funding) 2020-01..2022-12.
-  Downloading ~15 coins took ~15 min in E005; budget for it.
-- Then H022 vol-managed exposure across asset classes (own prereg; benchmark vs buy-hold at equal vol),
-  H009 Russell reconstitution (IWM vs SPY around the last Friday of June; ~20 events, low power -> also use
-  2023+ only as holdout).
-- Running lesson: 6 equity information/flow anomalies dead in liquid names after ~2012; 2 structural carry/
-  flow effects passed discovery but faded in 2023-26.
+- E014 / H009 Russell reconstitution: index funds trade at the close of the recon day (last Friday of June,
+  4th Friday from 2024 rules are in holdout only). Test IWM minus SPY from rank day (~early May) to recon close,
+  and the reversal in the 5 days after; 1990s-2022 using ^RUT (Yahoo, from 1987) vs ^GSPC. Only ~30 events: set
+  criteria on sign consistency (>= 70% of years) plus t >= 2.
+- Then H022 vol-managed exposure across asset classes (own prereg), H017 ex-dividend anomalies in high-yield ETFs,
+  H020 credit-spread lead of equities.
 
 ## Blockers
 - Massive plan: 1-minute history from ~2017 only.

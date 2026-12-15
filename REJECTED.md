@@ -60,3 +60,9 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
   announcement return, held 60 days: +0.30%/month net, t 0.48; top-500 version negative.
 - Lesson: like insider buying and reversal, a classic information-diffusion anomaly is gone in liquid names.
   Remaining equity anomalies (if any) live in small/illiquid stocks where costs and capacity kill them.
+
+## E013 / H032 Cross-sectional crypto funding carry (2026-12-15)
+- Top-tercile-by-funding carry, 15 Binance coins 2020-07..2022-12: 8.9%/yr vs 8.4% for the all-coin carry
+  (+0.5%/yr, t 0.56); 2022 -2.1% vs T-bills +2.0%.
+- Lesson: funding persistence is too short to pay for re-selection; the carry is a beta-to-leverage-demand,
+  not a sortable signal. Close the crypto-carry line unless a new mechanism appears.
