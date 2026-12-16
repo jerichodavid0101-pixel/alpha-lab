@@ -30,3 +30,4 @@
 | 2026-12-15T23:10Z | shift | Full FINAL_REPORT.md written | none | ok |
 | 2026-12-16T00:10Z | shift | E026 TSMOM (candidate), E027 prereg | Yahoo 8 ETFs, FRED DTB3 | ok |
 | 2026-12-16T01:10Z | shift | E027 TSMOM robustness (not frozen: DSR) | Yahoo 10 futures + 8 ETFs, FRED DTB3 | ok |
+| 2026-12-16T02:10Z | shift | E028 commodity roll (rejected) | Yahoo USO USL UNG UNL | ok |

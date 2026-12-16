@@ -123,3 +123,7 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 - Discovery t 2.61, Sharpe 0.59; replicates on futures (t 2.27), survives 10 bp costs and crisis exclusion.
 - Fails pre-registered deflated Sharpe (prob 0.12 with 105 trials). Not frozen; watchlist (strongest robust
   result of the campaign, but small).
+
+## E028 / H008 Commodity ETF roll pressure (2026-12-16)
+- Long USL / short USO over roll days 5-9: +41 bp gross, +17 bp net per event, t 0.99, 44% hit rate.
+- Natural gas (UNL/UNG) negative after costs; daily window dummy t 1.88. Known, lumpy, and costly to trade.

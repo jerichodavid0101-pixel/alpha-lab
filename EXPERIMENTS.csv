@@ -28,3 +28,4 @@ E024,H023,2026-12-15T21:14Z,experiments/E024_realyield_gold/run.py,experiments/E
 E025,H016,2026-12-15T22:13Z,experiments/E025_copper_gold/run.py,experiments/E025_copper_gold/prereg.md,4,0.126,0.59,,rejected,"Copper/gold 1m signal on IEF +0.07%/mo t0.59; ZN negative; yield slope t1.11"
 E026,H006,2026-12-16T00:14Z,experiments/E026_tsmom/run.py,experiments/E026_tsmom/prereg.md,4,0.591,2.61,,candidate,"TSMOM 8 ETFs V1 +0.26%/mo t2.61 Sharpe 0.59 alpha t2.32; 2013-22 t1.40"
 E027,H006,2026-12-16T01:14Z,experiments/E027_tsmom_robust/run.py,experiments/E027_tsmom_robust/prereg.md,4,0.591,2.61,,not_frozen,"Futures t2.27, 10bp t2.40, ex-crisis t2.56 pass; deflated Sharpe 0.12 fails"
+E028,H008,2026-12-16T02:14Z,experiments/E028_commodity_roll/run.py,experiments/E028_commodity_roll/prereg.md,4,,0.99,,rejected,"USL-USO roll days 5-9 +17bp net/event t0.99, hit 44%; UNG nil; daily dummy t1.88"
