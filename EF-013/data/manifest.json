@@ -1,0 +1,261 @@
+{
+ "yahoo_IWM": {
+  "source": "yahoo chart v8",
+  "rows": 6677,
+  "first": "2000-05-26",
+  "last": "2026-12-14",
+  "sha256_16": "b47e2fffba5a7bd8"
+ },
+ "yahoo_SPY": {
+  "source": "yahoo chart v8",
+  "rows": 8527,
+  "first": "1993-01-29",
+  "last": "2026-12-14",
+  "sha256_16": "42ac50ee904b7c9c"
+ },
+ "yahoo_VTWO": {
+  "source": "yahoo chart v8",
+  "rows": 4082,
+  "first": "2010-09-22",
+  "last": "2026-12-14",
+  "sha256_16": "8999aac4ce0a82a6"
+ },
+ "yahoo_IJR": {
+  "source": "yahoo chart v8",
+  "rows": 6677,
+  "first": "2000-05-26",
+  "last": "2026-12-14",
+  "sha256_16": "78b59483bb46e915"
+ },
+ "yahoo_VB": {
+  "source": "yahoo chart v8",
+  "rows": 5755,
+  "first": "2004-01-30",
+  "last": "2026-12-14",
+  "sha256_16": "3e689c195d6ffbec"
+ },
+ "yahoo_SCHA": {
+  "source": "yahoo chart v8",
+  "rows": 4304,
+  "first": "2009-11-03",
+  "last": "2026-12-14",
+  "sha256_16": "3a409145cfd881d9"
+ },
+ "yahoo_MDY": {
+  "source": "yahoo chart v8",
+  "rows": 7956,
+  "first": "1995-05-04",
+  "last": "2026-12-14",
+  "sha256_16": "96619ee45ef77a86"
+ },
+ "yahoo_IWN": {
+  "source": "yahoo chart v8",
+  "rows": 6634,
+  "first": "2000-07-28",
+  "last": "2026-12-14",
+  "sha256_16": "58d4a2fbcdb6ef5c"
+ },
+ "yahoo_IWO": {
+  "source": "yahoo chart v8",
+  "rows": 6634,
+  "first": "2000-07-28",
+  "last": "2026-12-14",
+  "sha256_16": "a000121e981bab3e"
+ },
+ "yahoo_TNA": {
+  "source": "yahoo chart v8",
+  "rows": 4544,
+  "first": "2008-11-19",
+  "last": "2026-12-14",
+  "sha256_16": "f9103a70105c1115"
+ },
+ "yahoo_URTY": {
+  "source": "yahoo chart v8",
+  "rows": 4236,
+  "first": "2010-02-11",
+  "last": "2026-12-14",
+  "sha256_16": "f2a45be669a0bb97"
+ },
+ "yahoo_QQQ": {
+  "source": "yahoo chart v8",
+  "rows": 6985,
+  "first": "1999-03-10",
+  "last": "2026-12-14",
+  "sha256_16": "eba1734643bcf172"
+ },
+ "yahoo_DIA": {
+  "source": "yahoo chart v8",
+  "rows": 7271,
+  "first": "1998-01-20",
+  "last": "2026-12-14",
+  "sha256_16": "0a3b157d1cf10da5"
+ },
+ "yahoo_IVV": {
+  "source": "yahoo chart v8",
+  "rows": 6682,
+  "first": "2000-05-19",
+  "last": "2026-12-14",
+  "sha256_16": "a07d303bffd5ea04"
+ },
+ "yahoo_IDX_RUT": {
+  "source": "yahoo chart v8",
+  "rows": 9306,
+  "first": "1990-01-02",
+  "last": "2026-12-14",
+  "sha256_16": "cd7f8cc1eedf0edb"
+ },
+ "yahoo_IDX_GSPC": {
+  "source": "yahoo chart v8",
+  "rows": 9306,
+  "first": "1990-01-02",
+  "last": "2026-12-14",
+  "sha256_16": "f591bf46cdcf41ad"
+ },
+ "yahoo_IDX_VIX": {
+  "source": "yahoo chart v8",
+  "rows": 9310,
+  "first": "1990-01-02",
+  "last": "2026-12-16",
+  "sha256_16": "c994e4b6d30b4261"
+ },
+ "yahoo_IDX_VIX3M": {
+  "source": "yahoo chart v8",
+  "rows": 5136,
+  "first": "2006-07-17",
+  "last": "2026-12-14",
+  "sha256_16": "504268442ed3d207"
+ },
+ "yahoo_RTY_F": {
+  "source": "yahoo chart v8",
+  "rows": 2377,
+  "first": "2017-07-10",
+  "last": "2026-12-16",
+  "sha256_16": "097469d538cc3c54"
+ },
+ "yahoo_ES_F": {
+  "source": "yahoo chart v8",
+  "rows": 6627,
+  "first": "2000-09-18",
+  "last": "2026-12-16",
+  "sha256_16": "3e56c9544cdb5a26"
+ },
+ "yahoo_HYG": {
+  "source": "yahoo chart v8",
+  "rows": 4952,
+  "first": "2007-04-11",
+  "last": "2026-12-14",
+  "sha256_16": "8f1a914d834ea651"
+ },
+ "yahoo_LQD": {
+  "source": "yahoo chart v8",
+  "rows": 6134,
+  "first": "2002-07-30",
+  "last": "2026-12-14",
+  "sha256_16": "e6c6af79993c9a9b"
+ },
+ "yahoo_TLT": {
+  "source": "yahoo chart v8",
+  "rows": 6134,
+  "first": "2002-07-30",
+  "last": "2026-12-14",
+  "sha256_16": "343572d04a1163af"
+ },
+ "yahoo_IEF": {
+  "source": "yahoo chart v8",
+  "rows": 6134,
+  "first": "2002-07-30",
+  "last": "2026-12-14",
+  "sha256_16": "29b39f1f98ff5d09"
+ },
+ "yahoo_UUP": {
+  "source": "yahoo chart v8",
+  "rows": 4980,
+  "first": "2007-03-01",
+  "last": "2026-12-14",
+  "sha256_16": "210e4b12466ddfff"
+ },
+ "yahoo_RSP": {
+  "source": "yahoo chart v8",
+  "rows": 5944,
+  "first": "2003-05-01",
+  "last": "2026-12-14",
+  "sha256_16": "0c84623f4598b322"
+ },
+ "yahoo_XLF": {
+  "source": "yahoo chart v8",
+  "rows": 7037,
+  "first": "1998-12-22",
+  "last": "2026-12-14",
+  "sha256_16": "c7491f7e674c38ef"
+ },
+ "yahoo_KRE": {
+  "source": "yahoo chart v8",
+  "rows": 5152,
+  "first": "2006-06-22",
+  "last": "2026-12-14",
+  "sha256_16": "1c1724c1f9bbd7f2"
+ },
+ "fred_DGS10": {
+  "source": "FRED fredgraph csv",
+  "rows": 16945,
+  "first": "1962-01-02",
+  "last": "2026-12-14",
+  "sha256_16": "55209b6ecf1de00d"
+ },
+ "fred_DGS2": {
+  "source": "FRED fredgraph csv",
+  "rows": 13185,
+  "first": "1976-06-01",
+  "last": "2026-12-14",
+  "sha256_16": "90dfde8f1182b007"
+ },
+ "fred_DGS3MO": {
+  "source": "FRED fredgraph csv",
+  "rows": 11815,
+  "first": "1981-09-01",
+  "last": "2026-12-14",
+  "sha256_16": "545ed0931cbdf952"
+ },
+ "fred_BAMLH0A0HYM2": {
+  "source": "FRED fredgraph csv",
+  "rows": 792,
+  "first": "2023-12-18",
+  "last": "2026-12-14",
+  "sha256_16": "85644ac524e96cb3"
+ },
+ "fred_BAMLC0A0CM": {
+  "source": "FRED fredgraph csv",
+  "rows": 792,
+  "first": "2023-12-18",
+  "last": "2026-12-14",
+  "sha256_16": "9376b60346760092"
+ },
+ "fred_DTWEXBGS": {
+  "source": "FRED fredgraph csv",
+  "rows": 5465,
+  "first": "2006-01-02",
+  "last": "2026-12-11",
+  "sha256_16": "f8b5dd87159f02f2"
+ },
+ "fred_VIXCLS": {
+  "source": "FRED fredgraph csv",
+  "rows": 9640,
+  "first": "1990-01-02",
+  "last": "2026-12-14",
+  "sha256_16": "5333354fc2c10d29"
+ },
+ "fred_T10Y2Y": {
+  "source": "FRED fredgraph csv",
+  "rows": 13186,
+  "first": "1976-06-01",
+  "last": "2026-12-15",
+  "sha256_16": "5dec683d31929813"
+ },
+ "fred_NFCI": {
+  "source": "FRED fredgraph csv",
+  "rows": 2918,
+  "first": "1971-01-08",
+  "last": "2026-12-04",
+  "sha256_16": "d0e08b52b66c8bf9"
+ }
+}
