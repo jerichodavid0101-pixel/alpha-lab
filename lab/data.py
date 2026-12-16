@@ -66,11 +66,14 @@ def yahoo(ticker: str, start: str = "1990-01-01", interval: str = "1d") -> pd.Da
     Note: Yahoo adjclose is back-adjusted with today's information (dividends);
     fine for total-return series, NOT a point-in-time price for level-based rules.
     """
-    name = f"yahoo_{ticker.replace('^', 'IDX_').replace('=', '_')}_{interval}"
+    # Cache key has no start date, so always fetch the full history and slice on return. (Before
+    # 2026-12-16 the first caller's start was cached and later callers asking for earlier data got a
+    # truncated series; see results/E030.md.)
+    name = f"yahoo_full_{ticker.replace('^', 'IDX_').replace('=', '_')}_{interval}"
     df = _cached(name)
     if df is not None:
-        return df
-    p1 = int(pd.Timestamp(start, tz="UTC").timestamp())
+        return df[df.index >= pd.Timestamp(start)]
+    p1 = int(pd.Timestamp("1970-01-02", tz="UTC").timestamp())
     p2 = int(time.time())
     params = {"period1": p1, "period2": p2, "interval": interval, "events": "div,splits", "includeAdjustedClose": "true"}
     for host in ["query1", "query2", "query1"]:  # fall back on 429 rate limits
@@ -93,7 +96,7 @@ def yahoo(ticker: str, start: str = "1990-01-01", interval: str = "1d") -> pd.Da
     df = df[~df.index.duplicated(keep="last")].dropna(subset=["close"]).astype(float)
     _save(name, df)
     _log("yahoo", ticker, url, len(df))
-    return df
+    return df[df.index >= pd.Timestamp(start)]
 
 
 def yahoo_panel(tickers, field: str = "adjclose", start: str = "1990-01-01") -> pd.DataFrame:
