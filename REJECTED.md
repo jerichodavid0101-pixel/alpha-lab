@@ -145,3 +145,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E034 / H034 Mid-month Treasury coupon reinvestment (2026-12-16)
 - TLT around the 15th: +7.9 bp/day vs other days (t 1.91); absent in 1990-2002 (VUSTX t -0.50). Too small to trade.
+
+## E035 / H013 Crypto pre-funding-hour pressure (2026-12-16)
+- Hour before funding settlement, trade against funding sign: BTC +1.5 bp gross (t 1.11), ETH -0.6 bp; net negative.

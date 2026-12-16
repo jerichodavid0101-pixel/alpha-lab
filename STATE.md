@@ -1,17 +1,18 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-16T08:12Z shift-E035
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 34 (HYPOTHESES.csv). Experiments run: 34 + 2 holdout looks. Cumulative variants tested: 133.
+- Hypotheses registered: 34 (HYPOTHESES.csv). Experiments run: 35 + 2 holdout looks. Cumulative variants tested: 137.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-16 08:10Z shift: E035 crypto pre-funding hour REJECTED (BTC +1.5 bp gross, t 1.11). Added spot_1h loader.
 - 2026-12-16 07:10Z shift: E034 mid-month coupon reinvestment REJECTED (TLT t 1.91; 1990-2002 negative).
 - 2026-12-16 06:20Z (same shift): E033 rebalancing robustness: mechanism R1 t 6.4, dose-response +73 vs -4 bp,
   ex-crisis t 3.5 PASS; 10 bp cost stress t 0.57 FAILS -> not frozen, watchlist. H041 (large-gap only) logged.
@@ -80,10 +81,11 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- E035 / H013 crypto intraday/weekday seasonality: pre-register first. Binance hourly klines would be large;
-  use Massive or Binance 1h for BTC/ETH 2019-2022 (check lab.data support; add '1h' kind if needed).
+- E036 / H019 option-expiration week effect: pre-register first. Third Friday computable from the calendar;
+  SPY/QQQ/IWM 1994-2022, OPEX week (Mon-Fri) and OPEX Friday vs other days; also the week after.
+- Queue after that: H021 pre-holiday, H018 sector short-term reversal, H025 bond ETF discount reversion, H040,
+  H033 (needs a permitted venue), H005 (blocked), H030 composite (only if something survives).
 - Rule from the audit: in every results file, print each series' first date and compare to its known inception.
-- Remaining queue: H040 momentum seasonality, H005 pre-FOMC (blocked calendar), H030 composite.
 
 ## Blockers
 - H011 auction cycle BLOCKED: needs treasurydirect.gov or api.fiscaldata.treasury.gov allowlisted (mention in daily summary).
