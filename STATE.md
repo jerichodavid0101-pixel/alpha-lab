@@ -1,17 +1,18 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-16T20:12Z shift-E047
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 50 (HYPOTHESES.csv). Experiments run: 46 + 2 holdout looks. Cumulative variants tested: 181.
+- Hypotheses registered: 50 (HYPOTHESES.csv). Experiments run: 47 + 2 holdout looks. Cumulative variants tested: 185.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-16 20:10Z shift: E047 bitcoin CME gap fill REJECTED (fade net t -0.29; fill 67% vs 61% null).
 - 2026-12-16 19:10Z shift: E046 insider selling clusters REJECTED (event excess +0.07%/mo, short net t -1.51).
   Built data/panels/insider_sales_2006_2022.parquet (2.33M Form 4 sales).
 - 2026-12-16 18:10Z shift (ran long, ~80 min, due to SEC refetch): E045 stand-alone 5.02 8-Ks REJECTED (CAR20
@@ -96,8 +97,11 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- H049 CME gap / weekend-to-Monday effect: Yahoo BTC=F vs Binance spot daily (and 1h spot for the gap). Then
-  register new hypotheses (queue is nearly empty: remaining are blocked H011/H025/H047).
+- Queue is empty except blocked H011/H025/H047 and low-priority H005/H018/H030/H033 (check their status).
+  Next shift: register a new batch H051-H058 (ideas: 13F-free ones using our panels, e.g. 8-K item 2.02 timing
+  after-hours vs intraday, dividend initiations from EODHD dividends, SEC filing-delay (NT 10-K) shorts, crypto
+  listing effects on Binance, turn-of-year tax-loss reversal in small caps, S&P index deletions), then run the
+  highest-priority one.
 - Background jobs: default limit is 30 min; pass timeout up to 7200000 and make long fetches resumable.
 - Daily summary due 01:47Z (8:47 PM Toronto).
 - Rule from the audit: in every results file, print each series' first date and compare to its known inception.

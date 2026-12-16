@@ -182,3 +182,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E046 / H044 Insider selling clusters (2026-12-16)
 - 45,451 cluster events (>=3 insiders, >=$1M): event stocks +0.07%/mo vs liquidity decile; short net -0.19%/mo (t -1.51), 2013-22 -0.34%. No variant works. Insider sales carry no exploitable bad news here.
+
+## E047 / H049 Bitcoin CME weekend gap fill (2026-12-16)
+- 162 gaps >= 1% 2018-22: fading earns -0.21%/trade net (t -0.29); gaps fill 67% of the time vs 61% for any level that far away. Lesson: 'gaps fill' is a base-rate illusion.

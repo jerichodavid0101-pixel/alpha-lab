@@ -49,3 +49,4 @@
 | 2026-12-16T17:10Z | shift | E044 GDX/GLD (rejected) | Yahoo GDX GLD SPY | ok |
 | 2026-12-16T18:10Z | shift (long) | E045 5.02 8-Ks (rejected); SEC 8-K refetch x2 (~75 min, first killed at 30-min limit) | data.sec.gov submissions 3,679 CIKs; EODHD EOD 1,936 tickers | background limit; made resumable |
 | 2026-12-16T19:10Z | shift | E046 insider selling (rejected); rebuilt SEC insider sales 2006-2022 (~20 min, resumable) | www.sec.gov DERA insider zips x68, EODHD monthly panel | ok |
+| 2026-12-16T20:10Z | shift | E047 CME gap (rejected) | Binance spot 1h BTCUSDT 2017-12..2022-12 | ok |

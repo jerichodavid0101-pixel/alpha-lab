@@ -12292,3 +12292,4 @@ fetched_utc,source,key,url,rows
 2026-12-16T19:17:39+00:00,eodhd,ZWS.US,https://eodhd.com/api/eod/ZWS.US,3700
 2026-12-16T19:17:39+00:00,eodhd,ZTS.US,https://eodhd.com/api/eod/ZTS.US,3490
 2026-12-16T19:20:59+00:00,sec,insider datasets 2006q1-2022q4 (S only),https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/,2330492
+2026-12-16T20:12:06+00:00,binance,spot_1h:BTCUSDT:2017-12..2023-01,https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-{m}.zip,44449
