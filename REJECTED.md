@@ -134,3 +134,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E030 / H028 Jobs-report-day equity premium (2026-12-16)
 - SPY +12 bp more on jobs days than other days (t 1.83); strategy +11.8 bp/event, t 1.65; IWM nil.
+
+## E031 / H029 Small-cap 1-month reversal (2026-12-16)
+- Gross reversal ~+0.4%/mo in stocks ranked 1,001-3,000, but ~1%/mo of costs at 30 bp/side: net -0.60%, t -2.35.

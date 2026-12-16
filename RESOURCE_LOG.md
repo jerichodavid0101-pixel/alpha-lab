@@ -33,3 +33,4 @@
 | 2026-12-16T02:10Z | shift | E028 commodity roll (rejected) | Yahoo USO USL UNG UNL | ok |
 | 2026-12-16T03:10Z | shift | E029 crypto weekend (rejected) | Binance spot daily BTC ETH | ok |
 | 2026-12-16T04:10Z | shift | E030 jobs day (rejected); Yahoo cache bug fix + audit of 21 experiments | Yahoo (full refetch), local panels | E005 audit rerun stopped (Binance refetch slow) |
+| 2026-12-16T05:10Z | shift | E031 small-cap reversal (rejected) | EODHD monthly panel (local) | ok |

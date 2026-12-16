@@ -31,3 +31,4 @@ E027,H006,2026-12-16T01:14Z,experiments/E027_tsmom_robust/run.py,experiments/E02
 E028,H008,2026-12-16T02:14Z,experiments/E028_commodity_roll/run.py,experiments/E028_commodity_roll/prereg.md,4,,0.99,,rejected,"USL-USO roll days 5-9 +17bp net/event t0.99, hit 44%; UNG nil; daily dummy t1.88"
 E029,H027,2026-12-16T03:13Z,experiments/E029_crypto_weekend/run.py,experiments/E029_crypto_weekend/prereg.md,4,,-1.72,,rejected,"Fade BTC weekend move on Monday -22bp gross/trade; slope t0.05"
 E030,H028,2026-12-16T04:25Z,experiments/E030_jobs_day/run.py,experiments/E030_jobs_day/prereg.md,4,,1.83,,rejected,"SPY jobs-day diff +12bp t1.83; strategy t1.65; IWM nil. Found+fixed yahoo cache start bug"
+E031,H029,2026-12-16T05:20Z,experiments/E031_smallcap_reversal/run.py,experiments/E031_smallcap_reversal/prereg.md,4,-0.414,-2.35,,rejected,"Small-cap (rank 1001-3000) reversal net -0.60%/mo t-2.35 at 30bp; momentum t1.28"

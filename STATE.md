@@ -1,17 +1,18 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-16T05:12Z shift-E031
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 33 (HYPOTHESES.csv). Experiments run: 30 + 2 holdout looks. Cumulative variants tested: 117.
+- Hypotheses registered: 33 (HYPOTHESES.csv). Experiments run: 31 + 2 holdout looks. Cumulative variants tested: 121.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-16 05:10Z shift: E031 small-cap reversal REJECTED (net -0.60%/mo, t -2.35; gross ~+0.4% eaten by costs).
 - 2026-12-16 04:10Z shift: E030 jobs-day premium REJECTED (SPY diff t 1.83). Found + fixed Yahoo cache bug
   (start date ignored). Audit re-ran all Yahoo experiments: E020 sector BAB was a truncated-data artifact
   (t 2.11 -> 0.38); no other verdict changes. results/AUDIT_2026-12-16.md.
@@ -74,9 +75,9 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- E031 / H029 low-liquidity small-cap ETF momentum vs reversal: pre-register first.
+- E032 / H031 month-end reversal excluding first day of month (L-2..L): pre-register first (see HYPOTHESES.csv).
 - Rule from the audit: in every results file, print each series' first date and compare to its known inception.
-- Remaining queue: H040 momentum seasonality, H005 pre-FOMC (blocked calendar), H013, H029, H031, H034, H030 composite.
+- Remaining queue: H040 momentum seasonality, H005 pre-FOMC (blocked calendar), H013, H031, H034, H030 composite.
 
 ## Blockers
 - H011 auction cycle BLOCKED: needs treasurydirect.gov or api.fiscaldata.treasury.gov allowlisted (mention in daily summary).
