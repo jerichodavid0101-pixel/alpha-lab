@@ -1,17 +1,19 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-16T19:22Z shift-E046
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 50 (HYPOTHESES.csv). Experiments run: 45 + 2 holdout looks. Cumulative variants tested: 177.
+- Hypotheses registered: 50 (HYPOTHESES.csv). Experiments run: 46 + 2 holdout looks. Cumulative variants tested: 181.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-16 19:10Z shift: E046 insider selling clusters REJECTED (event excess +0.07%/mo, short net t -1.51).
+  Built data/panels/insider_sales_2006_2022.parquet (2.33M Form 4 sales).
 - 2026-12-16 18:10Z shift (ran long, ~80 min, due to SEC refetch): E045 stand-alone 5.02 8-Ks REJECTED (CAR20
   +0.09%, t 0.65). Built data/panels/sec_8k_all_items.parquet (720k 8-Ks). Fixed EODHD cache start bug.
 - 2026-12-16 17:10Z shift: E044 GDX/GLD spread REJECTED narrowly (37 trades, +3.7%/trade, t 1.83, Sharpe 0.38).
@@ -94,9 +96,8 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- E046 / H044 insider selling clusters: needs Form 345 code-S rows; insider_purchases panel has only code P.
-  Check lab/ or experiments/E009 fetch code for the raw SEC insider datasets (quarterly zips on www.sec.gov) and
-  rebuild sales 2006-2022 (watch the 30-min background limit: make it resumable). Then H049 CME gap.
+- H049 CME gap / weekend-to-Monday effect: Yahoo BTC=F vs Binance spot daily (and 1h spot for the gap). Then
+  register new hypotheses (queue is nearly empty: remaining are blocked H011/H025/H047).
 - Background jobs: default limit is 30 min; pass timeout up to 7200000 and make long fetches resumable.
 - Daily summary due 01:47Z (8:47 PM Toronto).
 - Rule from the audit: in every results file, print each series' first date and compare to its known inception.

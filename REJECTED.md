@@ -179,3 +179,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E045 / H045 Stand-alone executive-change 8-Ks (2026-12-16)
 - 18,432 events: day 0 -7 bp; CAR(+1,+20) +0.09% (t 0.65); short strategy -0.48%/trade net. No under-reaction.
+
+## E046 / H044 Insider selling clusters (2026-12-16)
+- 45,451 cluster events (>=3 insiders, >=$1M): event stocks +0.07%/mo vs liquidity decile; short net -0.19%/mo (t -1.51), 2013-22 -0.34%. No variant works. Insider sales carry no exploitable bad news here.
