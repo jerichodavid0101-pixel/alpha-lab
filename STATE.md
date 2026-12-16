@@ -104,7 +104,8 @@ lab_branch: claude/project-thread-gx7ejv
   issuance (SEC companyfacts), H055 Binance listings, H052 (needs 8-K acceptance times). H056 likely blocked
   (no index membership history).
 - Background jobs: default limit is 30 min; pass timeout up to 7200000 and make long fetches resumable.
-- Daily summary due 01:47Z (8:47 PM Toronto).
+- CADENCE CHANGE 2026-12-16 (Jericho): lab runs ONCE A DAY. Hourly shifts are off; the 8:47 PM Toronto (01:47Z)
+  daily run posts the summary, then runs one shift.
 - Rule from the audit: in every results file, print each series' first date and compare to its known inception.
 
 ## Blockers
