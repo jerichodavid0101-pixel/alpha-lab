@@ -41,3 +41,4 @@
 | 2026-12-16T09:10Z | shift | E036 OPEX week (rejected) | Yahoo SPY QQQ IWM, FRED DTB3 | ok |
 | 2026-12-16T10:10Z | shift | E037 pre-holiday (rejected) | Yahoo SPY IWM ^GSPC | ok |
 | 2026-12-16T11:10Z | shift | E038 sector weekly reversal (rejected) | Yahoo SPDR + Vanguard sectors | ok |
+| 2026-12-16T12:10Z | shift | E039 momentum seasonality (rejected); H025 blocked | EODHD monthly panel (local) | ok |

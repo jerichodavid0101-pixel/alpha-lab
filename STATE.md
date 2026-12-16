@@ -1,17 +1,19 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-16T12:12Z shift-E039
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 34 (HYPOTHESES.csv). Experiments run: 38 + 2 holdout looks. Cumulative variants tested: 149.
+- Hypotheses registered: 34 (HYPOTHESES.csv). Experiments run: 39 + 2 holdout looks. Cumulative variants tested: 153.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-16 12:10Z shift: E039 momentum seasonality overlay REJECTED narrowly (Sharpe +0.18 < 0.2). H025 BLOCKED
+  (no ETF NAV history).
 - 2026-12-16 11:10Z shift: E038 sector weekly reversal REJECTED (+1.4 bp/wk, t 0.24).
 - 2026-12-16 10:10Z shift: E037 pre-holiday REJECTED (1950-92 t 6.8; SPY 1993-2022 t 0.89, faded).
 - 2026-12-16 09:10Z shift: E036 option-expiration week REJECTED (SPY diff -0.2 bp, t -0.07).
@@ -84,13 +86,16 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- E039 / H025 bond ETF discount mean reversion in stress: pre-register first. Needs ETF NAV history; Yahoo has
-  no NAV series for most bond ETFs (check '^IV' tickers or EODHD); if unavailable, log blocker and do H040.
-- Queue after that: H040,
-  H033 (needs a permitted venue), H005 (blocked), H030 composite (only if something survives).
+- QUEUE EXHAUSTED (left: H033 needs a permitted venue, H005/H011/H025 blocked, H030 needs survivors).
+  NEXT SHIFT: register a new batch of 8-10 hypotheses (H042+) in HYPOTHESES.csv with mechanisms, using data we
+  can reach (Yahoo, FRED, SEC Form 4/8-K panels, EODHD monthly panel + EOD, Binance, Massive minute 2017+).
+  Ideas to consider: 13F/insider *selling* clusters, SEC 8-K item types (e.g. 5.02 CEO departures), index
+  deletion effects, Massive minute data closing-auction imbalance proxies, VIX futures roll (VXX/VIXY), FX carry
+  via currency ETFs, earnings-date volatility premium. Then pre-register and run the best one.
 - Rule from the audit: in every results file, print each series' first date and compare to its known inception.
 
 ## Blockers
+- H025 bond ETF discounts: needs daily NAV history (not in Yahoo or EODHD plan).
 - H011 auction cycle BLOCKED: needs treasurydirect.gov or api.fiscaldata.treasury.gov allowlisted (mention in daily summary).
 - FRED: ICE BofA OAS series history is truncated (~3 years) on FRED; use Moody's BAA10Y/DBAA/DAAA.
 - Massive plan: 1-minute history from ~2017 only.

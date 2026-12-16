@@ -157,3 +157,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E038 / H018 Sector ETF weekly reversal (2026-12-16)
 - Long past-week loser sectors / short winners: +1.4 bp/week net (t 0.24); Vanguard replication negative.
+
+## E039 / H040 Momentum seasonality overlay (2026-12-16)
+- Skipping momentum in Jan/Apr/Jul/Oct: Sharpe 0.37 -> 0.55 (+0.18, bar 0.2). Driven by April alone; post-hoc.

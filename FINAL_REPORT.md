@@ -68,6 +68,7 @@ the authoritative registration time) and results/E###.md + .json.
 | E036 | Option-expiration week | -0.07 | rejected |
 | E037 | Pre-holiday effect | 0.89 (1950-92: 6.76) | rejected (faded) |
 | E038 | Sector ETF weekly reversal | 0.24 | rejected |
+| E039 | Momentum seasonality overlay | 2.66 (Sharpe gain 0.18) | rejected (narrowly; post-hoc) |
 
 ## 4. Rejected strategies
 REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.
