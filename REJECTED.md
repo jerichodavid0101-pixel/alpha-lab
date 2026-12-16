@@ -185,3 +185,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E047 / H049 Bitcoin CME weekend gap fill (2026-12-16)
 - 162 gaps >= 1% 2018-22: fading earns -0.21%/trade net (t -0.29); gaps fill 67% of the time vs 61% for any level that far away. Lesson: 'gaps fill' is a base-rate illusion.
+
+## E048 / H051 Tax-loss January reversal in liquid losers (2026-12-16)
+- 21 Januaries 2002-22, loser decile in dollar-volume deciles 2-9: -0.96% net excess (t -1.01); January minus other months +0.18% (t 0.18). Lesson: the January effect does not reach tradeable stocks.

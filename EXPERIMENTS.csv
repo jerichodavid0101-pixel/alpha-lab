@@ -48,3 +48,4 @@ E044,H048,2026-12-16T17:20Z,experiments/E044_gdx_gld/run.py,experiments/E044_gdx
 E045,H045,2026-12-16T19:25Z,experiments/E045_exec_departure/run.py,experiments/E045_exec_departure/prereg.md,4,,0.65,,rejected,"18,432 stand-alone 5.02 8-Ks: day0 -7bp; CAR20 +0.09% t0.65; short net -0.48%/trade"
 E046,H044,2026-12-16T19:50Z,experiments/E046_insider_selling/run.py,experiments/E046_insider_selling/prereg.md,4,-0.44,-1.51,,rejected,"45,451 sell clusters; event excess +0.07%/mo gross; short net -0.19%/mo t-1.51; 2013-22 -0.34%"
 E047,H049,2026-12-16T20:20Z,experiments/E047_cme_gap/run.py,experiments/E047_cme_gap/prereg.md,4,,-0.29,,rejected,"162 gaps>=1%: fade net -0.21%/trade t-0.29; fill 67% vs null 61%"
+E048,H051,2026-12-16T21:20Z,experiments/E048_tax_loss_january/run.py,experiments/E048_tax_loss_january/prereg.md,4,,-1.01,,rejected,"Liquid Dec losers in Jan: -0.96% net t-1.01; vs other months +0.18% Welch t0.18"
