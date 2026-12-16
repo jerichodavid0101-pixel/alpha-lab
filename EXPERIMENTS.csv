@@ -26,3 +26,4 @@ E022,H010,2026-12-15T19:15Z,experiments/E022_quarter_end/run.py,experiments/E022
 E023,H039,2026-12-15T20:13Z,experiments/E023_qstart_rev/run.py,experiments/E023_qstart_rev/prereg.md,4,,1.41,,rejected,"QS3 LMW diff +2.7%/mo t2.28 but standalone strategy t1.41, hit 50%"
 E024,H023,2026-12-15T21:14Z,experiments/E024_realyield_gold/run.py,experiments/E024_realyield_gold/prereg.md,4,0.279,1.39,,rejected,"Real-yield 1m-change gold timing +0.40%/mo t1.39, alpha vs gold t1.09; H011 blocked"
 E025,H016,2026-12-15T22:13Z,experiments/E025_copper_gold/run.py,experiments/E025_copper_gold/prereg.md,4,0.126,0.59,,rejected,"Copper/gold 1m signal on IEF +0.07%/mo t0.59; ZN negative; yield slope t1.11"
+E026,H006,2026-12-16T00:14Z,experiments/E026_tsmom/run.py,experiments/E026_tsmom/prereg.md,4,0.591,2.61,,candidate,"TSMOM 8 ETFs V1 +0.26%/mo t2.61 Sharpe 0.59 alpha t2.32; 2013-22 t1.40"

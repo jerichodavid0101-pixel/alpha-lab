@@ -1,6 +1,7 @@
 # Final report — alpha-lab campaign 1 (2026-12-14 to 2026-12-15)
 
-Status: campaign 1 complete (25 experiments, 2 holdout looks). The lab keeps running from the queue in
+Status: campaign 1 complete (25 experiments, 2 holdout looks). Update 2026-12-16: E026 cross-asset
+time-series momentum is a discovery candidate (t 2.61, Sharpe 0.59); robustness test E027 pending. The lab keeps running from the queue in
 STATE.md; this report is updated if anything changes the conclusions.
 
 ## 1. Executive summary

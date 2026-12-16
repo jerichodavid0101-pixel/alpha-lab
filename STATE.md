@@ -1,17 +1,19 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-16T00:11Z shift-E026
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 33 (HYPOTHESES.csv). Experiments run: 25 + 2 holdout looks. Cumulative variants tested: 97.
+- Hypotheses registered: 33 (HYPOTHESES.csv). Experiments run: 26 + 2 holdout looks. Cumulative variants tested: 101.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-16 00:10Z shift: E026 cross-asset TSMOM = CANDIDATE (V1 t 2.61, Sharpe 0.59, alpha t 2.32; all
+  variants agree; 2013-22 t 1.40). E027 robustness prereg'd.
 - 2026-12-15 23:10Z shift: wrote the full 10-section FINAL_REPORT.md (campaign 1 complete). No experiment.
 - 2026-12-15 22:10Z shift: E025 copper/gold -> yields REJECTED (V1 t 0.59, ZN negative, slope t 1.11).
 - 2026-12-15 21:10Z shift: E024 real-yield gold timing REJECTED (V1 t 1.39, alpha t 1.09). H011 auction
@@ -64,8 +66,9 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- E026 / H006 cross-asset time-series momentum with vol targeting (pre-register first; Yahoo ETFs SPY EFA EEM
-  TLT IEF GLD DBC UUP, 12-1m sign, monthly, 10% vol target; benchmark equal-weight; span vs SPY+TLT).
+- E027 robustness of TSMOM (prereg committed: experiments/E027_tsmom_robust/prereg.md). Reuse
+  experiments/E026_tsmom/run.py construction. For R4 set lab.evaluate.TRADING_DAYS = 12 for monthly data.
+  If all 4 pass -> freeze [S003] in SURVIVORS.md, run ONE holdout look, message Jericho (survivor).
 - Remaining queue: H040 momentum seasonality, H005 pre-FOMC (blocked calendar), H008 commodity roll,
   H013, H027, H028, H029, H031, H034, H030 composite.
 

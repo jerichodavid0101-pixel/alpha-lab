@@ -4,7 +4,7 @@ H002,Turn-of-month equity drift,Payroll/401k contributions and month-start fund 
 H003,Overnight vs intraday return split,Overnight risk-bearing premium vs intraday; executable via MOC/MOO,equity index,Yahoo SPY QQQ IWM open/close,3,rejected,2026-12-14,E016: SPY overnight net Sharpe 0.45 < BH; QQQ/IWM better (execution tilt only)
 H004,VIX term-structure regime timing,Contango (VIX<VIX3M) = calm regime with positive equity premium; backwardation = stress,equity/vol,Yahoo ^VIX ^VIX3M SPY,4,rejected,2026-12-14,"E003: alpha t=1.14, spanned by vol-managed"
 H005,Pre-FOMC announcement drift,Equities drift up in 24h before scheduled FOMC statements (Lucca-Moench),equity index,FOMC dates (hardcode from Fed calendars) + SPY,3,queued,2026-12-14,
-H006,Cross-asset time-series momentum with vol targeting,Slow-moving capital and under-reaction across asset classes,multi-asset ETFs,Yahoo asset-class ETFs,3,queued,2026-12-14,
+H006,Cross-asset time-series momentum with vol targeting,Slow-moving capital and under-reaction across asset classes,multi-asset ETFs,Yahoo asset-class ETFs,3,candidate,2026-12-14,
 H007,Leveraged-ETF end-of-day rebalancing flow,LETFs must buy on up days/sell on down days into close; last-hour momentum,equity index intraday,Massive (Polygon) minute bars SPY/QQQ/IWM,4,rejected,2026-12-14,"E011: SPY t=-0.05, break-even 1bp"
 H008,Commodity ETF roll front-running,Predictable monthly roll windows of USO/UNG/GSCI create calendar-spread pressure,commodities,Yahoo USO UNG futures proxies,3,queued,2026-12-14,
 H009,Russell reconstitution June effect,Index funds forced to trade at recon close; pre-recon pressure and post-recon reversal,small-cap equity,Yahoo IWM SPY,3,rejected,2026-12-14,E014 borderline: V1 t2.11 but 60% years positive

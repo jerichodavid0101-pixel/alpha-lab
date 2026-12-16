@@ -28,3 +28,4 @@
 | 2026-12-15T21:10Z | shift | E024 real-yield gold (rejected); H011 blocked | FRED DFII10 DTB3, Yahoo GLD GC=F | treasurydirect/fiscaldata hosts blocked |
 | 2026-12-15T22:10Z | shift | E025 copper/gold -> yields (rejected) | Yahoo HG=F GC=F IEF ZN=F, FRED DGS10 DTB3 | ok |
 | 2026-12-15T23:10Z | shift | Full FINAL_REPORT.md written | none | ok |
+| 2026-12-16T00:10Z | shift | E026 TSMOM (candidate), E027 prereg | Yahoo 8 ETFs, FRED DTB3 | ok |
