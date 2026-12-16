@@ -160,3 +160,7 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E039 / H040 Momentum seasonality overlay (2026-12-16)
 - Skipping momentum in Jan/Apr/Jul/Oct: Sharpe 0.37 -> 0.55 (+0.18, bar 0.2). Driven by April alone; post-hoc.
+
+## E040 / H042 VIX futures roll yield, term-structure timed (2026-12-16)
+- Short VIXY when VIX < VIX3M: +44%/yr, Sharpe 0.74, but max DD -65% (bar -60%) and alpha vs SPY t 1.37
+  (beta ~2). A crash-prone equity-like premium, not an inefficiency.

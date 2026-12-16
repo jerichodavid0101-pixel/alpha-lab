@@ -40,3 +40,4 @@ E036,H019,2026-12-16T09:16Z,experiments/E036_opex_week/run.py,experiments/E036_o
 E037,H021,2026-12-16T10:16Z,experiments/E037_preholiday/run.py,experiments/E037_preholiday/prereg.md,4,,0.89,,rejected,"Pre-holiday SPY 1993-2022 +5bp t0.89; GSPC 1950-92 +24bp t6.76 (faded)"
 E038,H018,2026-12-16T11:16Z,experiments/E038_sector_weekly_rev/run.py,experiments/E038_sector_weekly_rev/prereg.md,4,0.048,0.24,,rejected,"Sector weekly reversal +1.4bp/wk net t0.24; Vanguard negative"
 E039,H040,2026-12-16T12:20Z,experiments/E039_mom_seasonality/run.py,experiments/E039_mom_seasonality/prereg.md,4,0.552,2.66,,rejected,"Momentum flat in Jan/Apr/Jul/Oct: Sharpe 0.37->0.55 (+0.18<0.2); April-driven; post-hoc"
+E040,H042,2026-12-16T13:20Z,experiments/E040_vix_roll/run.py,experiments/E040_vix_roll/prereg.md,4,0.736,2.71,,rejected,"Timed short VIXY +44%/yr Sharpe 0.74 but maxDD -65% (bar -60%); alpha vs SPY t1.37 beta~2"

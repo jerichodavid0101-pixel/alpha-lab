@@ -69,6 +69,7 @@ the authoritative registration time) and results/E###.md + .json.
 | E037 | Pre-holiday effect | 0.89 (1950-92: 6.76) | rejected (faded) |
 | E038 | Sector ETF weekly reversal | 0.24 | rejected |
 | E039 | Momentum seasonality overlay | 2.66 (Sharpe gain 0.18) | rejected (narrowly; post-hoc) |
+| E040 | VIX futures roll yield (timed short VIXY) | 2.71 (DD -65%, alpha t 1.37) | rejected |
 
 ## 4. Rejected strategies
 REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.
