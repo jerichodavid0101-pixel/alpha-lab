@@ -1,0 +1,51 @@
+id,status,reason,version_of,registered,forward_tracked
+H01.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H02.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H03.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H04.v1,RETIRED,"passed DEV FDR, failed VAL (sign reversed)",,2026-12-16,False
+H05.v1,INCONCLUSIVE,"DEV right sign, not significant after FDR",,2026-12-16,True
+H06.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H07.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H08.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H09.v1,INCONCLUSIVE,"DEV right sign, not significant after FDR",,2026-12-16,True
+H10.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H11.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H12.v1,INCONCLUSIVE,"DEV right sign, not significant after FDR",,2026-12-16,True
+H13.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H14.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H15.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H16.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H17.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H18.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H19.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H20.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H21.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H22.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H23.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H24.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H25.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H26.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H27.v1,INCONCLUSIVE,"DEV right sign, not significant after FDR",,2026-12-16,True
+H28.v1,INCONCLUSIVE,"DEV right sign, not significant after FDR",,2026-12-16,True
+H29.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H30.v1,INCONCLUSIVE,"DEV right sign, not significant after FDR",,2026-12-16,True
+H31.v1,INCONCLUSIVE,"DEV right sign, not significant after FDR (n<100)",,2026-12-16,True
+H32.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H33.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H34.v1,INCONCLUSIVE,"DEV right sign, not significant after FDR",,2026-12-16,True
+H35.v1,RETIRED,"passed DEV and VAL, failed single-look HOLD (negative)",,2026-12-16,False
+H36.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H37.v1,INCONCLUSIVE,"DEV right sign, not significant after FDR",,2026-12-16,True
+H38.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H39.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H40.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H41.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H42.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H43.v1,VALIDATED HISTORICALLY,"passed DEV FDR, VAL Holm and single-look HOLD",,2026-12-16,True
+H44.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H45.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H46.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H47.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H48.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
+H49.v1,INCONCLUSIVE,"DEV right sign, not significant after FDR",,2026-12-16,True
+H50.v1,INCONCLUSIVE,"DEV right sign, not significant after FDR",,2026-12-16,True

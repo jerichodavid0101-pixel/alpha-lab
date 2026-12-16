@@ -1,0 +1,51 @@
+id,name,dir,hold,hist_status,fwd_signals,fwd_scored,fwd_mean_net_x,fwd_win,fwd_t,fwd_p,fwd_validated
+H01.v1,Gap-and-go above 200d,long,20,RETIRED,0,0,,,,,False
+H02.v1,Event gap into new 52w high,long,20,RETIRED,0,0,,,,,False
+H03.v1,Gap-down recovered in uptrend,long,5,RETIRED,0,0,,,,,False
+H04.v1,Failed gap-up after run (short),short,5,RETIRED,0,0,,,,,False
+H05.v1,Breakdown gap below 200d (short),short,20,INCONCLUSIVE,0,0,,,,,False
+H06.v1,Event follow-through day 2,long,20,RETIRED,0,0,,,,,False
+H07.v1,Quiet hold after up-event,long,20,RETIRED,0,0,,,,,False
+H08.v1,"Oversold in uptrend, calm market",long,5,RETIRED,0,0,,,,,False
+H09.v1,Washout reversal candle,long,5,INCONCLUSIVE,0,0,,,,,False
+H10.v1,Idiosyncratic crash on green market,long,5,RETIRED,0,0,,,,,False
+H11.v1,7 down days + hammer,long,5,RETIRED,0,0,,,,,False
+H12.v1,"Panic day, fallen leader",long,5,INCONCLUSIVE,0,0,,,,,False
+H13.v1,Squeeze ignition,long,5,RETIRED,0,0,,,,,False
+H14.v1,Crowded-short capitulation,long,5,RETIRED,0,0,,,,,False
+H15.v1,Compression breakout to highs,long,20,RETIRED,0,0,,,,,False
+H16.v1,NR7 then 52w high close,long,20,RETIRED,0,0,,,,,False
+H17.v1,Leader low-volume pullback,long,20,RETIRED,0,0,,,,,False
+H18.v1,Long-base breakout,long,20,RETIRED,0,0,,,,,False
+H19.v1,Quiet block accumulation,long,20,RETIRED,0,0,,,,,False
+H20.v1,Strength on a red day,long,20,RETIRED,0,0,,,,,False
+H21.v1,Breadth thrust leader,long,20,RETIRED,0,0,,,,,False
+H22.v1,Golden cross with thrust,long,20,RETIRED,0,0,,,,,False
+H23.v1,Shorts pressing a new high,long,20,RETIRED,0,0,,,,,False
+H24.v1,Covering exhausted (short),short,5,RETIRED,0,0,,,,,False
+H25.v1,Coiled short pile breakout,long,5,RETIRED,0,0,,,,,False
+H26.v1,Crowded short breaking down (short),short,20,RETIRED,0,0,,,,,False
+H27.v1,Dividend hike in uptrend,long,20,INCONCLUSIVE,0,0,,,,,False
+H28.v1,Dividend initiation,long,20,INCONCLUSIVE,0,0,,,,,False
+H29.v1,Special dividend declared,long,20,RETIRED,0,0,,,,,False
+H30.v1,Dividend cut in downtrend (short),short,20,INCONCLUSIVE,0,0,,,,,False
+H31.v1,Post reverse-split decay (short),short,20,INCONCLUSIVE,1,0,,,,,False
+H32.v1,Forward split momentum,long,20,RETIRED,0,0,,,,,False
+H33.v1,Month-end oversold quality,long,5,RETIRED,0,0,,,,,False
+H34.v1,Monday double-down reversal,long,5,INCONCLUSIVE,0,0,,,,,False
+H35.v1,Tax-loss rebound,long,20,RETIRED,0,0,,,,,False
+H36.v1,Quarter-end dumped losers,long,5,RETIRED,0,0,,,,,False
+H37.v1,"VIX spike, high-beta laggard",long,5,INCONCLUSIVE,0,0,,,,,False
+H38.v1,Calm-market idiosyncratic surge,long,20,RETIRED,0,0,,,,,False
+H39.v1,Up-streak against a down market,long,20,RETIRED,0,0,,,,,False
+H40.v1,Close far above VWAP,long,5,RETIRED,0,0,,,,,False
+H41.v1,Late liquidation in uptrend,long,5,RETIRED,0,0,,,,,False
+H42.v1,Wide-range doji at 52w low,long,20,RETIRED,0,0,,,,,False
+H43.v1,Blow-off exhaustion (short),short,5,VALIDATED HISTORICALLY,0,0,,,,,False
+H44.v1,Crosses $5 on volume,long,20,RETIRED,0,0,,,,,False
+H45.v1,Sustained attention shift,long,20,RETIRED,0,0,,,,,False
+H46.v1,Low-vol stealth high,long,20,RETIRED,0,0,,,,,False
+H47.v1,"Overnight gap down, intraday reclaim",long,5,RETIRED,0,0,,,,,False
+H48.v1,Three-day accumulation,long,20,RETIRED,0,0,,,,,False
+H49.v1,Dead-cat bounce (short),short,5,INCONCLUSIVE,0,0,,,,,False
+H50.v1,Shorted dividend payer dip,long,5,INCONCLUSIVE,2,0,,,,,False
