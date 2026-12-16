@@ -38,3 +38,4 @@
 | 2026-12-16T06:20Z | shift | E033 rebalancing robustness (not frozen: cost) | Yahoo (cached) | ok |
 | 2026-12-16T07:10Z | shift | E034 mid-month coupon (rejected) | Yahoo TLT IEF VUSTX ZN=F | ok |
 | 2026-12-16T08:10Z | shift | E035 crypto pre-funding hour (rejected) | Binance spot 1h + funding BTC ETH 2020-22 | ok |
+| 2026-12-16T09:10Z | shift | E036 OPEX week (rejected) | Yahoo SPY QQQ IWM, FRED DTB3 | ok |

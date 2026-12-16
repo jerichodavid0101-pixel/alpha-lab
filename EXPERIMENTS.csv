@@ -36,3 +36,4 @@ E032,H031,2026-12-16T06:18Z,experiments/E032_monthend_rebal_fresh/run.py,experim
 E033,H031,2026-12-16T06:25Z,experiments/E033_rebal_robust/run.py,experiments/E033_rebal_robust/prereg.md,4,,6.38,,not_frozen,"Mechanism R1 t6.38, dose +73 vs -4bp, ex-crisis t3.50 pass; 10bp cost stress t0.57 fails; breakeven ~11bp/unit"
 E034,H034,2026-12-16T07:16Z,experiments/E034_midmonth_coupon/run.py,experiments/E034_midmonth_coupon/prereg.md,4,,1.91,,rejected,"TLT mid-month window +7.9bp/day t1.91; VUSTX 1990-2002 negative; ZN t2.34 but net nil"
 E035,H013,2026-12-16T08:20Z,experiments/E035_crypto_prefunding/run.py,experiments/E035_crypto_prefunding/prereg.md,4,,1.11,,rejected,"Pre-funding hour vs funding sign: BTC +1.5bp gross t1.11, ETH -0.6bp; net negative"
+E036,H019,2026-12-16T09:16Z,experiments/E036_opex_week/run.py,experiments/E036_opex_week/prereg.md,4,,-0.07,,rejected,"OPEX week SPY diff -0.2bp t-0.07; QQQ IWM negative"

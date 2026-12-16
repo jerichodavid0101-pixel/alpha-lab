@@ -148,3 +148,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E035 / H013 Crypto pre-funding-hour pressure (2026-12-16)
 - Hour before funding settlement, trade against funding sign: BTC +1.5 bp gross (t 1.11), ETH -0.6 bp; net negative.
+
+## E036 / H019 Option-expiration week (2026-12-16)
+- SPY expiration-week days vs others: -0.2 bp (t -0.07); QQQ and IWM also negative. No effect.

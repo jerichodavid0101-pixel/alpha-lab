@@ -65,6 +65,7 @@ the authoritative registration time) and results/E###.md + .json.
 | E032-E033 | Month-end stock/bond rebalancing, fresh markets | pooled 3.06; mechanism t 6.4 | fails 10 bp cost stress -> watchlist |
 | E034 | Mid-month Treasury coupon reinvestment | 1.91 | rejected |
 | E035 | Crypto pre-funding-hour pressure | 1.11 | rejected |
+| E036 | Option-expiration week | -0.07 | rejected |
 
 ## 4. Rejected strategies
 REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.
