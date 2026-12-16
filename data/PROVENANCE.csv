@@ -5410,3 +5410,7 @@ fetched_utc,source,key,url,rows
 2026-12-16T01:11:00+00:00,yahoo,CL=F,https://query1.finance.yahoo.com/v8/finance/chart/CL=F,6607
 2026-12-16T01:11:00+00:00,yahoo,6E=F,https://query1.finance.yahoo.com/v8/finance/chart/6E=F,6628
 2026-12-16T01:11:01+00:00,yahoo,6J=F,https://query1.finance.yahoo.com/v8/finance/chart/6J=F,6551
+2026-12-16T02:10:46+00:00,yahoo,USO,https://query1.finance.yahoo.com/v8/finance/chart/USO,5203
+2026-12-16T02:10:46+00:00,yahoo,USL,https://query1.finance.yahoo.com/v8/finance/chart/USL,4785
+2026-12-16T02:10:47+00:00,yahoo,UNG,https://query1.finance.yahoo.com/v8/finance/chart/UNG,4947
+2026-12-16T02:10:47+00:00,yahoo,UNL,https://query1.finance.yahoo.com/v8/finance/chart/UNL,4263
