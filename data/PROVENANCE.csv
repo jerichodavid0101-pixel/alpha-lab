@@ -10333,3 +10333,6 @@ fetched_utc,source,key,url,rows
 2026-12-16T08:11:55+00:00,binance,funding:BTCUSDT:2019-12..2023-01,https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-{m}.zip,3288
 2026-12-16T08:12:19+00:00,binance,spot_1h:ETHUSDT:2020-01..2023-01,https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-{m}.zip,26274
 2026-12-16T08:12:43+00:00,binance,funding:ETHUSDT:2019-12..2023-01,https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-{m}.zip,3288
+2026-12-16T13:11:09+00:00,yahoo,VIXY,https://query1.finance.yahoo.com/v8/finance/chart/VIXY,4010
+2026-12-16T13:11:09+00:00,fred,VIXCLS,https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS,9640
+2026-12-16T13:11:10+00:00,fred,VXVCLS,https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXVCLS,4964
