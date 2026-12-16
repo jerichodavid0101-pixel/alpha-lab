@@ -20,9 +20,9 @@ E016,H003,2026-12-15T13:20Z,experiments/E016_overnight/run.py,experiments/E016_o
 E017,H020,2026-12-15T14:20Z,experiments/E017_credit_lead/run.py,experiments/E017_credit_lead/prereg.md,4,0.695,-0.7,,rejected,Credit spread changes don't predict SPY weekly; HYG daily lead nil
 E018,H017,2026-12-15T15:25Z,experiments/E018_exdividend/run.py,experiments/E018_exdividend/prereg.md,4,,1.99,,rejected,Pre-ex +15bp t1.99; post-ex -21bp t-3.4 (post-hoc -> H038)
 E019,H038,2026-12-15T16:25Z,experiments/E019_post_exdiv/run.py,experiments/E019_post_exdiv/prereg.md,1,,-0.83,,rejected,"Post-ex weakness did not replicate on 14 fresh ETFs (-5bp, t-0.83)"
-E020,H024,2026-12-15T17:12Z,experiments/E020_bab_sectors/run.py,experiments/E020_bab_sectors/prereg.md,4,0.424,2.11,,candidate,"Sector BAB V1 +0.53%/mo t2.11, Sharpe 0.42, alpha t2.01; duration concern -> E021"
-E021,H024,2026-12-15T18:15Z,experiments/E021_bab_robust/run.py,experiments/E021_bab_robust/prereg.md,4,,1.44,,rejected,"Sector BAB alpha vs SPY+TLT t1.44 (<1.5); TLT loading 0.33 t3.8; R2-R4 pass"
-E022,H010,2026-12-15T19:15Z,experiments/E022_quarter_end/run.py,experiments/E022_quarter_end/prereg.md,4,,-1.93,,rejected,"Sector QE window dressing V1 -26bp t-1.93, V2 +3bp t0.15; stock V3 qs diff t2.95 -> H039"
+E020,H024,2026-12-15T17:12Z,experiments/E020_bab_sectors/run.py,experiments/E020_bab_sectors/prereg.md,4,0.071,0.38,,rejected,"Corrected 2026-12-16 (full XLP/XLU data): V1 +0.14%/mo t0.38. Original t2.11 was a truncated-data artifact"
+E021,H024,2026-12-15T18:15Z,experiments/E021_bab_robust/run.py,experiments/E021_bab_robust/prereg.md,4,,1.28,,rejected,"Corrected: base t0.39, R1 alpha t1.28, R2 t0.32, R3 t0.57 on full data; R4 Vanguard t1.82"
+E022,H010,2026-12-15T19:15Z,experiments/E022_quarter_end/run.py,experiments/E022_quarter_end/prereg.md,4,,-2.20,,rejected,"Corrected full data: V1 -30bp t-2.20; V2 +19bp t0.77 (diff vs placebo t1.75); stock V3 diff t2.95 -> H039"
 E023,H039,2026-12-15T20:13Z,experiments/E023_qstart_rev/run.py,experiments/E023_qstart_rev/prereg.md,4,,1.41,,rejected,"QS3 LMW diff +2.7%/mo t2.28 but standalone strategy t1.41, hit 50%"
 E024,H023,2026-12-15T21:14Z,experiments/E024_realyield_gold/run.py,experiments/E024_realyield_gold/prereg.md,4,0.279,1.39,,rejected,"Real-yield 1m-change gold timing +0.40%/mo t1.39, alpha vs gold t1.09; H011 blocked"
 E025,H016,2026-12-15T22:13Z,experiments/E025_copper_gold/run.py,experiments/E025_copper_gold/prereg.md,4,0.126,0.59,,rejected,"Copper/gold 1m signal on IEF +0.07%/mo t0.59; ZN negative; yield slope t1.11"

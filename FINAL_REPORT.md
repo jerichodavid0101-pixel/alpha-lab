@@ -17,8 +17,9 @@ STATE.md; this report is updated if anything changes the conclusions.
     competed down to less than cash.
   - **S002 Treasury month-end buying** (long Treasuries over the last 3 trading days). Discovery t 4.1 on TLT
     and 4.3 on 10y futures, 1990-2022. Holdout: TLT t 0.8, futures t 0.1. Not confirmed.
-- One more passed discovery but failed robustness: sector betting-against-beta (t 2.11) turned out to be a
-  disguised long-duration bet (alpha vs stocks + bonds t 1.44).
+- Sector betting-against-beta first looked like a candidate (t 2.11), but a data audit found that two sector
+  histories had been truncated by a loader bug; on full data it is t 0.38 (rejected). See
+  results/AUDIT_2026-12-16.md.
 - Everything else (calendar effects, VIX timing, stock reversal, insider buying, earnings drift, intraday
   momentum, Russell reconstitution, vol management, overnight returns, credit and commodity lead-lags,
   ex-dividend effects, quarter-end effects, real-yield gold timing) was rejected in discovery.
@@ -52,13 +53,14 @@ the authoritative registration time) and results/E###.md + .json.
 | E016 | Overnight returns | Sharpe 0.45 | rejected |
 | E017 | Credit-spread lead | -0.70 | rejected |
 | E018-E019 | Ex-dividend effects | 1.99 / -0.83 | rejected; post-hoc pattern did not replicate |
-| E020-E021 | Sector betting-against-beta | 2.11 / 1.44 | rejected at robustness (duration) |
+| E020-E021 | Sector betting-against-beta | 0.38 (corrected) | rejected (earlier t 2.11 was a data bug) |
 | E022-E023 | Quarter-end / quarter-start | -1.93 / 1.41 | rejected |
 | E024 | Real-yield gold timing | 1.39 | rejected |
 | E025 | Copper/gold lead for yields | 0.59 | rejected |
 | E026-E027 | Cross-asset time-series momentum | 2.61 / futures 2.27 | robust, fails deflated Sharpe -> watchlist |
 | E028 | Commodity ETF roll pressure | 0.99 | rejected |
 | E029 | Crypto weekend reversal | -1.72 | rejected |
+| E030 | Jobs-report-day equity premium | 1.83 | rejected |
 
 ## 4. Rejected strategies
 REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.

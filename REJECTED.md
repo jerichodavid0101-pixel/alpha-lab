@@ -99,9 +99,10 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 - Lesson: the replication step works as intended; treat single-sample t of 3 with suspicion.
 
 ## E020-E021 / H024 Betting-against-beta in sector ETFs (2026-12-15)
-- Discovery candidate: +0.53%/mo, t 2.11, Sharpe 0.42. Survives 10 bp costs, crisis exclusion and Vanguard ETFs.
-- Fails duration control: alpha vs SPY+TLT t 1.44 (TLT beta 0.33, t 3.8). Long leg = staples/utilities/health.
-- Lesson: low-beta sector premia over 2002-22 are largely a rates bet; always span with a bond factor.
+- Corrected 2026-12-16: on full 1999-2022 data V1 is +0.14%/mo, t 0.38 (rejected in discovery). The earlier
+  'candidate' (t 2.11) came from truncated XLP/XLU data (cache bug). Even that version was mostly a rates bet
+  (alpha vs SPY+TLT t 1.44).
+- Lessons: check every series' start date against its known inception; span low-beta results with bonds.
 
 ## E022 / H010 Quarter-end window dressing in sector ETFs (2026-12-15)
 - Buying QTD-winner sectors into quarter end: -26 bp/event, t -1.93; reversal in first 5 days: +3 bp, t 0.15.

@@ -73,7 +73,7 @@ def yahoo(ticker: str, start: str = "1990-01-01", interval: str = "1d") -> pd.Da
     df = _cached(name)
     if df is not None:
         return df[df.index >= pd.Timestamp(start)]
-    p1 = int(pd.Timestamp("1970-01-02", tz="UTC").timestamp())
+    p1 = int(pd.Timestamp("1900-01-01", tz="UTC").timestamp())  # negative epoch ok for Yahoo
     p2 = int(time.time())
     params = {"period1": p1, "period2": p2, "interval": interval, "events": "div,splits", "includeAdjustedClose": "true"}
     for host in ["query1", "query2", "query1"]:  # fall back on 429 rate limits

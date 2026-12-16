@@ -1,17 +1,20 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-16T04:14Z shift-E030
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 33 (HYPOTHESES.csv). Experiments run: 29 + 2 holdout looks. Cumulative variants tested: 113.
+- Hypotheses registered: 33 (HYPOTHESES.csv). Experiments run: 30 + 2 holdout looks. Cumulative variants tested: 117.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-16 04:10Z shift: E030 jobs-day premium REJECTED (SPY diff t 1.83). Found + fixed Yahoo cache bug
+  (start date ignored). Audit re-ran all Yahoo experiments: E020 sector BAB was a truncated-data artifact
+  (t 2.11 -> 0.38); no other verdict changes. results/AUDIT_2026-12-16.md.
 - 2026-12-16 03:10Z shift: E029 crypto weekend reversal REJECTED (BTC -22 bp gross/trade, slope t 0.05).
 - 2026-12-16 02:10Z shift: E028 commodity roll REJECTED (USL-USO +17 bp net/event, t 0.99; UNG nil).
 - 2026-12-16 01:47Z daily summary posted; decision card asks Jericho whether to open the TSMOM holdout.
@@ -74,9 +77,8 @@ lab_branch: claude/project-thread-gx7ejv
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
 - If Jericho approves a TSMOM holdout look (deviation): freeze E026 V1 as [S003] with a deviation note, run
   one look on ETFs and futures. Otherwise do not touch the holdout for it.
-- E030 / H028 macro release-day equity premium: pre-register first. SPY returns on CPI and payrolls (jobs report)
-  release days vs other days, 1994-2022. Release dates: FRED/ALFRED vintage dates via fred.stlouisfed.org
-  (series release calendar, e.g. realtime_start of PAYEMS/CPIAUCSL vintages) — check it works; else blocker.
+- E031 / H029 low-liquidity small-cap ETF momentum vs reversal: pre-register first.
+- Rule from the audit: in every results file, print each series' first date and compare to its known inception.
 - Remaining queue: H040 momentum seasonality, H005 pre-FOMC (blocked calendar), H013, H029, H031, H034, H030 composite.
 
 ## Blockers

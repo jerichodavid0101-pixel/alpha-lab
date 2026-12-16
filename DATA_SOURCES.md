@@ -23,4 +23,5 @@ time, cik, ticker; 3,773 CIKs of top-1000 panel names, incl. delisted).
 If a key is missing, log it under STATE.md Blockers and use free sources. Never write keys anywhere.
 
 Not reachable (not on allowlist): federalreserve.gov, treasurydirect.gov, cboe.com, nasdaq.com, kraken.
-- Yahoo XLP and XLU adjusted history starts 2002-01-02 (not 1998-12); other SPDR sectors start 1998-12-22. Found in E021.
+- (Retracted 2026-12-16) An earlier note said Yahoo XLP/XLU start in 2002. Wrong: a loader cache bug truncated them. They start 1998-12-22 like the other SPDRs.
+- Loader fix 2026-12-16: lab.data.yahoo() caches full history and slices by start. Before, the first caller's start was cached for 20h, so later calls asking for earlier data got a shorter series. Audit of all Yahoo experiments in results/AUDIT_2026-12-16.md.
