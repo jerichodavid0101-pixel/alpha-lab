@@ -164,3 +164,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 ## E040 / H042 VIX futures roll yield, term-structure timed (2026-12-16)
 - Short VIXY when VIX < VIX3M: +44%/yr, Sharpe 0.74, but max DD -65% (bar -60%) and alpha vs SPY t 1.37
   (beta ~2). A crash-prone equity-like premium, not an inefficiency.
+
+## E041 / H043 FX carry via currency ETFs (2026-12-16)
+- Long 2 highest-rate / short 2 lowest of 6 G10 currency ETFs: -0.17%/mo (t -0.83), 2008 -25%, alpha vs SPY t -2.05.
