@@ -16,7 +16,7 @@ H014,Insider purchase clusters,Opportunistic insider buying (multiple insiders) 
 H015,Post-earnings drift via announcement return,Investors under-react to earnings news; use announcement-window return as surprise,US equities,SEC 8-K 2.02 dates + Yahoo prices,3,rejected,2026-12-14,"E012: t=0.48, top-500 negative"
 H016,"Cross-asset lead-lag (copper/gold, bonds->equities)",Information diffuses slowly across asset-class desks,multi-asset,"Yahoo HG=F GC=F, FRED yields",2,rejected,2026-12-14,
 H017,Ex-dividend day anomalies in high-yield ETFs,Tax/dividend-capture clienteles misprice ex-day drop,equity ETFs,Yahoo dividends,2,rejected,2026-12-14,E018: pre-ex t1.99; post-ex weakness t-3.4 spun off H038
-H018,Sector ETF short-term reversal,Liquidity provision: weekly losers rebound,sector ETFs,Yahoo XL* ETFs,1,queued,2026-12-14,stock-level version rejected in E008 (H035); ETF-sector version still queued but low prior
+H018,Sector ETF short-term reversal,Liquidity provision: weekly losers rebound,sector ETFs,Yahoo XL* ETFs,1,rejected,2026-12-14,stock-level version rejected in E008 (H035); ETF-sector version still queued but low prior
 H019,Option-expiration week effect,Dealer gamma hedging and pinning around monthly OPEX,equity index,Yahoo SPY + OPEX calendar,1,rejected,2026-12-14,deprioritised after E002 (calendar decay)
 H020,Credit spread momentum leads equities,Credit markets price default risk first,credit/equity,"FRED BAA10Y (daily 1986+; ICE HY OAS history on FRED is truncated), Yahoo SPY HYG",2,rejected,2026-12-14,E017: slope t-0.70; wrong sign 2013-22
 H021,Pre-holiday effect,Short-seller covering/optimism before holidays,equity index,Yahoo SPY,1,rejected,2026-12-14,deprioritised after E002 (calendar decay)

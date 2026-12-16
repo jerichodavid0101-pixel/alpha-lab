@@ -67,6 +67,7 @@ the authoritative registration time) and results/E###.md + .json.
 | E035 | Crypto pre-funding-hour pressure | 1.11 | rejected |
 | E036 | Option-expiration week | -0.07 | rejected |
 | E037 | Pre-holiday effect | 0.89 (1950-92: 6.76) | rejected (faded) |
+| E038 | Sector ETF weekly reversal | 0.24 | rejected |
 
 ## 4. Rejected strategies
 REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.

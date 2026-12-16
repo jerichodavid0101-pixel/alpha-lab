@@ -154,3 +154,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E037 / H021 Pre-holiday effect (2026-12-16)
 - 1950-92: +24 bp vs other days (t 6.8). 1993-2022 SPY: +5 bp (t 0.9). Another published anomaly that faded.
+
+## E038 / H018 Sector ETF weekly reversal (2026-12-16)
+- Long past-week loser sectors / short winners: +1.4 bp/week net (t 0.24); Vanguard replication negative.
