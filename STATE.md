@@ -1,17 +1,18 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-16T10:12Z shift-E037
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 34 (HYPOTHESES.csv). Experiments run: 36 + 2 holdout looks. Cumulative variants tested: 141.
+- Hypotheses registered: 34 (HYPOTHESES.csv). Experiments run: 37 + 2 holdout looks. Cumulative variants tested: 145.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-16 10:10Z shift: E037 pre-holiday REJECTED (1950-92 t 6.8; SPY 1993-2022 t 0.89, faded).
 - 2026-12-16 09:10Z shift: E036 option-expiration week REJECTED (SPY diff -0.2 bp, t -0.07).
 - 2026-12-16 08:10Z shift: E035 crypto pre-funding hour REJECTED (BTC +1.5 bp gross, t 1.11). Added spot_1h loader.
 - 2026-12-16 07:10Z shift: E034 mid-month coupon reinvestment REJECTED (TLT t 1.91; 1990-2002 negative).
@@ -82,9 +83,9 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- E037 / H021 pre-holiday effect: pre-register first. NYSE holidays derivable from the trading calendar
-  (weekday gaps in SPY dates that are not weekends); SPY/IWM 1993-2022, ^GSPC 1950-1992 out of time.
-- Queue after that: H018 sector short-term reversal, H025 bond ETF discount reversion, H040,
+- E038 / H018 sector ETF short-term (weekly) reversal: pre-register first. 9 SPDR sectors 1999-2022 (full
+  history now loads correctly), weekly rank on past-week return, long losers/short winners; span vs SPY.
+- Queue after that: H025 bond ETF discount reversion, H040,
   H033 (needs a permitted venue), H005 (blocked), H030 composite (only if something survives).
 - Rule from the audit: in every results file, print each series' first date and compare to its known inception.
 

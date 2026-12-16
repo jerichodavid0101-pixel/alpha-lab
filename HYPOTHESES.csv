@@ -19,7 +19,7 @@ H017,Ex-dividend day anomalies in high-yield ETFs,Tax/dividend-capture clientele
 H018,Sector ETF short-term reversal,Liquidity provision: weekly losers rebound,sector ETFs,Yahoo XL* ETFs,1,queued,2026-12-14,stock-level version rejected in E008 (H035); ETF-sector version still queued but low prior
 H019,Option-expiration week effect,Dealer gamma hedging and pinning around monthly OPEX,equity index,Yahoo SPY + OPEX calendar,1,rejected,2026-12-14,deprioritised after E002 (calendar decay)
 H020,Credit spread momentum leads equities,Credit markets price default risk first,credit/equity,"FRED BAA10Y (daily 1986+; ICE HY OAS history on FRED is truncated), Yahoo SPY HYG",2,rejected,2026-12-14,E017: slope t-0.70; wrong sign 2013-22
-H021,Pre-holiday effect,Short-seller covering/optimism before holidays,equity index,Yahoo SPY,1,queued,2026-12-14,deprioritised after E002 (calendar decay)
+H021,Pre-holiday effect,Short-seller covering/optimism before holidays,equity index,Yahoo SPY,1,rejected,2026-12-14,deprioritised after E002 (calendar decay)
 H022,Volatility-managed equity exposure,Vol rises more than expected return in stress (Moreira-Muir),equity index,Yahoo SPY,3,rejected,2026-12-14,E015: 1/6 assets t>=1.5; portfolio t0.64
 H023,Real-yield driven gold timing,Gold priced off real rates; deviations mean-revert,commodities,"FRED DFII10, Yahoo GLD",2,rejected,2026-12-14,
 H024,Betting-against-beta in sector ETFs,Leverage-constrained investors overpay for high beta,sector ETFs,Yahoo,2,rejected,2026-12-14,

@@ -151,3 +151,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E036 / H019 Option-expiration week (2026-12-16)
 - SPY expiration-week days vs others: -0.2 bp (t -0.07); QQQ and IWM also negative. No effect.
+
+## E037 / H021 Pre-holiday effect (2026-12-16)
+- 1950-92: +24 bp vs other days (t 6.8). 1993-2022 SPY: +5 bp (t 0.9). Another published anomaly that faded.
