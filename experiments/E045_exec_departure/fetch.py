@@ -39,7 +39,12 @@ def take(block, cik):
     rows.append(f)
 
 
+CH = ROOT / "data" / "cache" / "sec8k_chunks"; CH.mkdir(parents=True, exist_ok=True)
 for i, c in enumerate(ciks):
+    if i % 250 == 0 and rows:
+        pd.concat(rows, ignore_index=True).to_parquet(CH / f"upto_{i:05d}.parquet"); rows.clear()
+    if (CH / f"upto_{(i // 250 + 1) * 250:05d}.parquet").exists():
+        continue  # chunk already fetched in an earlier run (resume)
     j = get(f"https://data.sec.gov/submissions/CIK{int(c):010d}.json"); time.sleep(0.11)
     if not j:
         continue
@@ -50,7 +55,10 @@ for i, c in enumerate(ciks):
             take(k, c)
     if i % 250 == 0:
         print(i, flush=True)
-df = pd.concat(rows, ignore_index=True).merge(m, on="cik")
+if rows:
+    pd.concat(rows, ignore_index=True).to_parquet(CH / "upto_final.parquet")
+df = pd.concat([pd.read_parquet(f) for f in sorted(CH.glob("*.parquet"))], ignore_index=True)
+df = df.drop_duplicates().merge(m, on="cik")
 df = df[df.filingDate < "2023-01-01"]
 df.to_parquet(ROOT / "data" / "panels" / "sec_8k_all_items.parquet", compression="zstd")
 _log("sec", "all 8-K filings with items for panel CIKs", "https://data.sec.gov/submissions/", len(df))

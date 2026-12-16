@@ -182,18 +182,19 @@ def _key(name: str) -> str:
 
 def eodhd_eod(symbol: str, start: str = "1990-01-01") -> pd.DataFrame:
     """EODHD end-of-day prices incl. delisted tickers, e.g. 'AAPL.US'."""
-    name = f"eodhd_{symbol.replace('.', '_')}"
+    # Cache key has no start date: always fetch full history and slice (same fix as yahoo(), 2026-12-16).
+    name = f"eodhd_full_{symbol.replace('.', '_')}"
     df = _cached(name)
     if df is not None:
-        return df
+        return df[df.index >= pd.Timestamp(start)]
     url = f"https://eodhd.com/api/eod/{symbol}"
-    r = _get(url, params={"api_token": _key("EODHD_API_KEY"), "fmt": "json", "from": start})
+    r = _get(url, params={"api_token": _key("EODHD_API_KEY"), "fmt": "json", "from": "1990-01-01"})
     df = pd.DataFrame(r.json())
     df["date"] = pd.to_datetime(df["date"])
     df = df.set_index("date").rename(columns={"adjusted_close": "adjclose"}).astype(float)
     _save(name, df)
     _log("eodhd", symbol, url, len(df))
-    return df
+    return df[df.index >= pd.Timestamp(start)]
 
 
 def eodhd_json(path: str, **params) -> object:
