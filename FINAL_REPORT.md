@@ -62,6 +62,7 @@ the authoritative registration time) and results/E###.md + .json.
 | E029 | Crypto weekend reversal | -1.72 | rejected |
 | E030 | Jobs-report-day equity premium | 1.83 | rejected |
 | E031 | Small-cap 1-month reversal | -2.35 | rejected (costs) |
+| E032 | Month-end stock/bond rebalancing, fresh markets | 2.42 (pooled 3.06) | candidate -> E033 |
 
 ## 4. Rejected strategies
 REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.

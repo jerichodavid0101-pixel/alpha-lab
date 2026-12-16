@@ -1,17 +1,19 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-16T06:13Z shift-E032
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 33 (HYPOTHESES.csv). Experiments run: 31 + 2 holdout looks. Cumulative variants tested: 121.
+- Hypotheses registered: 33 (HYPOTHESES.csv). Experiments run: 32 + 2 holdout looks. Cumulative variants tested: 125.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-16 06:10Z shift: E032 month-end rebalancing reversal on FRESH markets = CANDIDATE (Canada t 2.42,
+  UK 1.95, EFA/BWX 3.18, VTI/BND 1.87, pooled +30 bp/event t 3.06). E033 robustness prereg'd.
 - 2026-12-16 05:10Z shift: E031 small-cap reversal REJECTED (net -0.60%/mo, t -2.35; gross ~+0.4% eaten by costs).
 - 2026-12-16 04:10Z shift: E030 jobs-day premium REJECTED (SPY diff t 1.83). Found + fixed Yahoo cache bug
   (start date ignored). Audit re-ran all Yahoo experiments: E020 sector BAB was a truncated-data artifact
@@ -75,9 +77,12 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- E032 / H031 month-end reversal excluding first day of month (L-2..L): pre-register first (see HYPOTHESES.csv).
+- E033 robustness of month-end rebalancing reversal (prereg committed). Reuse E032 events() code. Key test R1:
+  is it conditional on sign(D) or just month-end bond drift (E006)? If all pass -> freeze [S003], one holdout
+  look (holdout needs 2023+ data: pass end_excl / use data without ev.discovery only inside the guard), and
+  message Jericho.
 - Rule from the audit: in every results file, print each series' first date and compare to its known inception.
-- Remaining queue: H040 momentum seasonality, H005 pre-FOMC (blocked calendar), H013, H031, H034, H030 composite.
+- Remaining queue: H040 momentum seasonality, H005 pre-FOMC (blocked calendar), H013, H034, H030 composite.
 
 ## Blockers
 - H011 auction cycle BLOCKED: needs treasurydirect.gov or api.fiscaldata.treasury.gov allowlisted (mention in daily summary).
