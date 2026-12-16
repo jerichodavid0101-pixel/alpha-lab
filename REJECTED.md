@@ -137,3 +137,8 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E031 / H029 Small-cap 1-month reversal (2026-12-16)
 - Gross reversal ~+0.4%/mo in stocks ranked 1,001-3,000, but ~1%/mo of costs at 30 bp/side: net -0.60%, t -2.35.
+
+## E032-E033 / H031 Month-end stock/bond rebalancing reversal (2026-12-16)
+- Replicated on 4 fresh pairs (pooled +30 bp/event net, t 3.06). Mechanism checks pass strongly: depends on the
+  sign of the month-to-date gap (t 6.4, no unconditional drift) and is larger for larger gaps (+73 vs -4 bp).
+- Fails the pre-registered 10 bp/unit cost stress (t 0.57). Break-even ~11 bp/unit. Not frozen; watchlist.

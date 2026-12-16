@@ -62,7 +62,7 @@ the authoritative registration time) and results/E###.md + .json.
 | E029 | Crypto weekend reversal | -1.72 | rejected |
 | E030 | Jobs-report-day equity premium | 1.83 | rejected |
 | E031 | Small-cap 1-month reversal | -2.35 | rejected (costs) |
-| E032 | Month-end stock/bond rebalancing, fresh markets | 2.42 (pooled 3.06) | candidate -> E033 |
+| E032-E033 | Month-end stock/bond rebalancing, fresh markets | pooled 3.06; mechanism t 6.4 | fails 10 bp cost stress -> watchlist |
 
 ## 4. Rejected strategies
 REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.
@@ -75,7 +75,10 @@ REJECTED.md keeps every failure with numbers and the lesson. No failed test was 
    the collateral can also earn T-bill yield on a permitted venue (H033, untested).
 3. **H006 cross-asset time-series momentum** — robust in discovery (ETFs and futures), but too small to
    pass the deflated Sharpe with 105 trials. Holdout not opened.
-4. **H037 Russell reconstitution pressure** — fits the mechanism, 1 event a year, cannot be judged on
+4. **H031 month-end stock/bond rebalancing reversal** — replicated on 4 untouched market pairs and passes
+   every mechanism check, but its ~11 bp/unit break-even fails the pre-registered 10 bp stress. Cheapest
+   implementation (VTI/BND, EFA/BWX) is the one to track live. Holdout not opened.
+5. **H037 Russell reconstitution pressure** — fits the mechanism, 1 event a year, cannot be judged on
    history; judge only on future events.
 None of these is a confirmed edge.
 
