@@ -10336,3 +10336,16 @@ fetched_utc,source,key,url,rows
 2026-12-16T13:11:09+00:00,yahoo,VIXY,https://query1.finance.yahoo.com/v8/finance/chart/VIXY,4010
 2026-12-16T13:11:09+00:00,fred,VIXCLS,https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS,9640
 2026-12-16T13:11:10+00:00,fred,VXVCLS,https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXVCLS,4964
+2026-12-16T14:11:35+00:00,fred,IR3TIB01EZM156N,https://fred.stlouisfed.org/graph/fredgraph.csv?id=IR3TIB01EZM156N,385
+2026-12-16T14:12:28+00:00,yahoo,FXA,https://query1.finance.yahoo.com/v8/finance/chart/FXA,5151
+2026-12-16T14:12:34+00:00,yahoo,FXB,https://query1.finance.yahoo.com/v8/finance/chart/FXB,5151
+2026-12-16T14:12:35+00:00,yahoo,FXC,https://query1.finance.yahoo.com/v8/finance/chart/FXC,5151
+2026-12-16T14:12:36+00:00,yahoo,FXE,https://query1.finance.yahoo.com/v8/finance/chart/FXE,5285
+2026-12-16T14:12:37+00:00,yahoo,FXF,https://query1.finance.yahoo.com/v8/finance/chart/FXF,5151
+2026-12-16T14:12:40+00:00,yahoo,FXY,https://query1.finance.yahoo.com/v8/finance/chart/FXY,4992
+2026-12-16T14:12:46+00:00,fred,IR3TIB01AUM156N,https://fred.stlouisfed.org/graph/fredgraph.csv?id=IR3TIB01AUM156N,707
+2026-12-16T14:12:46+00:00,fred,IR3TIB01GBM156N,https://fred.stlouisfed.org/graph/fredgraph.csv?id=IR3TIB01GBM156N,829
+2026-12-16T14:12:47+00:00,fred,IR3TIB01CAM156N,https://fred.stlouisfed.org/graph/fredgraph.csv?id=IR3TIB01CAM156N,851
+2026-12-16T14:12:47+00:00,fred,IR3TIB01CHM156N,https://fred.stlouisfed.org/graph/fredgraph.csv?id=IR3TIB01CHM156N,329
+2026-12-16T14:12:48+00:00,fred,IR3TIB01JPM156N,https://fred.stlouisfed.org/graph/fredgraph.csv?id=IR3TIB01JPM156N,296
+2026-12-16T14:12:48+00:00,fred,IR3TIB01USM156N,https://fred.stlouisfed.org/graph/fredgraph.csv?id=IR3TIB01USM156N,750
