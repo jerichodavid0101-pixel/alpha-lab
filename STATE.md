@@ -1,17 +1,20 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-16T01:11Z shift-E027
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 33 (HYPOTHESES.csv). Experiments run: 26 + 2 holdout looks. Cumulative variants tested: 101.
+- Hypotheses registered: 33 (HYPOTHESES.csv). Experiments run: 27 + 2 holdout looks. Cumulative variants tested: 105.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-16 01:10Z shift: E027 TSMOM robustness: R1 futures t 2.27, R2 10bp t 2.40, R3 ex-crisis t 2.56 all
+  pass; R4 deflated Sharpe 0.12 FAILS -> not frozen, watchlist. Asked Jericho (daily summary) whether to
+  spend a holdout look anyway as a recorded deviation.
 - 2026-12-16 00:10Z shift: E026 cross-asset TSMOM = CANDIDATE (V1 t 2.61, Sharpe 0.59, alpha t 2.32; all
   variants agree; 2013-22 t 1.40). E027 robustness prereg'd.
 - 2026-12-15 23:10Z shift: wrote the full 10-section FINAL_REPORT.md (campaign 1 complete). No experiment.
@@ -66,11 +69,10 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- E027 robustness of TSMOM (prereg committed: experiments/E027_tsmom_robust/prereg.md). Reuse
-  experiments/E026_tsmom/run.py construction. For R4 set lab.evaluate.TRADING_DAYS = 12 for monthly data.
-  If all 4 pass -> freeze [S003] in SURVIVORS.md, run ONE holdout look, message Jericho (survivor).
-- Remaining queue: H040 momentum seasonality, H005 pre-FOMC (blocked calendar), H008 commodity roll,
-  H013, H027, H028, H029, H031, H034, H030 composite.
+- If Jericho approves a TSMOM holdout look (deviation): freeze E026 V1 as [S003] with a deviation note, run
+  one look on ETFs and futures. Otherwise do not touch the holdout for it.
+- E028 / H008 commodity ETF roll front-running (USO/UNG roll window, GSCI roll days 5-9): pre-register first.
+- Remaining queue: H040 momentum seasonality, H005 pre-FOMC (blocked calendar), H013, H027, H028, H029, H031, H034, H030 composite.
 
 ## Blockers
 - H011 auction cycle BLOCKED: needs treasurydirect.gov or api.fiscaldata.treasury.gov allowlisted (mention in daily summary).

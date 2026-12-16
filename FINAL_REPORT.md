@@ -1,7 +1,9 @@
 # Final report — alpha-lab campaign 1 (2026-12-14 to 2026-12-15)
 
-Status: campaign 1 complete (25 experiments, 2 holdout looks). Update 2026-12-16: E026 cross-asset
-time-series momentum is a discovery candidate (t 2.61, Sharpe 0.59); robustness test E027 pending. The lab keeps running from the queue in
+Status: campaign 1 complete (25 experiments, 2 holdout looks). Update 2026-12-16: cross-asset time-series
+momentum (E026-E027) passed discovery and 3 of 4 robustness tests (incl. a fresh futures universe, t 2.27)
+but failed the deflated-Sharpe bar (0.12 with 105 trials). Not frozen; strongest robust result, small (~3%/yr
+at 5% vol). Watchlist. The lab keeps running from the queue in
 STATE.md; this report is updated if anything changes the conclusions.
 
 ## 1. Executive summary
@@ -64,7 +66,9 @@ REJECTED.md keeps every failure with numbers and the lesson. No failed test was 
    Low-conviction watchlist.
 2. **S001 crypto funding carry** — robust and real, but out-of-sample return below cash. Only interesting if
    the collateral can also earn T-bill yield on a permitted venue (H033, untested).
-3. **H037 Russell reconstitution pressure** — fits the mechanism, 1 event a year, cannot be judged on
+3. **H006 cross-asset time-series momentum** — robust in discovery (ETFs and futures), but too small to
+   pass the deflated Sharpe with 105 trials. Holdout not opened.
+4. **H037 Russell reconstitution pressure** — fits the mechanism, 1 event a year, cannot be judged on
    history; judge only on future events.
 None of these is a confirmed edge.
 

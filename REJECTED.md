@@ -118,3 +118,8 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 ## E025 / H016 Copper/gold ratio lead for Treasury yields (2026-12-15)
 - Trading IEF on last month's copper/gold change: +0.07%/mo, t 0.59; ZN futures negative; yield slope t 1.11.
 - Lesson: popular macro "leading indicators" are mostly coincident once lagged honestly.
+
+## E026-E027 / H006 Cross-asset time-series momentum (2026-12-16)
+- Discovery t 2.61, Sharpe 0.59; replicates on futures (t 2.27), survives 10 bp costs and crisis exclusion.
+- Fails pre-registered deflated Sharpe (prob 0.12 with 105 trials). Not frozen; watchlist (strongest robust
+  result of the campaign, but small).

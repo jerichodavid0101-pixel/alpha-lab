@@ -5404,3 +5404,9 @@ fetched_utc,source,key,url,rows
 2026-12-16T00:11:15+00:00,yahoo,DBC,https://query1.finance.yahoo.com/v8/finance/chart/DBC,5248
 2026-12-16T00:11:16+00:00,yahoo,UUP,https://query1.finance.yahoo.com/v8/finance/chart/UUP,4981
 2026-12-16T00:11:17+00:00,fred,DTB3,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3,19031
+2026-12-16T01:10:58+00:00,yahoo,ES=F,https://query1.finance.yahoo.com/v8/finance/chart/ES=F,6626
+2026-12-16T01:10:59+00:00,yahoo,NQ=F,https://query1.finance.yahoo.com/v8/finance/chart/NQ=F,6626
+2026-12-16T01:10:59+00:00,yahoo,SI=F,https://query1.finance.yahoo.com/v8/finance/chart/SI=F,6600
+2026-12-16T01:11:00+00:00,yahoo,CL=F,https://query1.finance.yahoo.com/v8/finance/chart/CL=F,6607
+2026-12-16T01:11:00+00:00,yahoo,6E=F,https://query1.finance.yahoo.com/v8/finance/chart/6E=F,6628
+2026-12-16T01:11:01+00:00,yahoo,6J=F,https://query1.finance.yahoo.com/v8/finance/chart/6J=F,6551
