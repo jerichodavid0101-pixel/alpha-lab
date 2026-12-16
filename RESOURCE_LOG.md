@@ -47,3 +47,4 @@
 | 2026-12-16T15:10Z | shift | E042 leveraged-ETF decay (rejected) | Yahoo SSO SDS QLD QID SPY | ok |
 | 2026-12-16T16:10Z | shift | E043 close reversal (rejected) | Massive minute points (cached), Yahoo div factors | ok |
 | 2026-12-16T17:10Z | shift | E044 GDX/GLD (rejected) | Yahoo GDX GLD SPY | ok |
+| 2026-12-16T18:10Z | shift (long) | E045 5.02 8-Ks (rejected); SEC 8-K refetch x2 (~75 min, first killed at 30-min limit) | data.sec.gov submissions 3,679 CIKs; EODHD EOD 1,936 tickers | background limit; made resumable |

@@ -74,6 +74,7 @@ the authoritative registration time) and results/E###.md + .json.
 | E042 | Leveraged-ETF decay pair | 1.01 | rejected |
 | E043 | Last-30-minute reversal overnight | 0.55 | rejected |
 | E044 | GDX/GLD spread mean reversion | 1.83 | rejected (borderline) |
+| E045 | Stand-alone executive-change 8-Ks (5.02) | 0.65 | rejected |
 
 ## 4. Rejected strategies
 REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.

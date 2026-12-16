@@ -176,3 +176,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E044 / H048 GDX/GLD spread mean reversion (2026-12-16)
 - |z| > 2 entries: 37 trades, +3.7% per trade, 76% hit, but t 1.83 and daily Sharpe 0.38. Borderline; rejected.
+
+## E045 / H045 Stand-alone executive-change 8-Ks (2026-12-16)
+- 18,432 events: day 0 -7 bp; CAR(+1,+20) +0.09% (t 0.65); short strategy -0.48%/trade net. No under-reaction.
