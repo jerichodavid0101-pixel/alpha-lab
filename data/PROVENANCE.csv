@@ -5414,3 +5414,5 @@ fetched_utc,source,key,url,rows
 2026-12-16T02:10:46+00:00,yahoo,USL,https://query1.finance.yahoo.com/v8/finance/chart/USL,4785
 2026-12-16T02:10:47+00:00,yahoo,UNG,https://query1.finance.yahoo.com/v8/finance/chart/UNG,4947
 2026-12-16T02:10:47+00:00,yahoo,UNL,https://query1.finance.yahoo.com/v8/finance/chart/UNL,4263
+2026-12-16T03:11:35+00:00,binance,spot_1d:BTCUSDT:2017-08..2023-01,https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1d/BTCUSDT-1d-{m}.zip,1963
+2026-12-16T03:12:11+00:00,binance,spot_1d:ETHUSDT:2017-08..2023-01,https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1d/ETHUSDT-1d-{m}.zip,1963

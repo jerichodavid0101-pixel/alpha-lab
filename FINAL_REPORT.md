@@ -58,6 +58,7 @@ the authoritative registration time) and results/E###.md + .json.
 | E025 | Copper/gold lead for yields | 0.59 | rejected |
 | E026-E027 | Cross-asset time-series momentum | 2.61 / futures 2.27 | robust, fails deflated Sharpe -> watchlist |
 | E028 | Commodity ETF roll pressure | 0.99 | rejected |
+| E029 | Crypto weekend reversal | -1.72 | rejected |
 
 ## 4. Rejected strategies
 REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.

@@ -127,3 +127,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 ## E028 / H008 Commodity ETF roll pressure (2026-12-16)
 - Long USL / short USO over roll days 5-9: +41 bp gross, +17 bp net per event, t 0.99, 44% hit rate.
 - Natural gas (UNL/UNG) negative after costs; daily window dummy t 1.88. Known, lumpy, and costly to trade.
+
+## E029 / H027 Crypto weekend overreaction (2026-12-16)
+- Fading the BTC weekend move on Monday: -22 bp gross per trade; slope of Monday on weekend return 0.00 (t 0.05).
