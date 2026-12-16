@@ -7,7 +7,7 @@ Date 2026-12-16. Branch `claude/ef-013` of alpha-lab. Data through 2026-12-15. A
 **EF-013 V1.0 has no reliable edge. The research branch is terminated for V1.0.** The 2025-26 results reproduce
 exactly, but over 2000-2024 the same rule earned −0.013% per trade (n 416, t −0.14), lost money in the locked
 2019-2024 holdout (−0.19%, t −1.43) and does not work on any other small-cap ETF. The 2025-26 stretch is the best
-two-year run since 2009-10 and still not statistically significant (t 1.46).
+two-year run in the 27-year history, and even it is not statistically significant (t 1.46).
 
 The only thing that survives in weakened form is **C1, "joint stress"**: buy IWM at the next open only when IWM
 lags SPY by ≥1% *and* SPY itself fell ≥1%. It is positive in every period (2000-2024: +0.58%/trade, n 119, t 2.44)
