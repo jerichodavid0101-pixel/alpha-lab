@@ -10323,3 +10323,9 @@ fetched_utc,source,key,url,rows
 2026-12-16T04:32:19+00:00,yahoo,UNG,https://query1.finance.yahoo.com/v8/finance/chart/UNG,4947
 2026-12-16T04:32:20+00:00,yahoo,UNL,https://query1.finance.yahoo.com/v8/finance/chart/UNL,4263
 2026-12-16T04:32:45+00:00,yahoo,EWJ,https://query1.finance.yahoo.com/v8/finance/chart/EWJ,7736
+2026-12-16T06:10:56+00:00,yahoo,XIU.TO,https://query1.finance.yahoo.com/v8/finance/chart/XIU.TO,6832
+2026-12-16T06:10:58+00:00,yahoo,XBB.TO,https://query1.finance.yahoo.com/v8/finance/chart/XBB.TO,6544
+2026-12-16T06:11:00+00:00,yahoo,BWX,https://query1.finance.yahoo.com/v8/finance/chart/BWX,4824
+2026-12-16T06:11:01+00:00,yahoo,EXS1.DE,https://query1.finance.yahoo.com/v8/finance/chart/EXS1.DE,4813
+2026-12-16T06:11:01+00:00,yahoo,IGLT.L,https://query1.finance.yahoo.com/v8/finance/chart/IGLT.L,4789
+2026-12-16T06:11:03+00:00,yahoo,ISF.L,https://query1.finance.yahoo.com/v8/finance/chart/ISF.L,4535

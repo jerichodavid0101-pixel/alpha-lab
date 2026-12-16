@@ -1,7 +1,7 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: none
+lease: 2026-12-16T06:13Z shift-E032
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
