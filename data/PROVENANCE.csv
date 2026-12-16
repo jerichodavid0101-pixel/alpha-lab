@@ -10353,3 +10353,4 @@ fetched_utc,source,key,url,rows
 2026-12-16T15:11:13+00:00,yahoo,SDS,https://query1.finance.yahoo.com/v8/finance/chart/SDS,5140
 2026-12-16T15:11:14+00:00,yahoo,QLD,https://query1.finance.yahoo.com/v8/finance/chart/QLD,5155
 2026-12-16T15:11:41+00:00,yahoo,QID,https://query2.finance.yahoo.com/v8/finance/chart/QID,5140
+2026-12-16T17:11:11+00:00,yahoo,GDX,https://query1.finance.yahoo.com/v8/finance/chart/GDX,5176

@@ -44,3 +44,4 @@ E040,H042,2026-12-16T13:20Z,experiments/E040_vix_roll/run.py,experiments/E040_vi
 E041,H043,2026-12-16T14:20Z,experiments/E041_fx_carry/run.py,experiments/E041_fx_carry/prereg.md,4,-0.226,-0.83,,rejected,"G10 currency-ETF carry 2007-22 -0.17%/mo t-0.83; 2008 -25%; alpha vs SPY negative"
 E042,H050,2026-12-16T15:18Z,experiments/E042_letf_decay/run.py,experiments/E042_letf_decay/prereg.md,4,0.308,1.01,,rejected,"Short SSO+SDS +1.4%/yr at 3% fee t1.01; negative at 6% fee"
 E043,H046,2026-12-16T16:18Z,experiments/E043_close_reversal/run.py,experiments/E043_close_reversal/prereg.md,4,,0.55,,rejected,"Fade last-30-min move to next 10:00: SPY +1.5bp net t0.55; QQQ t1.08, IWM t1.54"
+E044,H048,2026-12-16T17:20Z,experiments/E044_gdx_gld/run.py,experiments/E044_gdx_gld/prereg.md,4,0.381,1.83,,rejected,"GDX/GLD |z|>2: 37 trades +3.7%/trade hit 76% t1.83; daily Sharpe 0.38"

@@ -1,17 +1,18 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-16T17:12Z shift-E044
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 50 (HYPOTHESES.csv). Experiments run: 43 + 2 holdout looks. Cumulative variants tested: 169.
+- Hypotheses registered: 50 (HYPOTHESES.csv). Experiments run: 44 + 2 holdout looks. Cumulative variants tested: 173.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-16 17:10Z shift: E044 GDX/GLD spread REJECTED narrowly (37 trades, +3.7%/trade, t 1.83, Sharpe 0.38).
 - 2026-12-16 16:10Z shift: E043 last-30-min reversal REJECTED (SPY +1.5 bp net, t 0.55; QQQ/IWM same sign).
 - 2026-12-16 15:10Z shift: E042 leveraged-ETF decay pair REJECTED (+1.4%/yr at 3% fee, t 1.01; negative at 6%).
 - 2026-12-16 14:10Z shift: E041 FX carry via currency ETFs REJECTED (-0.17%/mo, t -0.83; 2008 -25%).
@@ -91,9 +92,10 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- E044 / H048 GDX/GLD spread mean reversion: pre-register first. Daily, 2006-2022; z-score of log spread
-  (hedge ratio from trailing 252d regression, past data only); enter |z|>2, exit z=0; costs 3 bp/side.
-  Then H045 8-K 5.02, H044 insider selling, H049 CME gap.
+- E045 / H045 executive-departure 8-Ks (item 5.02): needs 8-K item lists. Check whether the SEC submissions JSON
+  cache from E012 still exists (data/cache); the committed panel only kept item 2.02. If a refetch is needed
+  (~30 min for 3,773 CIKs), do it in this shift and build data/panels/8k_502.parquet. Then H044, H049.
+- Daily summary due 01:47Z (8:47 PM Toronto).
 - Rule from the audit: in every results file, print each series' first date and compare to its known inception.
 
 ## Blockers

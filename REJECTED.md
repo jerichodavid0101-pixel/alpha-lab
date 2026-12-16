@@ -173,3 +173,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E043 / H046 Last-30-minute reversal overnight (2026-12-16)
 - Fade the 15:30-16:00 move to 10:00 next day: SPY +1.5 bp net (t 0.55); QQQ/IWM same sign, t 1.1/1.5.
+
+## E044 / H048 GDX/GLD spread mean reversion (2026-12-16)
+- |z| > 2 entries: 37 trades, +3.7% per trade, 76% hit, but t 1.83 and daily Sharpe 0.38. Borderline; rejected.
