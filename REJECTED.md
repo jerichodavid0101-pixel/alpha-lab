@@ -142,3 +142,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 - Replicated on 4 fresh pairs (pooled +30 bp/event net, t 3.06). Mechanism checks pass strongly: depends on the
   sign of the month-to-date gap (t 6.4, no unconditional drift) and is larger for larger gaps (+73 vs -4 bp).
 - Fails the pre-registered 10 bp/unit cost stress (t 0.57). Break-even ~11 bp/unit. Not frozen; watchlist.
+
+## E034 / H034 Mid-month Treasury coupon reinvestment (2026-12-16)
+- TLT around the 15th: +7.9 bp/day vs other days (t 1.91); absent in 1990-2002 (VUSTX t -0.50). Too small to trade.

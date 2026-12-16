@@ -1,17 +1,18 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-16T07:12Z shift-E034
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 34 (HYPOTHESES.csv). Experiments run: 33 + 2 holdout looks. Cumulative variants tested: 129.
+- Hypotheses registered: 34 (HYPOTHESES.csv). Experiments run: 34 + 2 holdout looks. Cumulative variants tested: 133.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-16 07:10Z shift: E034 mid-month coupon reinvestment REJECTED (TLT t 1.91; 1990-2002 negative).
 - 2026-12-16 06:20Z (same shift): E033 rebalancing robustness: mechanism R1 t 6.4, dose-response +73 vs -4 bp,
   ex-crisis t 3.5 PASS; 10 bp cost stress t 0.57 FAILS -> not frozen, watchlist. H041 (large-gap only) logged.
 - 2026-12-16 06:10Z shift: E032 month-end rebalancing reversal on FRESH markets = CANDIDATE (Canada t 2.42,
@@ -79,10 +80,10 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- E034 / H034 month-end Treasury demand via cash reinvestment (coupon/principal flows): pre-register first.
-  Note E033 found month-end stock/bond rebalancing is conditional on the MTD gap; H034 is about the bond leg only.
+- E035 / H013 crypto intraday/weekday seasonality: pre-register first. Binance hourly klines would be large;
+  use Massive or Binance 1h for BTC/ETH 2019-2022 (check lab.data support; add '1h' kind if needed).
 - Rule from the audit: in every results file, print each series' first date and compare to its known inception.
-- Remaining queue: H040 momentum seasonality, H005 pre-FOMC (blocked calendar), H013, H030 composite.
+- Remaining queue: H040 momentum seasonality, H005 pre-FOMC (blocked calendar), H030 composite.
 
 ## Blockers
 - H011 auction cycle BLOCKED: needs treasurydirect.gov or api.fiscaldata.treasury.gov allowlisted (mention in daily summary).

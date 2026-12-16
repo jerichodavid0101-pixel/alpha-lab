@@ -36,3 +36,4 @@
 | 2026-12-16T05:10Z | shift | E031 small-cap reversal (rejected) | EODHD monthly panel (local) | ok |
 | 2026-12-16T06:10Z | shift | E032 month-end rebalancing fresh markets (candidate), E033 prereg | Yahoo XIU.TO XBB.TO ISF.L IGLT.L EFA BWX VTI BND | ok |
 | 2026-12-16T06:20Z | shift | E033 rebalancing robustness (not frozen: cost) | Yahoo (cached) | ok |
+| 2026-12-16T07:10Z | shift | E034 mid-month coupon (rejected) | Yahoo TLT IEF VUSTX ZN=F | ok |
