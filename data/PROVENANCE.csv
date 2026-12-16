@@ -10349,3 +10349,7 @@ fetched_utc,source,key,url,rows
 2026-12-16T14:12:47+00:00,fred,IR3TIB01CHM156N,https://fred.stlouisfed.org/graph/fredgraph.csv?id=IR3TIB01CHM156N,329
 2026-12-16T14:12:48+00:00,fred,IR3TIB01JPM156N,https://fred.stlouisfed.org/graph/fredgraph.csv?id=IR3TIB01JPM156N,296
 2026-12-16T14:12:48+00:00,fred,IR3TIB01USM156N,https://fred.stlouisfed.org/graph/fredgraph.csv?id=IR3TIB01USM156N,750
+2026-12-16T15:11:08+00:00,yahoo,SSO,https://query1.finance.yahoo.com/v8/finance/chart/SSO,5155
+2026-12-16T15:11:13+00:00,yahoo,SDS,https://query1.finance.yahoo.com/v8/finance/chart/SDS,5140
+2026-12-16T15:11:14+00:00,yahoo,QLD,https://query1.finance.yahoo.com/v8/finance/chart/QLD,5155
+2026-12-16T15:11:41+00:00,yahoo,QID,https://query2.finance.yahoo.com/v8/finance/chart/QID,5140

@@ -71,6 +71,7 @@ the authoritative registration time) and results/E###.md + .json.
 | E039 | Momentum seasonality overlay | 2.66 (Sharpe gain 0.18) | rejected (narrowly; post-hoc) |
 | E040 | VIX futures roll yield (timed short VIXY) | 2.71 (DD -65%, alpha t 1.37) | rejected |
 | E041 | FX carry via currency ETFs | -0.83 | rejected |
+| E042 | Leveraged-ETF decay pair | 1.01 | rejected |
 
 ## 4. Rejected strategies
 REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.

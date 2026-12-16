@@ -167,3 +167,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E041 / H043 FX carry via currency ETFs (2026-12-16)
 - Long 2 highest-rate / short 2 lowest of 6 G10 currency ETFs: -0.17%/mo (t -0.83), 2008 -25%, alpha vs SPY t -2.05.
+
+## E042 / H050 Leveraged-ETF decay pair (2026-12-16)
+- Short SSO+SDS: +1.4%/yr net at a 3% borrow fee (t 1.01), negative at 6%. Decay roughly equals borrow cost.

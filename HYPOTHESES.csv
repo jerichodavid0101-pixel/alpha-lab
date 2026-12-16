@@ -48,4 +48,4 @@ H046,Closing-auction imbalance reversal (minute data),Large last-10-minute moves
 H047,Earnings-day volatility premium via straddle proxy,Pre-earnings implied vol overprices realized moves,US equities,Needs options data (not available) - park,1,blocked,2026-12-16,No options data
 H048,Gold/miners spread mean reversion,GDX vs GLD cointegration breaks revert as miners re-price to metal,commodities,Yahoo GDX GLD,2,queued,2026-12-16,
 H049,Bitcoin CME gap / weekend-to-Monday open effect via spot vs futures,Price gaps between CME close and open tend to fill,crypto,"Yahoo BTC=F, Binance spot daily",2,queued,2026-12-16,
-H050,Leveraged ETF decay pair (long-short 2x bull/bear),Volatility decay of daily-reset leveraged ETFs earns a short-both premium,equities,Yahoo SSO SDS QLD QID,3,queued,2026-12-16,
+H050,Leveraged ETF decay pair (long-short 2x bull/bear),Volatility decay of daily-reset leveraged ETFs earns a short-both premium,equities,Yahoo SSO SDS QLD QID,3,rejected,2026-12-16,

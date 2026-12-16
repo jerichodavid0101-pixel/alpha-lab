@@ -1,17 +1,18 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-16T15:12Z shift-E042
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 50 (HYPOTHESES.csv). Experiments run: 41 + 2 holdout looks. Cumulative variants tested: 161.
+- Hypotheses registered: 50 (HYPOTHESES.csv). Experiments run: 42 + 2 holdout looks. Cumulative variants tested: 165.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-16 15:10Z shift: E042 leveraged-ETF decay pair REJECTED (+1.4%/yr at 3% fee, t 1.01; negative at 6%).
 - 2026-12-16 14:10Z shift: E041 FX carry via currency ETFs REJECTED (-0.17%/mo, t -0.83; 2008 -25%).
 - 2026-12-16 13:10Z shift: registered H042-H050. E040 VIX roll yield REJECTED (Sharpe 0.74 but DD -65%,
   alpha vs SPY t 1.37, beta ~2).
@@ -89,10 +90,9 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- E042 / H050 leveraged-ETF decay pair: pre-register first. Short both SSO and SDS (2x bull/bear S&P, 2006+)
-  equal notional, rebalanced monthly; mechanism = volatility drag of daily reset. Costs: borrow fee assumption
-  (e.g. 2-5%/yr) + 5 bp turnover. Then H046 closing-auction reversal (Massive), H048 GDX/GLD, H045 8-K 5.02,
-  H044 insider selling, H049 CME gap.
+- E043 / H046 closing-auction / last-30-minute move reversal with Massive minute bars (2017-2022): pre-register
+  first. SPY QQQ IWM: return 15:30-16:00 ET vs next-day open-to-10:00 and close-to-open. Then H048 GDX/GLD,
+  H045 8-K 5.02, H044 insider selling, H049 CME gap.
 - Rule from the audit: in every results file, print each series' first date and compare to its known inception.
 
 ## Blockers

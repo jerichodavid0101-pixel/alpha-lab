@@ -44,3 +44,4 @@
 | 2026-12-16T12:10Z | shift | E039 momentum seasonality (rejected); H025 blocked | EODHD monthly panel (local) | ok |
 | 2026-12-16T13:10Z | shift | H042-H050 registered; E040 VIX roll (rejected) | Yahoo VIXY SPY, FRED VIXCLS VXVCLS DTB3 | ok |
 | 2026-12-16T14:10Z | shift | E041 FX carry (rejected) | Yahoo FXA FXB FXC FXE FXF FXY SPY, FRED OECD 3m rates + DTB3 | ok |
+| 2026-12-16T15:10Z | shift | E042 leveraged-ETF decay (rejected) | Yahoo SSO SDS QLD QID SPY | ok |
