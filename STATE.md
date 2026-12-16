@@ -19,8 +19,7 @@ lab_branch: claude/project-thread-gx7ejv
 - 2026-12-16 02:10Z shift: E028 commodity roll REJECTED (USL-USO +17 bp net/event, t 0.99; UNG nil).
 - 2026-12-16 01:47Z daily summary posted; decision card asks Jericho whether to open the TSMOM holdout.
 - 2026-12-16 01:10Z shift: E027 TSMOM robustness: R1 futures t 2.27, R2 10bp t 2.40, R3 ex-crisis t 2.56 all
-  pass; R4 deflated Sharpe 0.12 FAILS -> not frozen, watchlist. Asked Jericho (daily summary) whether to
-  spend a holdout look anyway as a recorded deviation.
+  pass; R4 deflated Sharpe 0.12 FAILS -> not frozen, watchlist. Jericho decided: holdout stays closed.
 - 2026-12-16 00:10Z shift: E026 cross-asset TSMOM = CANDIDATE (V1 t 2.61, Sharpe 0.59, alpha t 2.32; all
   variants agree; 2013-22 t 1.40). E027 robustness prereg'd.
 - 2026-12-15 23:10Z shift: wrote the full 10-section FINAL_REPORT.md (campaign 1 complete). No experiment.
@@ -75,8 +74,6 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- If Jericho approves a TSMOM holdout look (deviation): freeze E026 V1 as [S003] with a deviation note, run
-  one look on ETFs and futures. Otherwise do not touch the holdout for it.
 - E031 / H029 low-liquidity small-cap ETF momentum vs reversal: pre-register first.
 - Rule from the audit: in every results file, print each series' first date and compare to its known inception.
 - Remaining queue: H040 momentum seasonality, H005 pre-FOMC (blocked calendar), H013, H029, H031, H034, H030 composite.
@@ -97,5 +94,6 @@ lab_branch: claude/project-thread-gx7ejv
 - EODHD_API_KEY and MASSIVE_API_KEY were added to the environment by Jericho on 2026-12-14.
 
 ## Decisions log
+- 2026-12-16: Jericho chose to keep the rules: no holdout look for TSMOM (H006 stays watchlist).
 - 2026-12-14: holdout locked from 2023-01-01. Default cost 2 bps per unit turnover for liquid ETFs,
   stress at 5 bps; 10+ bps for crypto spot incl. fees.
