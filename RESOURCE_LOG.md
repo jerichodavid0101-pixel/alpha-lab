@@ -45,3 +45,4 @@
 | 2026-12-16T13:10Z | shift | H042-H050 registered; E040 VIX roll (rejected) | Yahoo VIXY SPY, FRED VIXCLS VXVCLS DTB3 | ok |
 | 2026-12-16T14:10Z | shift | E041 FX carry (rejected) | Yahoo FXA FXB FXC FXE FXF FXY SPY, FRED OECD 3m rates + DTB3 | ok |
 | 2026-12-16T15:10Z | shift | E042 leveraged-ETF decay (rejected) | Yahoo SSO SDS QLD QID SPY | ok |
+| 2026-12-16T16:10Z | shift | E043 close reversal (rejected) | Massive minute points (cached), Yahoo div factors | ok |

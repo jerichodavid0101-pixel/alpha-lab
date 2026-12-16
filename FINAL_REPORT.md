@@ -72,6 +72,7 @@ the authoritative registration time) and results/E###.md + .json.
 | E040 | VIX futures roll yield (timed short VIXY) | 2.71 (DD -65%, alpha t 1.37) | rejected |
 | E041 | FX carry via currency ETFs | -0.83 | rejected |
 | E042 | Leveraged-ETF decay pair | 1.01 | rejected |
+| E043 | Last-30-minute reversal overnight | 0.55 | rejected |
 
 ## 4. Rejected strategies
 REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.
