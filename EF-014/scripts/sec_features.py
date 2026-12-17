@@ -20,15 +20,16 @@ Plainest-reading choices (documented here, see also hypotheses_v2.py):
 - Quarterly net income (NetIncomeLoss, else ProfitLoss): qtrs=1 values from all filings known so far (latest filed
   value per quarter-end); a 10-K's Q4 = FY (qtrs 4) minus nine-month (qtrs 3) value for the same fiscal year.
 - Shares outstanding = dei EntityCommonStockSharesOutstanding (non-segmented row if present, else the sum of class rows)
-  at the filing's cover date; "~1y earlier" = the company's filing filed 300-430 days before, closest to 365 days.
+  at the filing's cover date; the FSDS num file almost never carries dei values (114 rows in 2017-2026), so where it
+  is missing the balance-sheet us-gaap CommonStockSharesOutstanding at the period date is used (data-forced substitute); "~1y earlier" = the company's filing filed 300-430 days before, closest to 365 days.
 - Forms used for XBRL features: 10-Q and 10-K (amendments and 10-KT excluded)."""
 import os, io, glob, zipfile
 from pathlib import Path
 import numpy as np, pandas as pd
 ROOT = Path(__file__).resolve().parents[1]; RAW = Path(os.environ.get("EF014_RAW", ROOT / "data" / "raw")); SEC = RAW / "sec"
 REV_TAGS = ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "RevenueFromContractWithCustomerIncludingAssessedTax", "SalesRevenueNet"]
-NI_TAGS = ["NetIncomeLoss", "ProfitLoss"]; SH_TAG = "EntityCommonStockSharesOutstanding"
-KEEP_TAGS = set(REV_TAGS + NI_TAGS + [SH_TAG])
+NI_TAGS = ["NetIncomeLoss", "ProfitLoss"]; SH_TAG = "EntityCommonStockSharesOutstanding"; SH_TAG2 = "CommonStockSharesOutstanding"
+KEEP_TAGS = set(REV_TAGS + NI_TAGS + [SH_TAG, SH_TAG2])
 OFFICER_PAT = r"CEO|CFO|CHIEF EXECUTIVE|CHIEF FINANCIAL"
 
 # ---------------------------------------------------------------- parsing of the bulk quarterly data sets
@@ -138,10 +139,15 @@ def filing_metrics(sub, fa):
             turn[s.adsh] = bool(known[s.period] > 0 and len(prev) >= 4 and (prev.iloc[-4:] < 0).all())
     sub["profit_turn"] = sub.adsh.map(turn).fillna(False).astype(bool)
     # shares outstanding (dei)
-    sh = fa[(fa.tag == SH_TAG) & fa.value.notna()].copy()
-    sh = sh[sh.ddate == sh.groupby("adsh").ddate.transform("max")]
-    ns = sh[~sh.seg].groupby("adsh").value.sum(); cl = sh[sh.seg].groupby("adsh").value.sum()
-    shares = ns.combine_first(cl); sub["shares"] = sub.adsh.map(shares)
+    def _sh(tag, at_period):
+        sh = fa[(fa.tag == tag) & fa.value.notna()].copy()
+        if at_period: sh = sh.merge(sub[["adsh", "period"]], on="adsh"); sh = sh[sh.ddate == sh.period]
+        sh = sh[sh.ddate == sh.groupby("adsh").ddate.transform("max")]
+        ns = sh[~sh.seg].groupby("adsh").value.sum(); cl = sh[sh.seg].groupby("adsh").value.sum()
+        return ns.combine_first(cl)
+    # dei cover-page count where present; the FSDS num file rarely carries dei values (114 rows 2017-2026), so the
+    # balance-sheet us-gaap CommonStockSharesOutstanding at the period date is used otherwise
+    shares = _sh(SH_TAG, False).combine_first(_sh(SH_TAG2, True)); sub["shares"] = sub.adsh.map(shares)
     growth = {}
     for cik, g in sub[sub.shares > 0].groupby("cik"):
         fd = g.filed.to_numpy(); sv = g.shares.to_numpy()
@@ -172,7 +178,8 @@ def add(F, insider=None, fsub=None, nt=None):
     A = A[A.symbol.isin(col) & A.filed.notna()].copy()
     okc = [(s not in ciks_of) or (c in ciks_of[s]) for s, c in zip(A.symbol, A.issuer_cik)]; A = A[np.array(okc, bool)]
     A["p"] = _pos(idx, A.filed); A = A[A.p < T]; A["j"] = A.symbol.map(col)
-    F["sec_insider_start"] = A.filed.min()
+    start = A.filed.min(); allbuys = A[A.nbuy > 0]
+    A = A[A.filed >= idx[0]]  # filings before the panel start only count as history for H55
     buys = A[A.nbuy > 0]; sells = A[A.sell > 0]
     def grid_max(df, val):
         g = np.zeros((T, N), np.float32); d = df.groupby(["p", "j"])[val].max() if len(df) else pd.Series(dtype=float)
@@ -198,9 +205,9 @@ def add(F, insider=None, fsub=None, nt=None):
     sd = sells.groupby(["p", "j", "owner"]).sell.sum().reset_index()
     F["ins_sellers250_10"] = pd.DataFrame(distinct_window(sd, 10, 250_000, "sell"), idx, cols)
     # first purchase by any insider of the issuer in >= 2 years (730 calendar days) of data
-    fb = np.zeros((T, N), bool); start = A.filed.min()
-    bd = buys[["j", "filed", "p"]].sort_values(["j", "filed"])
-    bd["prevf"] = bd.groupby("j").filed.shift(1)
+    fb = np.zeros((T, N), bool)
+    bd = allbuys[["j", "filed", "p"]].sort_values(["j", "filed"])
+    bd["prevf"] = bd.groupby("j").filed.shift(1); bd = bd[bd.filed >= idx[0]]
     # several filings mapped to the same day: the day is 'first' if the earliest filing that day has no buy in the prior 730 days
     first = bd[(bd.filed >= start + pd.Timedelta(days=730)) & (bd.prevf.isna() | ((bd.filed - bd.prevf).dt.days >= 730))]
     fb[first.p.to_numpy(), first.j.to_numpy()] = True
@@ -211,7 +218,7 @@ def add(F, insider=None, fsub=None, nt=None):
         d = df[df[flag]] if flag else df
         for cik, fdt in zip(d.cik, d.filed):
             p = idx.searchsorted(fdt)
-            if p >= T: continue
+            if p >= T or fdt < idx[0]: continue
             for tk in tick_of.get(cik, []):
                 j = col[tk]
                 if valid[p, j]: g[p, j] = True
