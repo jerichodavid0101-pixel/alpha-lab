@@ -38,7 +38,8 @@ def main():
             # same de-dup rule as the backtest: skip tickers already open in this hypothesis
             if not S.empty:
                 prev = S[(S.hid == h["id"])]; pos = F["c"].index
-                open_ = prev[[pos.get_indexer([d])[0] > len(pos) - 1 - h["horizon"] if d in pos else False for d in prev.date]].ticker
+                still_open = np.array([d in pos and pos.get_loc(d) > len(pos) - 1 - h["horizon"] for d in prev.date], dtype=bool)
+                open_ = prev.loc[still_open, "ticker"]
                 tick = [t for t in tick if t not in set(open_)]
             for t in tick:
                 new.append(dict(date=last.date(), hid=h["id"], ticker=t, dir=h["dir"], horizon=h["horizon"], status_at_signal=st,

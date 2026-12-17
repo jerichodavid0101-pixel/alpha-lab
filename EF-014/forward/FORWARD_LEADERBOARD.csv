@@ -3,7 +3,7 @@ H01.v1,Gap-and-go above 200d,long,20,RETIRED,0,0,,,,,False
 H02.v1,Event gap into new 52w high,long,20,RETIRED,0,0,,,,,False
 H03.v1,Gap-down recovered in uptrend,long,5,RETIRED,0,0,,,,,False
 H04.v1,Failed gap-up after run (short),short,5,RETIRED,0,0,,,,,False
-H05.v1,Breakdown gap below 200d (short),short,20,INCONCLUSIVE,0,0,,,,,False
+H05.v1,Breakdown gap below 200d (short),short,20,INCONCLUSIVE,1,0,,,,,False
 H06.v1,Event follow-through day 2,long,20,RETIRED,0,0,,,,,False
 H07.v1,Quiet hold after up-event,long,20,RETIRED,0,0,,,,,False
 H08.v1,"Oversold in uptrend, calm market",long,5,RETIRED,0,0,,,,,False
@@ -25,7 +25,7 @@ H23.v1,Shorts pressing a new high,long,20,RETIRED,0,0,,,,,False
 H24.v1,Covering exhausted (short),short,5,RETIRED,0,0,,,,,False
 H25.v1,Coiled short pile breakout,long,5,RETIRED,0,0,,,,,False
 H26.v1,Crowded short breaking down (short),short,20,RETIRED,0,0,,,,,False
-H27.v1,Dividend hike in uptrend,long,20,INCONCLUSIVE,0,0,,,,,False
+H27.v1,Dividend hike in uptrend,long,20,INCONCLUSIVE,1,0,,,,,False
 H28.v1,Dividend initiation,long,20,INCONCLUSIVE,0,0,,,,,False
 H29.v1,Special dividend declared,long,20,RETIRED,0,0,,,,,False
 H30.v1,Dividend cut in downtrend (short),short,20,INCONCLUSIVE,0,0,,,,,False
@@ -48,4 +48,4 @@ H46.v1,Low-vol stealth high,long,20,RETIRED,0,0,,,,,False
 H47.v1,"Overnight gap down, intraday reclaim",long,5,RETIRED,0,0,,,,,False
 H48.v1,Three-day accumulation,long,20,RETIRED,0,0,,,,,False
 H49.v1,Dead-cat bounce (short),short,5,INCONCLUSIVE,0,0,,,,,False
-H50.v1,Shorted dividend payer dip,long,5,INCONCLUSIVE,2,0,,,,,False
+H50.v1,Shorted dividend payer dip,long,5,INCONCLUSIVE,9,0,,,,,False

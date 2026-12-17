@@ -1,12 +1,13 @@
-# EF-014 daily report for 2026-12-15 (run 2026-12-16 08:07 Toronto)
+# EF-014 daily report for 2026-12-16 (run 2026-12-16 19:08 Toronto)
 
-Latest bar in data: 2026-12-15
-New signals logged: 3 across 2 hypotheses. Entry = next open, paper only.
+Latest bar in data: 2026-12-16
+New signals logged: 9 across 3 hypotheses. Entry = next open, paper only.
 
 | Hyp | Status | Dir | Hold | Tickers |
 |---|---|---|---|---|
-| H31.v1 | INCONCLUSIVE | short | 20d | CYPH |
-| H50.v1 | INCONCLUSIVE | long | 5d | BWFG, FRAF |
+| H05.v1 | INCONCLUSIVE | short | 20d | NWGL |
+| H27.v1 | INCONCLUSIVE | long | 20d | VLTO |
+| H50.v1 | INCONCLUSIVE | long | 5d | ERIE, HCKT, HOG, KFRC, NSP, RUSHB, SCL |
 
 Scored forward trades to date: 0
 

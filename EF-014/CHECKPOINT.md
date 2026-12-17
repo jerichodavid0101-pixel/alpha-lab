@@ -7,3 +7,4 @@
 - Status: 1 VALIDATED HISTORICALLY, 11 INCONCLUSIVE (forward tracked), 38 RETIRED.
 - 2026-12-16 13:07 UTC: first forward run for the 2026-12-15 close (before the 12-16 open): 3 signals (H31 CYPH short, H50 BWFG/FRAF long).
 - Next: scheduled daily run after the close (America/Toronto), see REFINEMENT_PROTOCOL.md.
+- 2026-12-16 daily run (Toronto 19:08): 9 signals (H05 NWGL, H27 VLTO, H50 x7). Fixed runner: removed slow sequential reference download from fetch_panel.py (fetch_ref.py does it in parallel) and an empty-log dedup bug. No forward trades scored yet; no refinements.

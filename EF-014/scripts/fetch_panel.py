@@ -41,8 +41,6 @@ if __name__ == "__main__":
         t = []
         for act in ("true", "false"): t += paged("/v3/reference/tickers", {"market": "stocks", "active": act, "limit": 1000})
         pd.DataFrame(t).to_parquet(RAW / "tickers.parquet"); print("tickers", len(t), flush=True)
-    dv = paged("/v3/reference/dividends", {"ex_dividend_date.gte": "2016-01-01", "limit": 1000}); pd.DataFrame(dv).to_parquet(RAW / "dividends.parquet"); print("divs", len(dv), flush=True)
-    sp = paged("/v3/reference/splits", {"execution_date.gte": "2016-01-01", "limit": 1000}); pd.DataFrame(sp).to_parquet(RAW / "splits.parquet"); print("splits", len(sp), flush=True)
-    si = paged("/stocks/v1/short-interest", {"settlement_date.gte": "2016-01-01", "limit": 50000}); pd.DataFrame(si).to_parquet(RAW / "short_interest.parquet"); print("si", len(si), flush=True)
+    # dividends / splits / short interest are fetched in parallel by fetch_ref.py
     man = {f.name: dict(bytes=f.stat().st_size, sha256_16=hashlib.sha256(f.read_bytes()).hexdigest()[:16]) for f in RAW.glob("*.parquet")}
     man["grouped_days"] = len(list((RAW / "grouped").glob("*_a.parquet"))); json.dump(man, open(RAW.parent / "manifest.json", "w"), indent=1)
