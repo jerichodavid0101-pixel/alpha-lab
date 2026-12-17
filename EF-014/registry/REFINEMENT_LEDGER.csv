@@ -1,1 +1,13 @@
 id,batch,registered,dev_n,dev_mean_net_x,dev_p,k_at_test,dev_threshold,val_n,val_mean_net_x,val_p,decision,reason
+H51.v1,v2,2026-12-17,989,-0.00576,0.4347,12,0.00833,,,,RETIRED,DEV mean net excess <= 0
+H52.v1,v2,2026-12-17,333,-0.01073,0.3481,12,0.00833,,,,RETIRED,DEV mean net excess <= 0
+H53.v1,v2,2026-12-17,2127,0.00347,0.0316,12,0.00833,,,,INCONCLUSIVE,"right sign on DEV, p < 0.10 but not Bonferroni"
+H54.v1,v2,2026-12-17,1316,-0.01131,0.2737,12,0.00833,,,,RETIRED,DEV mean net excess <= 0
+H55.v1,v2,2026-12-17,297,0.00048,0.4908,12,0.00833,,,,RETIRED,DEV right sign but p >= 0.10
+H56.v1,v2,2026-12-17,823,-0.00287,0.2837,12,0.00833,,,,RETIRED,DEV mean net excess <= 0
+H57.v1,v2,2026-12-17,1876,0.00237,0.2162,12,0.00833,,,,RETIRED,DEV right sign but p >= 0.10
+H58.v1,v2,2026-12-17,523,-0.01215,0.6368,12,0.00833,,,,RETIRED,DEV mean net excess <= 0
+H59.v1,v2,2026-12-17,1340,-0.01054,0.3747,12,0.00833,,,,RETIRED,DEV mean net excess <= 0
+H60.v1,v2,2026-12-17,350,-0.01299,0.7523,12,0.00833,,,,RETIRED,DEV mean net excess <= 0
+H61.v1,v2,2026-12-17,1985,-0.01104,0.3128,12,0.00833,,,,RETIRED,DEV mean net excess <= 0
+H62.v1,v2,2026-12-17,513,-0.00184,0.4396,12,0.00833,,,,RETIRED,DEV mean net excess <= 0

@@ -49,3 +49,15 @@ H47.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
 H48.v1,RETIRED,REJECTED: DEV mean net excess <= 0,,2026-12-16,False
 H49.v1,INCONCLUSIVE,"DEV right sign, not significant after FDR",,2026-12-16,True
 H50.v1,INCONCLUSIVE,"DEV right sign, not significant after FDR",,2026-12-16,True
+H51.v1,RETIRED,DEV mean net excess <= 0,,2026-12-17,False
+H52.v1,RETIRED,DEV mean net excess <= 0,,2026-12-17,False
+H53.v1,INCONCLUSIVE,"right sign on DEV, p < 0.10 but not Bonferroni",,2026-12-17,True
+H54.v1,RETIRED,DEV mean net excess <= 0,,2026-12-17,False
+H55.v1,RETIRED,DEV right sign but p >= 0.10,,2026-12-17,False
+H56.v1,RETIRED,DEV mean net excess <= 0,,2026-12-17,False
+H57.v1,RETIRED,DEV right sign but p >= 0.10,,2026-12-17,False
+H58.v1,RETIRED,DEV mean net excess <= 0,,2026-12-17,False
+H59.v1,RETIRED,DEV mean net excess <= 0,,2026-12-17,False
+H60.v1,RETIRED,DEV mean net excess <= 0,,2026-12-17,False
+H61.v1,RETIRED,DEV mean net excess <= 0,,2026-12-17,False
+H62.v1,RETIRED,DEV mean net excess <= 0,,2026-12-17,False

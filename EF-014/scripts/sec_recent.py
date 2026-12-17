@@ -1,17 +1,17 @@
 """Recent SEC data for the EF-014 daily run (batch v2). Fetches only what the v2 signals need for the latest days:
-- EDGAR daily form indexes for the last ~12 business days -> Form 4/5 filings (parsed from the filing text, same fields
+- EDGAR daily form indexes for the last 10 business days -> Form 4/5 filings (parsed from the filing text, same fields
   as the quarterly Insider Transactions Data Sets), NT 10-K/NT 10-Q notices, and 10-Q/10-K filers;
 - XBRL instances (www.sec.gov Archives) of 10-Q/10-K filings of the last 5 business days, with history from the
   quarterly Financial Statement Data Sets of the last 2 years (data.sec.gov is not reachable from this network);
 - the quarterly insider data sets of the last 3 years (history for H55), if not cached.
 SEC_CONTACT_EMAIL must be set (declared User-Agent contact); without it, get() returns None and v2 is skipped.
-Requests are rate-limited to ~8/s (SEC limit 10/s) and capped per run (EF014_SEC_MAX_REQ, default 12000)."""
+Requests are rate-limited to ~8/s (SEC limit 10/s) and capped per run (EF014_SEC_MAX_REQ, default 18000, ~40 min cold; ~1,700 Form 4s per day once cached)."""
 import os, re, time, json, zipfile
 from pathlib import Path
 import numpy as np, pandas as pd, requests
 import sec_features as SF
 SEC = SF.SEC; DAILY = SEC / "daily"; DAILY.mkdir(parents=True, exist_ok=True)
-MAX_REQ = int(os.environ.get("EF014_SEC_MAX_REQ", "12000"))
+MAX_REQ = int(os.environ.get("EF014_SEC_MAX_REQ", "18000"))
 class Client:
     def __init__(self, contact):
         self.s = requests.Session(); self.s.headers.update({"User-Agent": f"EF-014 research {contact}", "Accept-Encoding": "gzip, deflate"})
@@ -146,7 +146,7 @@ def ensure_quarterly_insider(c, years=3):
             r = c.get(f"https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/{y}q{q}_form345.zip")
             if r is not None: out.write_bytes(r.content); got.append(f"{y}q{q}")
     return got
-def get(asof, ndays=12):
+def get(asof, ndays=10):
     """Returns dict(insider, fsub, nt, notes, insider_days, quarterly_end) or None if SEC_CONTACT_EMAIL is missing."""
     contact = os.environ.get("SEC_CONTACT_EMAIL")
     if not contact: return None
@@ -156,21 +156,13 @@ def get(asof, ndays=12):
     Q = SF.insider_table() if list(SEC.glob("insider_*q*.zip")) else pd.DataFrame(columns=["acc", "filed", "issuer_cik", "symbol", "owner", "officer", "buy", "sell", "nbuy"])
     qend = Q.filed.max() if len(Q) else pd.NaT
     days = [d for d in pd.bdate_range(end=asof, periods=ndays)][::-1]  # newest first
-    ins, idx_rows, covered = [], [], []
+    idx_rows, day_rows = [], {}
     for d in days:
         try: rows = _idx_rows(c, d)
         except RuntimeError: notes.append(f"request cap hit at index {d.date()}"); break
-        if rows is None: continue
-        idx_rows.append(rows)
-        if pd.notna(qend) and d <= qend: continue
-        try: df, done = insider_day(c, d, rows)
-        except RuntimeError: done = False; df = None
-        if df is not None: ins.append(df)
-        if done: covered.append(d)
-        else: notes.append(f"Form 4 fetch incomplete for {d.date()} (request cap {MAX_REQ})"); break
+        if rows is not None: idx_rows.append(rows); day_rows[d] = rows
     R = pd.concat(idx_rows) if idx_rows else pd.DataFrame(columns=["form", "cik", "filed", "file"])
     R["filed"] = pd.to_datetime(R.filed, format="%Y%m%d"); R["cik"] = pd.to_numeric(R.cik)
-    A = pd.concat([Q] + ins, ignore_index=True).drop_duplicates(["acc", "owner"]) if ins else Q
     nt = SF.nt_table(); nt = pd.concat([nt, R[R.form.str.startswith("NT")][["form", "cik", "filed", "file"]]]).drop_duplicates("file")
     # XBRL: history from the quarterly Financial Statement Data Sets + fresh 10-Q/10-K filings of the last 5 business days
     try: ensure_quarterly_fsds(c)
@@ -189,8 +181,17 @@ def get(asof, ndays=12):
         hf = pd.concat([hf, X[["adsh", "tag", "ddate", "qtrs", "uom", "value", "seg"]]]).drop_duplicates()
     notes.append(f"fresh 10-Q/10-K XBRL parsed: {len(fresh)} of {len(recent)}")
     fsub = SF.filing_metrics(hs, hf) if len(hs) else pd.DataFrame(columns=["cik", "filed", "rev_accel", "profit_turn", "dilution"])
+    ins, covered = [], []
+    for d, rows in day_rows.items():
+        if pd.notna(qend) and d <= qend: continue
+        try: df, done = insider_day(c, d, rows)
+        except RuntimeError: done = False; df = None
+        if df is not None: ins.append(df)
+        if done: covered.append(d)
+        else: notes.append(f"Form 4 fetch incomplete for {d.date()} and earlier (request cap {MAX_REQ}); insider windows undercount"); break
+    A = pd.concat([Q] + ins, ignore_index=True).drop_duplicates(["acc", "owner"]) if ins else Q
     covered = sorted(covered)
-    gap = bool(pd.notna(qend) and covered and (pd.bdate_range(qend + pd.Timedelta(days=1), covered[0]).size > 1))
+    gap = bool(pd.isna(qend) or not covered or pd.bdate_range(qend + pd.Timedelta(days=1), covered[0]).size > 1)
     if gap or pd.isna(qend): notes.append(f"insider history has a gap between the last quarterly SEC data set ({qend.date() if pd.notna(qend) else 'none'}) and the daily Form 4 cache ({covered[0].date() if covered else 'none'}): H55 (first buy in 2 years) skipped")
     notes.append(f"SEC requests this run: {c.n}")
     return dict(insider=A, fsub=fsub, nt=nt, notes=notes, insider_days=covered, quarterly_end=qend, h55_ok=not (gap or pd.isna(qend)))

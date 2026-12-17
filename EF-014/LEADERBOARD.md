@@ -61,3 +61,23 @@ Union of the 12 forward-tracked hypotheses: at least one signal on 92% (DEV), 91
 - H43.v1 is a short of blow-off small caps. Its HOLD median trade is +8.6% but the tail is brutal: 30 of 597 HOLD trades lost more than 50%, the worst -669% (squeeze). Positive mean only survives with tiny equal sizing; borrow at 20 bp/day still leaves +3.2%/trade, but locate availability is not modelled.
 - H35.v1 (tax-loss rebound) looked strongest in DEV/VAL (t 5.8 / 13.4) but rests on only four Decembers; it failed the holdout (2024, 2025 both negative) and is retired. Seasonal t-stats overstate evidence.
 - No delisting returns, no dividends in returns, declaration-date coverage for dividends drops after 2022, earnings proxied by gap+volume. Fundamentals, SEC filings and insider trades were not available (blocked).
+
+
+## Batch v2: SEC insider and filing mosaics (DEV screen 2026-12-17)
+
+Same metric definitions. DEV threshold Bonferroni 0.10/12; no hypothesis passed, so VAL was not opened. HOLD never used for v2.
+
+| ID | Name | Dir/Hold | Rate /1000 | Coverage | DEV n | DEV net xs | DEV t | DEV p | Status |
+|---|---|---|---|---|---|---|---|---|---|
+| H53.v1 | Insider buy vs crowded short | L 20d | 0.72 | 72% | 2127 | +0.35% | 1.86 | 0.032 | INCONCLUSIVE |
+| H57.v1 | Revenue acceleration breakout | L 20d | 0.63 | 42% | 1876 | +0.24% | 0.79 | 0.216 | RETIRED |
+| H54.v1 | Insider buy at the 52w low | L 20d | 0.44 | 35% | 1316 | -1.13% | 0.60 | 0.274 | RETIRED |
+| H56.v1 | Insider cluster selling into a spike | S 20d | 0.28 | 40% | 823 | -0.29% | 0.57 | 0.284 | RETIRED |
+| H61.v1 | Insider buy in an oversold dividend payer | L 20d | 0.67 | 52% | 1985 | -1.10% | 0.49 | 0.313 | RETIRED |
+| H52.v1 | CEO/CFO buys the dip | L 20d | 0.11 | 20% | 333 | -1.07% | 0.39 | 0.348 | RETIRED |
+| H59.v1 | Dilution shock | S 20d | 0.45 | 33% | 1340 | -1.05% | 0.32 | 0.375 | RETIRED |
+| H51.v1 | Insider cluster buy into weakness | L 20d | 0.33 | 38% | 989 | -0.58% | 0.16 | 0.435 | RETIRED |
+| H62.v1 | Insider buys after a crash gap | L 20d | 0.17 | 23% | 513 | -0.18% | 0.15 | 0.440 | RETIRED |
+| H55.v1 | First insider buy in 2 years | L 20d | 0.10 | 22% | 297 | +0.05% | 0.02 | 0.491 | RETIRED |
+| H58.v1 | Profit turn | L 20d | 0.18 | 23% | 523 | -1.22% | -0.35 | 0.637 | RETIRED |
+| H60.v1 | Late filer | S 20d | 0.12 | 13% | 350 | -1.30% | -0.68 | 0.752 | RETIRED |

@@ -1,7 +1,10 @@
 """EF-014 daily forward run (after the US close). 1) refresh recent data, 2) log today's signals for every
 registered hypothesis version, 3) score matured forward signals, 4) write forward leaderboard + daily report.
 Forward signals are logged BEFORE their outcomes exist; files in EF-014/forward/ are append-only.
-Usage: python3 EF-014/scripts/daily_run.py [--no-fetch] [--asof YYYY-MM-DD]"""
+Batch v2 (hypotheses_v2.py, SEC insider/filing signals) needs SEC_CONTACT_EMAIL: sec_recent.py then fetches only the
+recent SEC data it needs (daily Form 4/5, NT notices, company facts of fresh 10-Q/10-K filers). If the variable is
+missing (or --no-sec), v2 is skipped for that day with a note in the report.
+Usage: python3 EF-014/scripts/daily_run.py [--no-fetch] [--no-sec] [--asof YYYY-MM-DD]"""
 import os, sys, subprocess, importlib, glob, json
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -27,13 +30,29 @@ def main():
     W = PA.load(start); W = {k: v.loc[:asof] for k, v in W.items()}
     F = FE.build(W); F = EV.add(F); E = Engine(F); last = F["c"].index[-1]
     H = registry(); reg = pd.read_csv(ROOT / "registry" / "STATUS.csv").set_index("id")
+    skip, notes = set(), []
+    sec = None
+    if any(h.get("needs_sec") for h in H):
+        import sec_recent as SR, sec_features as SF
+        try: sec = None if "--no-sec" in args else SR.get(last)
+        except Exception as e: notes.append(f"SEC fetch failed ({type(e).__name__}: {e}); v2 skipped today"); sec = None
+        if sec is None:
+            if not notes: notes.append("SEC_CONTACT_EMAIL not set (or --no-sec): batch v2 (H51-H62) skipped today")
+            skip |= {h["id"] for h in H if h.get("needs_sec")}
+        else:
+            notes += sec["notes"]
+            try:
+                F = SF.add(F, insider=sec["insider"], fsub=sec["fsub"], nt=sec["nt"])
+                if not sec["h55_ok"]: skip.add("H55.v1")
+            except Exception as e:
+                notes.append(f"SEC feature build failed ({type(e).__name__}: {e}); v2 skipped today"); skip |= {h["id"] for h in H if h.get("needs_sec")}
     # 1. log signals for the latest bar
     sig_f = FWD / "SIGNALS.csv"; S = pd.read_csv(sig_f, parse_dates=["date"]) if sig_f.exists() else pd.DataFrame()
     new = []
     if S.empty or last not in set(S.date):
         for h in H:
             st = reg.status.get(h["id"], "NEW")
-            if st == "RETIRED": continue
+            if st == "RETIRED" or h["id"] in skip: continue
             m = h["fn"](F).iloc[-1].fillna(False); tick = m[m].index.tolist()
             # same de-dup rule as the backtest: skip tickers already open in this hypothesis
             if not S.empty:
@@ -79,6 +98,7 @@ def main():
     lines = [f"# EF-014 daily report for {last.date()} (run {pd.Timestamp.now(tz='America/Toronto'):%Y-%m-%d %H:%M} Toronto)", "",
              f"Latest bar in data: {last.date()}" + ("" if last.normalize() == asof.normalize() else f" (no bar for {asof.date()}: holiday or data not yet published)"),
              f"New signals logged: {len(nd)} across {nd.hid.nunique() if len(nd) else 0} hypotheses. Entry = next open, paper only.", ""]
+    if notes: lines += ["Notes:"] + [f"- {n}" for n in notes] + [""]
     if len(nd):
         lines += ["| Hyp | Status | Dir | Hold | Tickers |", "|---|---|---|---|---|"]
         for hid, g in nd.groupby("hid"):
