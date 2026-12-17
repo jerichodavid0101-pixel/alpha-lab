@@ -78,6 +78,7 @@ the authoritative registration time) and results/E###.md + .json.
 | E046 | Insider selling clusters (short) | -1.51 | rejected |
 | E047 | Bitcoin CME weekend gap fill | -0.29 | rejected |
 | E048 | Tax-loss January reversal, liquid losers | -1.01 | rejected |
+| E049 | 52-week-high proximity | 0.27 | rejected |
 
 ## 4. Rejected strategies
 REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.

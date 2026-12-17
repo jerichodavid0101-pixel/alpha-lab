@@ -49,3 +49,4 @@ E045,H045,2026-12-16T19:25Z,experiments/E045_exec_departure/run.py,experiments/E
 E046,H044,2026-12-16T19:50Z,experiments/E046_insider_selling/run.py,experiments/E046_insider_selling/prereg.md,4,-0.44,-1.51,,rejected,"45,451 sell clusters; event excess +0.07%/mo gross; short net -0.19%/mo t-1.51; 2013-22 -0.34%"
 E047,H049,2026-12-16T20:20Z,experiments/E047_cme_gap/run.py,experiments/E047_cme_gap/prereg.md,4,,-0.29,,rejected,"162 gaps>=1%: fade net -0.21%/trade t-0.29; fill 67% vs null 61%"
 E048,H051,2026-12-16T21:20Z,experiments/E048_tax_loss_january/run.py,experiments/E048_tax_loss_january/prereg.md,4,,-1.01,,rejected,"Liquid Dec losers in Jan: -0.96% net t-1.01; vs other months +0.18% Welch t0.18"
+E049,H057,2026-12-17T02:05Z,experiments/E049_52w_high/run.py,experiments/E049_52w_high/prereg.md,4,0.06,0.27,37,rejected,"52w-high L/S net +0.12%/mo t0.27; momentum-neutral t-1.49; 6m hold t1.29"

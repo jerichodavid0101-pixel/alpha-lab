@@ -188,3 +188,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E048 / H051 Tax-loss January reversal in liquid losers (2026-12-16)
 - 21 Januaries 2002-22, loser decile in dollar-volume deciles 2-9: -0.96% net excess (t -1.01); January minus other months +0.18% (t 0.18). Lesson: the January effect does not reach tradeable stocks.
+
+## E049 / H057 52-week-high proximity (2026-12-17)
+- Long near-high / short far-from-high, liquid stocks 2001-22: +0.12%/mo net (t 0.27); momentum-neutral version negative (t -1.49); 6-month hold t 1.29. Lesson: the 52-week-high effect is mostly momentum and shares its crashes.

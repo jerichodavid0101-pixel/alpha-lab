@@ -51,3 +51,4 @@
 | 2026-12-16T19:10Z | shift | E046 insider selling (rejected); rebuilt SEC insider sales 2006-2022 (~20 min, resumable) | www.sec.gov DERA insider zips x68, EODHD monthly panel | ok |
 | 2026-12-16T20:10Z | shift | E047 CME gap (rejected) | Binance spot 1h BTCUSDT 2017-12..2022-12 | ok |
 | 2026-12-16T21:10Z | shift | Registered H051-H058; E048 tax-loss January (rejected) | EODHD monthly panel (local) | ok |
+| 2026-12-17T01:47Z | daily run | Daily summary posted; E049 52-week high (rejected) | EODHD monthly panel (local) | ok |

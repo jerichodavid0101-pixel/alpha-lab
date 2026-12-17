@@ -1,17 +1,18 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-17T01:50Z shift-E049
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 58 (HYPOTHESES.csv). Experiments run: 48 + 2 holdout looks. Cumulative variants tested: 189.
+- Hypotheses registered: 58 (HYPOTHESES.csv). Experiments run: 49 + 2 holdout looks. Cumulative variants tested: 193.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-17 01:47Z daily run: summary posted; E049 52-week high REJECTED (net t 0.27; momentum-neutral t -1.49).
 - 2026-12-16 21:10Z shift: registered H051-H058. E048 tax-loss January reversal REJECTED (-0.96% net, t -1.01).
 - 2026-12-16 20:10Z shift: E047 bitcoin CME gap fill REJECTED (fade net t -0.29; fill 67% vs 61% null).
 - 2026-12-16 19:10Z shift: E046 insider selling clusters REJECTED (event excess +0.07%/mo, short net t -1.51).
@@ -98,8 +99,7 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- Next: H057 52-week-high proximity (monthly panel, quick; use max of month-end adjusted closes as the 52w-high
-  proxy and say so). Then H053 dividend initiations (EODHD dividends per ticker: watch API call budget), H054 NT
+- Next: H053 dividend initiations (EODHD dividends per ticker: watch API call budget), H054 NT
   10-K late filers (SEC submissions already cached for 3,679 CIKs in sec_8k fetch? check data/cache), H058 net
   issuance (SEC companyfacts), H055 Binance listings, H052 (needs 8-K acceptance times). H056 likely blocked
   (no index membership history).
