@@ -3,7 +3,7 @@ H01.v1,Gap-and-go above 200d,long,20,RETIRED,0,0,,,,,False
 H02.v1,Event gap into new 52w high,long,20,RETIRED,0,0,,,,,False
 H03.v1,Gap-down recovered in uptrend,long,5,RETIRED,0,0,,,,,False
 H04.v1,Failed gap-up after run (short),short,5,RETIRED,0,0,,,,,False
-H05.v1,Breakdown gap below 200d (short),short,20,INCONCLUSIVE,1,0,,,,,False
+H05.v1,Breakdown gap below 200d (short),short,20,INCONCLUSIVE,3,0,,,,,False
 H06.v1,Event follow-through day 2,long,20,RETIRED,0,0,,,,,False
 H07.v1,Quiet hold after up-event,long,20,RETIRED,0,0,,,,,False
 H08.v1,"Oversold in uptrend, calm market",long,5,RETIRED,0,0,,,,,False
@@ -41,11 +41,23 @@ H39.v1,Up-streak against a down market,long,20,RETIRED,0,0,,,,,False
 H40.v1,Close far above VWAP,long,5,RETIRED,0,0,,,,,False
 H41.v1,Late liquidation in uptrend,long,5,RETIRED,0,0,,,,,False
 H42.v1,Wide-range doji at 52w low,long,20,RETIRED,0,0,,,,,False
-H43.v1,Blow-off exhaustion (short),short,5,VALIDATED HISTORICALLY,0,0,,,,,False
+H43.v1,Blow-off exhaustion (short),short,5,VALIDATED HISTORICALLY,2,0,,,,,False
 H44.v1,Crosses $5 on volume,long,20,RETIRED,0,0,,,,,False
 H45.v1,Sustained attention shift,long,20,RETIRED,0,0,,,,,False
 H46.v1,Low-vol stealth high,long,20,RETIRED,0,0,,,,,False
 H47.v1,"Overnight gap down, intraday reclaim",long,5,RETIRED,0,0,,,,,False
 H48.v1,Three-day accumulation,long,20,RETIRED,0,0,,,,,False
 H49.v1,Dead-cat bounce (short),short,5,INCONCLUSIVE,0,0,,,,,False
-H50.v1,Shorted dividend payer dip,long,5,INCONCLUSIVE,9,0,,,,,False
+H50.v1,Shorted dividend payer dip,long,5,INCONCLUSIVE,12,0,,,,,False
+H51.v1,Insider cluster buy into weakness,long,20,RETIRED,0,0,,,,,False
+H52.v1,CEO/CFO buys the dip,long,20,RETIRED,0,0,,,,,False
+H53.v1,Insider buy vs crowded short,long,20,INCONCLUSIVE,0,0,,,,,False
+H54.v1,Insider buy at the 52w low,long,20,RETIRED,0,0,,,,,False
+H55.v1,First insider buy in 2 years,long,20,RETIRED,0,0,,,,,False
+H56.v1,Insider cluster selling into a spike,short,20,RETIRED,0,0,,,,,False
+H57.v1,Revenue acceleration breakout,long,20,RETIRED,0,0,,,,,False
+H58.v1,Profit turn,long,20,RETIRED,0,0,,,,,False
+H59.v1,Dilution shock,short,20,RETIRED,0,0,,,,,False
+H60.v1,Late filer,short,20,RETIRED,0,0,,,,,False
+H61.v1,Insider buy in an oversold dividend payer,long,20,RETIRED,0,0,,,,,False
+H62.v1,Insider buys after a crash gap,long,20,RETIRED,0,0,,,,,False
