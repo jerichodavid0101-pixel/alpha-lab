@@ -52,3 +52,4 @@
 | 2026-12-16T20:10Z | shift | E047 CME gap (rejected) | Binance spot 1h BTCUSDT 2017-12..2022-12 | ok |
 | 2026-12-16T21:10Z | shift | Registered H051-H058; E048 tax-loss January (rejected) | EODHD monthly panel (local) | ok |
 | 2026-12-17T01:47Z | daily run | Daily summary posted; E049 52-week high (rejected) | EODHD monthly panel (local) | ok |
+| 2026-12-20T01:47Z | daily run | Summary posted (Dec 18-19 runs lost to an API error); E050 dividend initiations (rejected) | cached EODHD daily, Yahoo SPY | ok |

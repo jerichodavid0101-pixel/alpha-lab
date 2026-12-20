@@ -191,3 +191,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E049 / H057 52-week-high proximity (2026-12-17)
 - Long near-high / short far-from-high, liquid stocks 2001-22: +0.12%/mo net (t 0.27); momentum-neutral version negative (t -1.49); 6-month hold t 1.29. Lesson: the 52-week-high effect is mostly momentum and shares its crashes.
+
+## E050 / H053 Dividend initiations drift (2026-12-20)
+- 196 initiations in liquid stocks 2006-21, bought after the ex-date: 12-month excess -0.09%/mo vs SPY (t -0.29), -0.23%/mo vs equal-weight peers. Lesson: the 1990s initiation drift is gone in large liquid stocks.
