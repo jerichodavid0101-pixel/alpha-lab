@@ -101,10 +101,10 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- Next: H054 NT
-  10-K late filers (SEC submissions already cached for 3,679 CIKs in sec_8k fetch? check data/cache), H058 net
-  issuance (SEC companyfacts), H055 Binance listings, H052 (needs 8-K acceptance times). H056 likely blocked
-  (no index membership history).
+- Next: H052 after-hours vs intraday earnings 8-Ks (sec_8k_all_items.parquet HAS acceptanceDateTime; item 2.02;
+  cached EODHD daily for 1,936 tickers) - quickest. Then H055 Binance listings, H058 net issuance (SEC
+  companyfacts), H054 NT 10-K (the E045 fetch kept only 8-Ks: needs a resumable submissions refetch, ~75 min).
+  H056 likely blocked (no index membership history).
 - Background jobs: default limit is 30 min; pass timeout up to 7200000 and make long fetches resumable.
 - CADENCE CHANGE 2026-12-16 (Jericho): lab runs ONCE A DAY. Hourly shifts are off; the 8:47 PM Toronto (01:47Z)
   daily run posts the summary, then runs one shift.
