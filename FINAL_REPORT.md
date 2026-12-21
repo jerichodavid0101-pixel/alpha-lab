@@ -80,6 +80,7 @@ the authoritative registration time) and results/E###.md + .json.
 | E048 | Tax-loss January reversal, liquid losers | -1.01 | rejected |
 | E049 | 52-week-high proximity | 0.27 | rejected |
 | E050 | Dividend initiation drift | -0.29 | rejected |
+| E051 | Earnings release timing (after-close PEAD) | 1.18 | rejected |
 
 ## 4. Rejected strategies
 REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.

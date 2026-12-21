@@ -194,3 +194,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E050 / H053 Dividend initiations drift (2026-12-20)
 - 196 initiations in liquid stocks 2006-21, bought after the ex-date: 12-month excess -0.09%/mo vs SPY (t -0.29), -0.23%/mo vs equal-weight peers. Lesson: the 1990s initiation drift is gone in large liquid stocks.
+
+## E051 / H052 Earnings release timing (2026-12-21)
+- After-close releases: PEAD L/S +0.84% per 60 days (t 1.18). The after-minus-before gap is t 2.32 but comes from pre-market releases reversing (t -1.78), which was not hypothesised. Logged as H059 (fresh cross-section only).

@@ -53,3 +53,4 @@
 | 2026-12-16T21:10Z | shift | Registered H051-H058; E048 tax-loss January (rejected) | EODHD monthly panel (local) | ok |
 | 2026-12-17T01:47Z | daily run | Daily summary posted; E049 52-week high (rejected) | EODHD monthly panel (local) | ok |
 | 2026-12-20T01:47Z | daily run | Summary posted (Dec 18-19 runs lost to an API error); E050 dividend initiations (rejected) | cached EODHD daily, Yahoo SPY | ok |
+| 2026-12-21T01:47Z | daily run | Summary posted; E051 release timing (rejected), H059 registered | cached EODHD daily, SEC 8-K panel, Yahoo SPY | ok |
