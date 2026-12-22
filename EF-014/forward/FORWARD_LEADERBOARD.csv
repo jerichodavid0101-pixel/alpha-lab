@@ -28,7 +28,7 @@ H26.v1,Crowded short breaking down (short),short,20,RETIRED,0,0,,,,,False
 H27.v1,Dividend hike in uptrend,long,20,INCONCLUSIVE,1,0,,,,,False
 H28.v1,Dividend initiation,long,20,INCONCLUSIVE,0,0,,,,,False
 H29.v1,Special dividend declared,long,20,RETIRED,0,0,,,,,False
-H30.v1,Dividend cut in downtrend (short),short,20,INCONCLUSIVE,0,0,,,,,False
+H30.v1,Dividend cut in downtrend (short),short,20,INCONCLUSIVE,1,0,,,,,False
 H31.v1,Post reverse-split decay (short),short,20,INCONCLUSIVE,1,0,,,,,False
 H32.v1,Forward split momentum,long,20,RETIRED,0,0,,,,,False
 H33.v1,Month-end oversold quality,long,5,RETIRED,0,0,,,,,False
@@ -48,7 +48,7 @@ H46.v1,Low-vol stealth high,long,20,RETIRED,0,0,,,,,False
 H47.v1,"Overnight gap down, intraday reclaim",long,5,RETIRED,0,0,,,,,False
 H48.v1,Three-day accumulation,long,20,RETIRED,0,0,,,,,False
 H49.v1,Dead-cat bounce (short),short,5,INCONCLUSIVE,0,0,,,,,False
-H50.v1,Shorted dividend payer dip,long,5,INCONCLUSIVE,12,0,,,,,False
+H50.v1,Shorted dividend payer dip,long,5,INCONCLUSIVE,12,2,-0.013072229593992233,0.0,,,False
 H51.v1,Insider cluster buy into weakness,long,20,RETIRED,0,0,,,,,False
 H52.v1,CEO/CFO buys the dip,long,20,RETIRED,0,0,,,,,False
 H53.v1,Insider buy vs crowded short,long,20,INCONCLUSIVE,0,0,,,,,False
