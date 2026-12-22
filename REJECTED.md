@@ -197,3 +197,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E051 / H052 Earnings release timing (2026-12-21)
 - After-close releases: PEAD L/S +0.84% per 60 days (t 1.18). The after-minus-before gap is t 2.32 but comes from pre-market releases reversing (t -1.78), which was not hypothesised. Logged as H059 (fresh cross-section only).
+
+## E052 / H059 Pre-market earnings reversal, fresh cross-section (2026-12-22)
+- Ranks 1,001-2,000, 4,984 events in portfolios: reversal -0.13% per 60 days (t -0.12); after-close control reversed more. Lesson: E051's post-hoc pattern was noise; fresh-sample replication caught it.
