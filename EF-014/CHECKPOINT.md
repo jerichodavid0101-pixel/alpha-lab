@@ -15,3 +15,4 @@
 - 2026-12-19 catch-up run: Dec 17 run was cut off (API error) and Dec 18's didn't run, so no signals were logged for the 2026-12-17 close (left unlogged on purpose rather than backfilled after the fact). Logged 7 signals for the 2026-12-18 close (H05 NBTX/PRGS, H43 AZI/JUNS, H50 PEB/RHP/SMP). This session can't see SEC_CONTACT_EMAIL, so batch v2 (H53) was skipped.
 - 2026-12-21 daily run: 5 signals (H34 INDP/TOP/VNCE long, H43 CSBR/SKIL short). Nothing matured yet; v2 skipped (no SEC_CONTACT_EMAIL in this session).
 - 2026-12-22 daily run: 1 signal (H30 PSBD short). First 2 forward trades scored (H50 BWFG/FRAF: +2.7%/+2.3% raw but -1.1%/-1.5% vs EW universe +3.6%). No retirements (far below 40 trades).
+- 2026-12-23 daily run: 0 new signals. 9 forward trades scored, all H50 (mean -2.17% net excess, 1/9 wins; EW universe rallied +2.8-3.6% in these windows). No retirements (<40 trades).
