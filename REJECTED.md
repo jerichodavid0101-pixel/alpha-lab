@@ -200,3 +200,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E052 / H059 Pre-market earnings reversal, fresh cross-section (2026-12-22)
 - Ranks 1,001-2,000, 4,984 events in portfolios: reversal -0.13% per 60 days (t -0.12); after-close control reversed more. Lesson: E051's post-hoc pattern was noise; fresh-sample replication caught it.
+
+## E053 / H055 Binance new-listing fade (2026-12-23)
+- 235 listings 2019-22: median coin -25% vs BTC in 30 days, but the mean short nets +0.9% (t 0.09) because a few listings explode; 2021-22 listings lose 9.6% per short. Lesson: a high hit rate is worthless when the losing tail is unbounded.

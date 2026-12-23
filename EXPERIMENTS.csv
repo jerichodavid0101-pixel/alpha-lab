@@ -53,3 +53,4 @@ E049,H057,2026-12-17T02:05Z,experiments/E049_52w_high/run.py,experiments/E049_52
 E050,H053,2026-12-20T02:05Z,experiments/E050_div_initiation/run.py,experiments/E050_div_initiation/prereg.md,4,,-0.29,,rejected,"196 initiations, 12m hold vs SPY -0.09%/mo t-0.29; vs EW peers t-0.87"
 E051,H052,2026-12-21T02:05Z,experiments/E051_release_timing/run.py,experiments/E051_release_timing/prereg.md,4,,1.18,,rejected,"After-close PEAD +0.84%/60d t1.18; pre-market reverses -1.25% t-1.78; A-B t2.32 (post-hoc H059)"
 E052,H059,2026-12-22T02:10Z,experiments/E052_premarket_reversal/run.py,experiments/E052_premarket_reversal/prereg.md,4,,-0.12,,rejected,"Fresh ranks 1001-2000: pre-market reversal -0.13%/60d t-0.12; E051 pattern did not replicate"
+E053,H055,2026-12-23T02:10Z,experiments/E053_binance_listings/run.py,experiments/E053_binance_listings/prereg.md,4,,0.09,,rejected,"235 listings: 30d short net +0.9% mean t0.09 but median +22%; right tail kills it; 2021-22 -9.6%"

@@ -55,3 +55,4 @@
 | 2026-12-20T01:47Z | daily run | Summary posted (Dec 18-19 runs lost to an API error); E050 dividend initiations (rejected) | cached EODHD daily, Yahoo SPY | ok |
 | 2026-12-21T01:47Z | daily run | Summary posted; E051 release timing (rejected), H059 registered | cached EODHD daily, SEC 8-K panel, Yahoo SPY | ok |
 | 2026-12-22T01:47Z | daily run | Summary posted; E052 pre-market reversal (rejected) | EODHD daily ~1,000 new tickers, SEC 8-K panel, Yahoo SPY | ok |
+| 2026-12-23T01:47Z | daily run | Summary posted; E053 Binance listings (rejected) | data.binance.vision S3 index (2,045 symbols), spot 1d klines for 235 listings; api.binance.com is HTTP 451 | ok |
