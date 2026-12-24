@@ -1,17 +1,18 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-24T01:52Z shift-E054
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 59 (HYPOTHESES.csv). Experiments run: 53 + 2 holdout looks. Cumulative variants tested: 209.
+- Hypotheses registered: 59 (HYPOTHESES.csv). Experiments run: 54 + 2 holdout looks. Cumulative variants tested: 213.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-24 01:47Z daily run: E054 net issuance REJECTED (L/S t 0.50; buyback leg t 1.74 fading).
 - 2026-12-23 01:47Z daily run: E053 Binance listing fade REJECTED (median -25% vs BTC but mean short t 0.09).
 - 2026-12-22 01:47Z daily run: E052 pre-market reversal on ranks 1001-2000 REJECTED (t -0.12; E051 pattern was noise).
 - 2026-12-21 01:47Z daily run: E051 release timing REJECTED (after-close PEAD t 1.18); pre-market reversal
@@ -105,9 +106,10 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- Next: H058 net issuance (SEC
-  companyfacts), H054 NT 10-K (the E045 fetch kept only 8-Ks: needs a resumable submissions refetch, ~75 min).
-  H056 likely blocked (no index membership history).
+- Next: queue is nearly empty. Remaining: H054 NT 10-K late filers (needs a resumable SEC submissions refetch for
+  form NT 10-K, ~75 min: run fetch in background with timeout 7200000), H056 (blocked, no index history), H005
+  (blocked, FOMC calendar). Next daily run: register a new batch H060+ (ideas using SEC XBRL frames now that the
+  API works: accruals, asset growth, gross profitability; all quarterly one-call-per-quarter fetches) and run one.
 - Background jobs: default limit is 30 min; pass timeout up to 7200000 and make long fetches resumable.
 - CADENCE CHANGE 2026-12-16 (Jericho): lab runs ONCE A DAY. Hourly shifts are off; the 8:47 PM Toronto (01:47Z)
   daily run posts the summary, then runs one shift.

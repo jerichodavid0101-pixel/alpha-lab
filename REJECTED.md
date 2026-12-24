@@ -203,3 +203,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E053 / H055 Binance new-listing fade (2026-12-23)
 - 235 listings 2019-22: median coin -25% vs BTC in 30 days, but the mean short nets +0.9% (t 0.09) because a few listings explode; 2021-22 listings lose 9.6% per short. Lesson: a high hit rate is worthless when the losing tail is unbounded.
+
+## E054 / H058 Net share issuance (2026-12-24)
+- Long buybacks / short issuers 2011-22: +0.13%/mo net (t 0.50); issuers did not underperform; buyback-only long t 1.74, fading after 2016. Lesson: the classic issuance anomaly is weak in liquid stocks post-2010.
