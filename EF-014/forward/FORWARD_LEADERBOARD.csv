@@ -41,7 +41,7 @@ H39.v1,Up-streak against a down market,long,20,RETIRED,0,0,,,,,False
 H40.v1,Close far above VWAP,long,5,RETIRED,0,0,,,,,False
 H41.v1,Late liquidation in uptrend,long,5,RETIRED,0,0,,,,,False
 H42.v1,Wide-range doji at 52w low,long,20,RETIRED,0,0,,,,,False
-H43.v1,Blow-off exhaustion (short),short,5,VALIDATED HISTORICALLY,4,0,,,,,False
+H43.v1,Blow-off exhaustion (short),short,5,VALIDATED HISTORICALLY,6,0,,,,,False
 H44.v1,Crosses $5 on volume,long,20,RETIRED,0,0,,,,,False
 H45.v1,Sustained attention shift,long,20,RETIRED,0,0,,,,,False
 H46.v1,Low-vol stealth high,long,20,RETIRED,0,0,,,,,False
