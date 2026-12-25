@@ -206,3 +206,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E054 / H058 Net share issuance (2026-12-24)
 - Long buybacks / short issuers 2011-22: +0.13%/mo net (t 0.50); issuers did not underperform; buyback-only long t 1.74, fading after 2016. Lesson: the classic issuance anomaly is weak in liquid stocks post-2010.
+
+## E055 / H060 Asset growth (2026-12-25)
+- 2011-22 low-minus-high asset growth: +0.25%/mo net (t 0.79); fast growers did not underperform; low-growth long leg +0.26%/mo (t 1.76), mirroring E054's buyback leg. Lesson: investment/issuance anomalies live only on the long side in liquid stocks, and weakly.

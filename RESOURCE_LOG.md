@@ -57,3 +57,4 @@
 | 2026-12-22T01:47Z | daily run | Summary posted; E052 pre-market reversal (rejected) | EODHD daily ~1,000 new tickers, SEC 8-K panel, Yahoo SPY | ok |
 | 2026-12-23T01:47Z | daily run | Summary posted; E053 Binance listings (rejected) | data.binance.vision S3 index (2,045 symbols), spot 1d klines for 235 listings; api.binance.com is HTTP 451 | ok |
 | 2026-12-24T01:47Z | daily run | Summary posted; E054 net issuance (rejected) | SEC XBRL frames API x51 (data.sec.gov), EODHD monthly panel | ok |
+| 2026-12-25T01:47Z | daily run | Summary posted; registered H060-H064; E055 asset growth (rejected) | SEC XBRL frames us-gaap:Assets x51, EODHD monthly panel | ok |

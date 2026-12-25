@@ -84,6 +84,7 @@ the authoritative registration time) and results/E###.md + .json.
 | E052 | Pre-market earnings reversal (fresh mid-caps) | -0.12 | rejected |
 | E053 | Binance new-listing fade (short) | 0.09 | rejected |
 | E054 | Net share issuance | 0.50 | rejected |
+| E055 | Asset growth | 0.79 | rejected |
 
 ## 4. Rejected strategies
 REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.

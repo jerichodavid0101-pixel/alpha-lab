@@ -1,17 +1,19 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-25T01:52Z shift-E055
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 59 (HYPOTHESES.csv). Experiments run: 54 + 2 holdout looks. Cumulative variants tested: 213.
+- Hypotheses registered: 64 (HYPOTHESES.csv). Experiments run: 55 + 2 holdout looks. Cumulative variants tested: 217.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-25 01:47Z daily run: registered H060-H064. E055 asset growth REJECTED (L/S t 0.79; long leg t 1.76,
+  same as E054 buyback leg).
 - 2026-12-24 01:47Z daily run: E054 net issuance REJECTED (L/S t 0.50; buyback leg t 1.74 fading).
 - 2026-12-23 01:47Z daily run: E053 Binance listing fade REJECTED (median -25% vs BTC but mean short t 0.09).
 - 2026-12-22 01:47Z daily run: E052 pre-market reversal on ranks 1001-2000 REJECTED (t -0.12; E051 pattern was noise).
@@ -106,10 +108,11 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- Next: queue is nearly empty. Remaining: H054 NT 10-K late filers (needs a resumable SEC submissions refetch for
-  form NT 10-K, ~75 min: run fetch in background with timeout 7200000), H056 (blocked, no index history), H005
-  (blocked, FOMC calendar). Next daily run: register a new batch H060+ (ideas using SEC XBRL frames now that the
-  API works: accruals, asset growth, gross profitability; all quarterly one-call-per-quarter fetches) and run one.
+- Next: H061 accruals (frames NetIncomeLoss + NetCashProvidedByUsedInOperatingActivities annual CY frames, Assets
+  instant; annual frames carry start/end - usable 4 months after end). Then H062 gross profitability (GrossProfit
+  coverage is thin ~2.9k firms; consider Revenues - CostOfRevenue), H063 cash-flow yield, H064 composite (note:
+  E054/E055 long legs already seen - composite needs a fresh check, e.g. ranks 501-1000 split or 2017-22 only as
+  stated in prereg). H054 NT 10-K needs a ~75 min resumable refetch. Reuse experiments/E055 run.py machinery.
 - Background jobs: default limit is 30 min; pass timeout up to 7200000 and make long fetches resumable.
 - CADENCE CHANGE 2026-12-16 (Jericho): lab runs ONCE A DAY. Hourly shifts are off; the 8:47 PM Toronto (01:47Z)
   daily run posts the summary, then runs one shift.
