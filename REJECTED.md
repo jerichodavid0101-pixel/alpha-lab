@@ -209,3 +209,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E055 / H060 Asset growth (2026-12-25)
 - 2011-22 low-minus-high asset growth: +0.25%/mo net (t 0.79); fast growers did not underperform; low-growth long leg +0.26%/mo (t 1.76), mirroring E054's buyback leg. Lesson: investment/issuance anomalies live only on the long side in liquid stocks, and weakly.
+
+## E056 / H061 Accruals (2026-12-26)
+- 2010-22 low-minus-high accruals: -0.19%/mo net (t -1.06); high-accrual firms beat peers (short leg t -2.39). Lesson: the Sloan accruals effect is gone in liquid stocks.
