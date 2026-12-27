@@ -212,3 +212,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E056 / H061 Accruals (2026-12-26)
 - 2010-22 low-minus-high accruals: -0.19%/mo net (t -1.06); high-accrual firms beat peers (short leg t -2.39). Lesson: the Sloan accruals effect is gone in liquid stocks.
+
+## E057 / H062 Gross profitability (2026-12-27)
+- 2010-22 high-minus-low GP/assets: +0.37%/mo net (t 1.29), cheap to trade but noisy; absent in the top 500 names. Lesson: right sign, not enough evidence over 12 years.

@@ -57,3 +57,4 @@ E053,H055,2026-12-23T02:10Z,experiments/E053_binance_listings/run.py,experiments
 E054,H058,2026-12-24T02:10Z,experiments/E054_net_issuance/run.py,experiments/E054_net_issuance/prereg.md,4,0.15,0.50,46,rejected,"Issuance L/S +0.13%/mo net t0.50; buyback long-only t1.74 (fading); issuers no underperformance"
 E055,H060,2026-12-25T02:05Z,experiments/E055_asset_growth/run.py,experiments/E055_asset_growth/prereg.md,4,0.30,0.79,64,rejected,"Asset growth L/S +0.25%/mo net t0.79; low-growth long leg t1.76; short leg nil"
 E056,H061,2026-12-26T02:05Z,experiments/E056_accruals/run.py,experiments/E056_accruals/prereg.md,4,-0.29,-1.06,,rejected,"Accruals L/S -0.19%/mo net t-1.06; high-accrual firms outperform (short t-2.39)"
+E057,H062,2026-12-27T02:10Z,experiments/E057_gross_profitability/run.py,experiments/E057_gross_profitability/prereg.md,4,0.40,1.29,122,rejected,"GP/A L/S +0.37%/mo net t1.29; both legs positive; gone in top 500"
