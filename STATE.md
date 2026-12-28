@@ -1,17 +1,18 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2026-12-28T01:52Z shift-E058
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 64 (HYPOTHESES.csv). Experiments run: 57 + 2 holdout looks. Cumulative variants tested: 225.
+- Hypotheses registered: 64 (HYPOTHESES.csv). Experiments run: 58 + 2 holdout looks. Cumulative variants tested: 229.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2026-12-28 01:47Z daily run: E058 cash-flow yield REJECTED (L/S t 0.12).
 - 2026-12-27 01:47Z daily run: E057 gross profitability REJECTED (L/S t 1.29; both legs right sign).
 - 2026-12-26 01:47Z daily run: E056 accruals REJECTED (L/S t -1.06; high accruals outperform).
 - 2026-12-25 01:47Z daily run: registered H060-H064. E055 asset growth REJECTED (L/S t 0.79; long leg t 1.76,
@@ -110,9 +111,13 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- Next: H063 cash-flow yield, H064 composite (note:
-  E054/E055 long legs already seen - composite needs a fresh check, e.g. ranks 501-1000 split or 2017-22 only as
-  stated in prereg). H054 NT 10-K needs a ~75 min resumable refetch. Reuse experiments/E056 run.py (annual frames loader) machinery.
+- Next: H064 quality composite. All four ingredient results are seen (E054 buybacks, E055 low asset growth, E057
+  GP/A; accruals E056 failed - leave it out). Design must be honest: pre-register equal-weight z-score of
+  (-issuance, -asset growth, +GP/A), and test ONLY on a sample not used for the ingredients' verdicts is
+  impossible in-sample... use ranks 1-500 is also used (V4). Option: test on Canadian/other market? Not available.
+  Honest route: pre-register the composite, count it as a new trial, and require t >= 2.5 (stricter bar for a
+  data-mined combination). Also H054 NT 10-K (needs ~75 min resumable SEC submissions refetch for NT 10-K forms).
+  Consider registering new non-fundamental ideas too (e.g. crypto perp basis term structure, ETF flow proxies).
 - Background jobs: default limit is 30 min; pass timeout up to 7200000 and make long fetches resumable.
 - CADENCE CHANGE 2026-12-16 (Jericho): lab runs ONCE A DAY. Hourly shifts are off; the 8:47 PM Toronto (01:47Z)
   daily run posts the summary, then runs one shift.

@@ -60,3 +60,4 @@
 | 2026-12-25T01:47Z | daily run | Summary posted; registered H060-H064; E055 asset growth (rejected) | SEC XBRL frames us-gaap:Assets x51, EODHD monthly panel | ok |
 | 2026-12-26T01:47Z | daily run | Summary posted; E056 accruals (rejected) | SEC XBRL annual frames NI + CFO x13 each, cached Assets frames, EODHD monthly panel | ok |
 | 2026-12-27T01:47Z | daily run | Summary posted; E057 gross profitability (rejected) | SEC XBRL annual frames (GrossProfit, 3 revenue tags, 2 cost tags), cached Assets, EODHD monthly | ok |
+| 2026-12-28T01:47Z | daily run | Summary posted; E058 cash-flow yield (rejected) | cached SEC frames (CFO, dei shares), EODHD monthly | ok |

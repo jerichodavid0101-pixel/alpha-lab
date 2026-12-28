@@ -215,3 +215,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E057 / H062 Gross profitability (2026-12-27)
 - 2010-22 high-minus-low GP/assets: +0.37%/mo net (t 1.29), cheap to trade but noisy; absent in the top 500 names. Lesson: right sign, not enough evidence over 12 years.
+
+## E058 / H063 Cash-flow yield value (2026-12-28)
+- 2010-22 high-minus-low CFO/market cap: +0.05%/mo net (t 0.12); gross +0.32% eaten by high turnover; negative in the top 500. Lesson: value did not pay in liquid stocks over 2010-22.
