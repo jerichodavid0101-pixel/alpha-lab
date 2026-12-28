@@ -17,3 +17,4 @@
 - 2026-12-22 daily run: 1 signal (H30 PSBD short). First 2 forward trades scored (H50 BWFG/FRAF: +2.7%/+2.3% raw but -1.1%/-1.5% vs EW universe +3.6%). No retirements (far below 40 trades).
 - 2026-12-23 daily run: 0 new signals. 9 forward trades scored, all H50 (mean -2.17% net excess, 1/9 wins; EW universe rallied +2.8-3.6% in these windows). No retirements (<40 trades).
 - 2026-12-24 daily run (half-day session): 2 signals (H43 EHGO/XIFR short). Still 9 scored forward trades (H50 -2.17%). No retirements.
+- 2026-12-28 daily run: 2 signals (H05 FRSX short, H34 CLRO long). 14 scored: H43 2 trades (AZI short +40.6%, JUNS short -68.0% squeeze; checked against raw bars), H50 12 trades -1.21%. No retirements.
