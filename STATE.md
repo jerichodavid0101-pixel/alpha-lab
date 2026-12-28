@@ -113,9 +113,7 @@ lab_branch: claude/project-thread-gx7ejv
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
 - Next: H064 quality composite. All four ingredient results are seen (E054 buybacks, E055 low asset growth, E057
   GP/A; accruals E056 failed - leave it out). Design must be honest: pre-register equal-weight z-score of
-  (-issuance, -asset growth, +GP/A), and test ONLY on a sample not used for the ingredients' verdicts is
-  impossible in-sample... use ranks 1-500 is also used (V4). Option: test on Canadian/other market? Not available.
-  Honest route: pre-register the composite, count it as a new trial, and require t >= 2.5 (stricter bar for a
+  (-issuance, -asset growth, +GP/A). No untouched US sample exists (all ranks were used), so: pre-register the composite, count it as a new trial, and require t >= 2.5 (stricter bar for a
   data-mined combination). Also H054 NT 10-K (needs ~75 min resumable SEC submissions refetch for NT 10-K forms).
   Consider registering new non-fundamental ideas too (e.g. crypto perp basis term structure, ETF flow proxies).
 - Background jobs: default limit is 30 min; pass timeout up to 7200000 and make long fetches resumable.
