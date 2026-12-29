@@ -18,3 +18,4 @@
 - 2026-12-23 daily run: 0 new signals. 9 forward trades scored, all H50 (mean -2.17% net excess, 1/9 wins; EW universe rallied +2.8-3.6% in these windows). No retirements (<40 trades).
 - 2026-12-24 daily run (half-day session): 2 signals (H43 EHGO/XIFR short). Still 9 scored forward trades (H50 -2.17%). No retirements.
 - 2026-12-28 daily run: 2 signals (H05 FRSX short, H34 CLRO long). 14 scored: H43 2 trades (AZI short +40.6%, JUNS short -68.0% squeeze; checked against raw bars), H50 12 trades -1.21%. No retirements.
+- 2026-12-29 daily run: 1 signal (H43 SGLY short). 19 scored: H43 4 trades -0.27% (3/4 wins; CSBR +18.5%, SKIL +7.7%), H34 3 trades -18.4% (TOP -36%), H50 12 trades -1.21%. No retirements (<40).
