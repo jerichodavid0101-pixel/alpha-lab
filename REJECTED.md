@@ -218,3 +218,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E058 / H063 Cash-flow yield value (2026-12-28)
 - 2010-22 high-minus-low CFO/market cap: +0.05%/mo net (t 0.12); gross +0.32% eaten by high turnover; negative in the top 500. Lesson: value did not pay in liquid stocks over 2010-22.
+
+## E059 / H064 Quality composite (2026-12-29)
+- Issuance + asset growth + GP/A ranks, 2011-22: +0.39%/mo net (t 1.38) against a raised bar of 2.5; long-only t 1.97. Lesson: combining weak signals improves the Sharpe a bit but cannot rescue them; the fundamentals line is closed.

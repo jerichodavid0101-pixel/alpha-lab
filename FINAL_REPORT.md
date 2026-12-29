@@ -88,6 +88,7 @@ the authoritative registration time) and results/E###.md + .json.
 | E056 | Accruals | -1.06 | rejected |
 | E057 | Gross profitability | 1.29 | rejected |
 | E058 | Cash-flow yield value | 0.12 | rejected |
+| E059 | Quality composite (issuance + asset growth + GP/A) | 1.38 | rejected (raised bar 2.5) |
 
 ## 4. Rejected strategies
 REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.
