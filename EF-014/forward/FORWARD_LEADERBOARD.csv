@@ -29,7 +29,7 @@ H27.v1,Dividend hike in uptrend,long,20,INCONCLUSIVE,1,0,,,,,False
 H28.v1,Dividend initiation,long,20,INCONCLUSIVE,0,0,,,,,False
 H29.v1,Special dividend declared,long,20,RETIRED,0,0,,,,,False
 H30.v1,Dividend cut in downtrend (short),short,20,INCONCLUSIVE,1,0,,,,,False
-H31.v1,Post reverse-split decay (short),short,20,INCONCLUSIVE,1,0,,,,,False
+H31.v1,Post reverse-split decay (short),short,20,INCONCLUSIVE,2,0,,,,,False
 H32.v1,Forward split momentum,long,20,RETIRED,0,0,,,,,False
 H33.v1,Month-end oversold quality,long,5,RETIRED,0,0,,,,,False
 H34.v1,Monday double-down reversal,long,5,INCONCLUSIVE,4,3,-0.18372486307223637,0.0,,,False
@@ -41,7 +41,7 @@ H39.v1,Up-streak against a down market,long,20,RETIRED,0,0,,,,,False
 H40.v1,Close far above VWAP,long,5,RETIRED,0,0,,,,,False
 H41.v1,Late liquidation in uptrend,long,5,RETIRED,0,0,,,,,False
 H42.v1,Wide-range doji at 52w low,long,20,RETIRED,0,0,,,,,False
-H43.v1,Blow-off exhaustion (short),short,5,VALIDATED HISTORICALLY,7,4,-0.0027110785096883805,0.75,,,False
+H43.v1,Blow-off exhaustion (short),short,5,VALIDATED HISTORICALLY,8,4,-0.0027110785096883805,0.75,,,False
 H44.v1,Crosses $5 on volume,long,20,RETIRED,0,0,,,,,False
 H45.v1,Sustained attention shift,long,20,RETIRED,0,0,,,,,False
 H46.v1,Low-vol stealth high,long,20,RETIRED,0,0,,,,,False
