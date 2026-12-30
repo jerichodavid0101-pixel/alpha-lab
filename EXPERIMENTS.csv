@@ -60,3 +60,4 @@ E056,H061,2026-12-26T02:05Z,experiments/E056_accruals/run.py,experiments/E056_ac
 E057,H062,2026-12-27T02:10Z,experiments/E057_gross_profitability/run.py,experiments/E057_gross_profitability/prereg.md,4,0.40,1.29,122,rejected,"GP/A L/S +0.37%/mo net t1.29; both legs positive; gone in top 500"
 E058,H063,2026-12-28T02:10Z,experiments/E058_cashflow_yield/run.py,experiments/E058_cashflow_yield/prereg.md,4,0.04,0.12,35,rejected,"CF-yield L/S +0.05%/mo net t0.12; gross +0.32% eaten by turnover 0.91"
 E059,H064,2026-12-29T02:10Z,experiments/E059_quality_composite/run.py,experiments/E059_quality_composite/prereg.md,4,0.45,1.38,75,rejected,"Quality composite L/S +0.39%/mo net t1.38 (bar 2.5); long-only t1.97"
+E060,H065,2026-12-30T02:00Z,experiments/E060_country_momentum/run.py,experiments/E060_country_momentum/prereg.md,4,-0.28,-1.29,,rejected,"Country ETF 12-1 momentum -0.39%/mo net t-1.29; worse 2010-22"

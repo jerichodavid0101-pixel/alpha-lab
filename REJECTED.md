@@ -221,3 +221,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E059 / H064 Quality composite (2026-12-29)
 - Issuance + asset growth + GP/A ranks, 2011-22: +0.39%/mo net (t 1.38) against a raised bar of 2.5; long-only t 1.97. Lesson: combining weak signals improves the Sharpe a bit but cannot rescue them; the fundamentals line is closed.
+
+## E060 / H065 Country ETF momentum (2026-12-30)
+- 20 country ETFs 1997-2022, top-4 minus bottom-4 by 12-1 return: -0.39%/mo net (t -1.29); every lookback negative, worst after 2010. Lesson: country momentum is not there in investable ETFs.
