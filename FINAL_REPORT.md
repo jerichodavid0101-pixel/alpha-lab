@@ -90,6 +90,7 @@ the authoritative registration time) and results/E###.md + .json.
 | E058 | Cash-flow yield value | 0.12 | rejected |
 | E059 | Quality composite (issuance + asset growth + GP/A) | 1.38 | rejected (raised bar 2.5) |
 | E060 | Country ETF momentum | -1.29 | rejected |
+| E061 | Crypto weekly cross-sectional momentum | -0.74 | rejected |
 
 ## 4. Rejected strategies
 REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.

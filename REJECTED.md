@@ -224,3 +224,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E060 / H065 Country ETF momentum (2026-12-30)
 - 20 country ETFs 1997-2022, top-4 minus bottom-4 by 12-1 return: -0.39%/mo net (t -1.29); every lookback negative, worst after 2010. Lesson: country momentum is not there in investable ETFs.
+
+## E061 / H066 Crypto weekly cross-sectional momentum (2026-12-31)
+- ~40 liquid Binance coins 2018-22, top minus bottom quintile by 4-week return: -0.64%/week net (t -0.74), weeks as bad as -53%. Lesson: no cross-sectional momentum premium among liquid coins after costs.

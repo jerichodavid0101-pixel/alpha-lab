@@ -63,3 +63,4 @@
 | 2026-12-28T01:47Z | daily run | Summary posted; E058 cash-flow yield (rejected) | cached SEC frames (CFO, dei shares), EODHD monthly | ok |
 | 2026-12-29T01:47Z | daily run | Summary posted; E059 quality composite (rejected) | cached SEC frames, EODHD monthly | ok |
 | 2026-12-30T01:47Z | daily run | Summary posted; registered H065-H069; E060 country momentum (rejected) | Yahoo 20 iShares country ETFs | ok |
+| 2026-12-31T01:47Z | daily run | Summary posted; E061 crypto XS momentum (rejected); ~9k Binance monthly zips (~10 min, background) | data.binance.vision spot 1d, 347 USDT pairs | ok |
