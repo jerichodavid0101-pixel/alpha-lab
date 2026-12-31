@@ -4,24 +4,24 @@
   "sha256_16": "5ee4275b97f375dc"
  },
  "vix.parquet": {
-  "bytes": 37854,
-  "sha256_16": "233d1db0c73480bf"
+  "bytes": 37866,
+  "sha256_16": "58c6d9f78d897f92"
  },
  "tickers.parquet": {
-  "bytes": 2036494,
-  "sha256_16": "5ac1bdecfe973052"
+  "bytes": 2031670,
+  "sha256_16": "962dbc297251633b"
  },
  "dividends.parquet": {
-  "bytes": 133588686,
-  "sha256_16": "50124e54a1b95580"
+  "bytes": 133756982,
+  "sha256_16": "c12b68544a8c3799"
  },
  "short_interest.parquet": {
   "bytes": 51628039,
   "sha256_16": "a233bc41b8575303"
  },
  "splits.parquet": {
-  "bytes": 1066964,
-  "sha256_16": "01144bd5954a51b0"
+  "bytes": 1067212,
+  "sha256_16": "48cbaa6112e95459"
  },
- "grouped_days": 2521
+ "grouped_days": 2522
 }
