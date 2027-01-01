@@ -17997,3 +17997,8 @@ fetched_utc,source,key,url,rows
 2026-12-31T01:57:39+00:00,binance,spot_1d:XZCUSDT:2020-04..2023-01,https://data.binance.vision/data/spot/monthly/klines/XZCUSDT/1d/XZCUSDT-1d-{m}.zip,294
 2026-12-31T01:57:59+00:00,binance,spot_1d:USDSBUSDT:2019-06..2023-01,https://data.binance.vision/data/spot/monthly/klines/USDSBUSDT/1d/USDSBUSDT-1d-{m}.zip,96
 2026-12-31T01:58:53+00:00,binance,spot_1d:VENUSDT:2018-06..2023-01,https://data.binance.vision/data/spot/monthly/klines/VENUSDT/1d/VENUSDT-1d-{m}.zip,33
+2027-01-01T01:48:40+00:00,fred,T10Y2Y,https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y,13198
+2027-01-01T01:48:41+00:00,fred,DTB3,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3,19043
+2027-01-01T01:48:49+00:00,yahoo,VUSTX,https://query1.finance.yahoo.com/v8/finance/chart/VUSTX,10233
+2027-01-01T01:48:50+00:00,yahoo,VFITX,https://query1.finance.yahoo.com/v8/finance/chart/VFITX,8856
+2027-01-01T01:49:16+00:00,yahoo,TLT,https://query2.finance.yahoo.com/v8/finance/chart/TLT,6145

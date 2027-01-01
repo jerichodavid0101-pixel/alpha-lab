@@ -62,3 +62,4 @@ E058,H063,2026-12-28T02:10Z,experiments/E058_cashflow_yield/run.py,experiments/E
 E059,H064,2026-12-29T02:10Z,experiments/E059_quality_composite/run.py,experiments/E059_quality_composite/prereg.md,4,0.45,1.38,75,rejected,"Quality composite L/S +0.39%/mo net t1.38 (bar 2.5); long-only t1.97"
 E060,H065,2026-12-30T02:00Z,experiments/E060_country_momentum/run.py,experiments/E060_country_momentum/prereg.md,4,-0.28,-1.29,,rejected,"Country ETF 12-1 momentum -0.39%/mo net t-1.29; worse 2010-22"
 E061,H066,2026-12-31T02:15Z,experiments/E061_crypto_xs_momentum/run.py,experiments/E061_crypto_xs_momentum/prereg.md,4,-0.36,-0.74,,rejected,"Crypto 4-wk XS momentum -0.64%/wk net t-0.74; worst week -53%"
+E062,H069,2027-01-01T02:00Z,experiments/E062_curve_duration/run.py,experiments/E062_curve_duration/prereg.md,4,0.35,2.05,,rejected,"Slope predicts bond excess (t2.05) but timing Sharpe 0.35 = buy-hold 0.35"

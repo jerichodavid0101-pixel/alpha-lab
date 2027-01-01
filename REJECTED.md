@@ -227,3 +227,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E061 / H066 Crypto weekly cross-sectional momentum (2026-12-31)
 - ~40 liquid Binance coins 2018-22, top minus bottom quintile by 4-week return: -0.64%/week net (t -0.74), weeks as bad as -53%. Lesson: no cross-sectional momentum premium among liquid coins after costs.
+
+## E062 / H069 Yield-curve slope duration timing (2027-01-01)
+- 1987-2022: slope predicts next-month long-bond excess returns (t 2.05, positive in all sub-samples), but switching bonds/T-bills on it gives Sharpe 0.35 vs 0.35 buy-and-hold. Lesson: a statistically real predictor can still have no trading value.
