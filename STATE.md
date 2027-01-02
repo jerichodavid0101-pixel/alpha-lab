@@ -1,17 +1,18 @@
 # STATE  (single source of truth for the relay)
 
 phase: running
-lease: 2027-01-02T01:52Z shift-E063
+lease: none
 campaign_started_utc: 2026-12-14T23:30Z
 lab_branch: claude/project-thread-gx7ejv
 
 ## Progress
-- Hypotheses registered: 69 (HYPOTHESES.csv). Experiments run: 62 + 2 holdout looks. Cumulative variants tested: 245.
+- Hypotheses registered: 69 (HYPOTHESES.csv). Experiments run: 63 + 2 holdout looks. Cumulative variants tested: 249.
 - Survivors: S001 funding carry passed discovery+robustness, but holdout 2023-26 CAGR 3.5% < T-bills.
 - S002 Treasury month-end passed discovery+robustness; holdout NOT confirmed (TLT t 0.8, ZN t 0.1).
   No confirmed paper-trading candidates. Watchlist (low conviction): S002a.
 
 ## Last session
+- 2027-01-02 01:47Z daily run: E063 weekly large-cap reversal REJECTED (net t 0.40; break-even 6 bp).
 - 2027-01-01 01:47Z daily run: E062 curve-slope duration timing REJECTED (predictive t 2.05, but timing Sharpe = buy-hold).
 - 2026-12-31 01:47Z daily run: E061 crypto weekly XS momentum REJECTED (t -0.74). 347 USDT pairs now cached.
 - 2026-12-30 01:47Z daily run: registered H065-H069. E060 country ETF momentum REJECTED (t -1.29).
@@ -116,7 +117,8 @@ lab_branch: claude/project-thread-gx7ejv
 
 ## Next up
 - FINAL_REPORT.md is written (campaign 1). Keep it updated if a result changes its conclusions.
-- Next: H067 weekly large-cap reversal (cached EODHD daily ~2,900 tickers), then H068 commodity ETF momentum.
+- Next: H068 commodity ETF momentum (Yahoo single-commodity ETFs; few assets, many start 2006-2008). After that the
+  queue is empty except H054 (NT 10-K refetch ~75 min) and blocked items: register a new batch H070+.
   H054 NT 10-K still needs a ~75 min resumable SEC refetch.
 - Background jobs: default limit is 30 min; pass timeout up to 7200000 and make long fetches resumable.
 - CADENCE CHANGE 2026-12-16 (Jericho): lab runs ONCE A DAY. Hourly shifts are off; the 8:47 PM Toronto (01:47Z)

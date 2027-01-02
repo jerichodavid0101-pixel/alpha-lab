@@ -18002,3 +18002,4 @@ fetched_utc,source,key,url,rows
 2027-01-01T01:48:49+00:00,yahoo,VUSTX,https://query1.finance.yahoo.com/v8/finance/chart/VUSTX,10233
 2027-01-01T01:48:50+00:00,yahoo,VFITX,https://query1.finance.yahoo.com/v8/finance/chart/VFITX,8856
 2027-01-01T01:49:16+00:00,yahoo,TLT,https://query2.finance.yahoo.com/v8/finance/chart/TLT,6145
+2027-01-02T01:48:29+00:00,yahoo,SPY,https://query1.finance.yahoo.com/v8/finance/chart/SPY,8539

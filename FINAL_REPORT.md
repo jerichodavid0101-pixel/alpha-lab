@@ -92,6 +92,7 @@ the authoritative registration time) and results/E###.md + .json.
 | E060 | Country ETF momentum | -1.29 | rejected |
 | E061 | Crypto weekly cross-sectional momentum | -0.74 | rejected |
 | E062 | Yield-curve slope duration timing | 2.05 (predictive; no timing gain) | rejected |
+| E063 | Weekly reversal, top-500 stocks | 0.40 | rejected |
 
 ## 4. Rejected strategies
 REJECTED.md keeps every failure with numbers and the lesson. No failed test was rescued with filters.

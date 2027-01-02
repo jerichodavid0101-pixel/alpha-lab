@@ -230,3 +230,6 @@ Each entry: experiment id, hypothesis, key numbers, which rejection criterion fi
 
 ## E062 / H069 Yield-curve slope duration timing (2027-01-01)
 - 1987-2022: slope predicts next-month long-bond excess returns (t 2.05, positive in all sub-samples), but switching bonds/T-bills on it gives Sharpe 0.35 vs 0.35 buy-and-hold. Lesson: a statistically real predictor can still have no trading value.
+
+## E063 / H067 Weekly reversal in large caps (2027-01-02)
+- Top-500 stocks 2006-22, long last week's losers / short winners: +22 bp/week gross but turnover 3.5 -> +4.5 bp net (t 0.40); negative after 2013; skip-a-day kills it. Lesson: weekly reversal in large caps is too small for its turnover.
